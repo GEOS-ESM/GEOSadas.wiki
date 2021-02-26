@@ -48,7 +48,7 @@ FVHOME/anasa/g5anasa.j
 If the user has cycled the ADAS for a few cycles, re-running any of the existing analysis can be accomplished easily by following these steps;
 
 * cd FVHOME/anasa
-* touch standalone.20210215_00z
+* touch standalone.17760704_00z
 * sbatch g5anasa.j
 
 If the user wants to point to a case, or cases, other than the self experiment the following files need to be edited and adjusted to point to the proper experiment:
@@ -67,19 +67,19 @@ modified:
 
 `/discover/nobackup/projects/gmao/dadev/dao_it/archive/x0043/ana/Y%y4/M%m2/x0043.bkg.eta.%y4%m2%d2_%h2%n2z.nc4 => myexp.bkg.eta.%y4%m2%d2_%h2%n2z.nc4`
 
-and similar for all active (non-commented) lines in these acq files.
+and similarly for all the remaining active (non-commented) lines in these acq files.
 
-The job script will fetch the required backgrounds, observations and, in case of hybrid experiments, the corresponding ensemble of background fields forming the ensemble component of the background error covariance and it will archive the output with all files give "sa" identifiers to be distinguishable from files generated during the regular ADAS cycle.
+Once g5anasa.j has been submitted it will fetch the required backgrounds, observations and, in case of hybrid experiments, the corresponding ensemble of background fields forming the ensemble component of the background error covariance and it will archive the output with all files give "sa" identifiers to be distinguishable from files generated during the regular ADAS cycle.
 
+The standalone analysis script can also be submitted by the date and time of the case-study explicit in the command line. This is done by:
 
-Typically, it is possible to run Standalone Analyses in parallel. unning the parallel analyses, the changes in the script are such as not to archive the output … that is, the output will accumulate in your FVHOME directory (etc,ana,obs)
-You can still run things just as you have been running … that is, not in parallel
-You can also run it by doing:
-touch standalone.yyyymmdd_hhz
-            sbatch --export=this_nymdhh=yyyymmdd_hh g5anasa.j
-And finally, to run multiple instances what I do is a write a little dummy script in the anasa directory that looks like this:
- 
-#!/bin/csh
+* touch standalone.yyyymmdd_hhz
+* sbatch --export=this_nymdhh=yyyymmdd_hh g5anasa.j
+
+where yyyymmdd_hh is convention for 4-digit year, 2-digit month, 2-digit day, and 2-digit (synoptic) hour, e.g., 17760704_12z. With this capability, it is also possible to run multiple standalone analyses, for different analysis intervals, simultaneously.  Writing a little scrips might be useful to handle such cases, e.g.,
+
+{{plainlist|
+#!/bin/csh 
 set hh = 00
 set yyyy = 2021
 set mm = 01
@@ -88,5 +88,6 @@ foreach dd ( `seq -f %02g  1 2` )
   touch standalone.${this_nymdhh}z
   sbatch --export=this_nymdhh="${this_nymdhh}" g5anasa.j
 end
- 
+}}
+
 In the example above, the script runs 2 instances of the analysis one for 20210101_00 and another for 20210102_00 … I suggest when you first try this that you try for 2 cases only … and ultimately, I suggest you be moderate when submitting these jobs doing perhaps 5 or so at a time – they can take over the queue.
