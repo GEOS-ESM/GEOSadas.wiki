@@ -29,6 +29,19 @@ Note that in the particular case of x-experiment templates, the main job scripts
 
 # Brief Overview of the Experiment Home Directory
 
+
+
+The experiment home directory, referred to as FVHOME, is where all controlling scripts, resource files, and restarts live for any given ADAS experiment. This directory should be place in one of discover's nobackup disks since it typically holds large files as the run gets going.
+
+The main subdirectories under FVHOME are:
+
+* run    - controls ADAS cycling
+* fcst   - controls forecast issued from cycled restart (initial conditions)
+* anasa  - controls running of standalone atmospheric analysis (GSI)
+* asens  - controls running of FSOI (forecast-based sensitivities observation impact)
+
+# Running Standalone Atmospheric Analysis 
+
 In many cases it might be desirable to run the GEOS ADAS analysis in standalone mode. This is useful for developers of the analysis system when running multiple tests are required to adjust an implementation; many time the test is done by running the same case over and over again. If the user has setup an ADAS experiment following the instruction above, the required script to run a standalone analysis can be found under:
 
 FVHOME/anasa/g5anasa.j
@@ -41,17 +54,6 @@ sbatch g5anasa.j
 
 The job script will fetch the required backgrounds, observations and, in case of hybrid experiments, the corresponding ensemble of background fields forming the ensemble component of the background error covariance and it will archive the output with all files give "sa" identifiers to be distinguishable from files generated during the regular ADAS cycle.
 
-When the user wants to re-run one of the analysis of a cycle in an own experiment all that is re
-The experiment home directory, referred to as FVHOME, is where all controlling scripts, resource files, and restarts live for any given ADAS experiment. This directory should be place in one of discover's nobackup disks since it typically holds large files as the run gets going.
-
-The main subdirectories under FVHOME are:
-
-* run    - controls ADAS cycling
-* fcst   - controls forecast issued from cycled restart (initial conditions)
-* anasa  - controls running of standalone atmospheric analysis (GSI)
-* asens  - controls running of FSOI (forecast-based sensitivities observation impact)
-
-# Running Standalone Atmospheric Analysis 
 
 Typically, it is possible to run Standalone Analyses in parallel. unning the parallel analyses, the changes in the script are such as not to archive the output … that is, the output will accumulate in your FVHOME directory (etc,ana,obs)
 You can still run things just as you have been running … that is, not in parallel
