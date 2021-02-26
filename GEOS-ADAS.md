@@ -79,14 +79,17 @@ The standalone analysis script can also be submitted by the date and time of the
 where yyyymmdd_hh is convention for 4-digit year, 2-digit month, 2-digit day, and 2-digit (synoptic) hour, e.g., 17760704_12z. With this capability, it is also possible to run multiple standalone analyses, for different analysis intervals, simultaneously.  Writing a little scrips might be useful to handle such cases, e.g.,
 
 #!/bin/csh  <br>
-set hh = 00
-set yyyy = 2021
-set mm = 01
-foreach dd ( `seq -f %02g  1 2` )
-  set this_nymdhh = ${yyyy}${mm}${dd}_${hh}
-  touch standalone.${this_nymdhh}z
-  sbatch --export=this_nymdhh="${this_nymdhh}" g5anasa.j
-end
-}}
+set hh = 00 <br>
+set yyyy = 1776 <br>
+set mm = 07 <br>
+foreach dd ( `seq -f %02g  4 5` ) <br>
+  set this_nymdhh = ${yyyy}${mm}${dd}_${hh} <br>
+  touch standalone.${this_nymdhh}z <br>
+  sbatch --export=this_nymdhh="${this_nymdhh}" g5anasa.j <br>
+end <br>
 
-In the example above, the script runs 2 instances of the analysis one for 20210101_00 and another for 20210102_00 … I suggest when you first try this that you try for 2 cases only … and ultimately, I suggest you be moderate when submitting these jobs doing perhaps 5 or so at a time – they can take over the queue.
+In the example above, the script runs 2 instances of the analysis one for 17760704_00 and another for 17760705_00. <br>
+**CAUTION**: these parallel runs can take over the batch queue, especially if the user has high priority access, so be kind to others and do not submit more than about a few of these at a time (five or six). 
+
+Note that when the submission command line with the option _this_nymdhh_ is used, the output of the standalone experiment will not be archived; the output will transfer from _tmpdir_ to subdirectories of FVHOME.
+ 
