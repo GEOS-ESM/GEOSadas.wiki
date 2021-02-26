@@ -42,15 +42,31 @@ The main subdirectories under FVHOME are:
 
 # Running Standalone Atmospheric Analysis 
 
-In many cases it might be desirable to run the GEOS ADAS analysis in standalone mode. This is useful for developers of the analysis system when running multiple tests are required to adjust an implementation; many time the test is done by running the same case over and over again. If the user has setup an ADAS experiment following the instruction above, the required script to run a standalone analysis can be found under:
+In many cases it might be desirable to run the GEOS ADAS analysis in standalone mode. This is useful for developers of the analysis system when needing to run multiple tests to adjust a given implementation; many time these tests are done by the user running the same case over and over again. If the user has setup an ADAS experiment following the instruction above, the required script to run a standalone analysis can be found under:
 
 FVHOME/anasa/g5anasa.j
 
-If the user has cycle the ADAS for a few cycles, re-running any of the existing analysis can be accomplished easy by following these steps;
+If the user has cycled the ADAS for a few cycles, re-running any of the existing analysis can be accomplished easily by following these steps;
 
 cd FVHOME/anasa
 touch standalone.20210215_00z
 sbatch g5anasa.j
+
+If the user wants to point to a case, or cases, other than the self experiment the following files need to be edited and adjusted to point to the proper experiment:
+
+FVHOME/run/bkg.acq
+FVHOME/run/satbias.acq
+FVHOME/anasa/atmens_replay.acq (in case of hybrid analysis)
+
+For example if the user experiment is named myexp and it is expected to use backgrounds from the official x-experiment x0043, the user would need to edit the files above and make changes so as,
+
+original in bkg.acq
+/archive/u/user/myexp/ana/Y%y4/M%m2/myexp.bkg.eta.%y4%m2%d2_%h2%n2z.nc4
+
+modified
+/discover/nobackup/projects/gmao/dadev/dao_it/archive/x0043/ana/Y%y4/M%m2/x0043.bkg.eta.%y4%m2%d2_%h2%n2z.nc4 => myexp.bkg.eta.%y4%m2%d2_%h2%n2z.nc4
+
+and similar for all active (non-commented) lines in these acq files.
 
 The job script will fetch the required backgrounds, observations and, in case of hybrid experiments, the corresponding ensemble of background fields forming the ensemble component of the background error covariance and it will archive the output with all files give "sa" identifiers to be distinguishable from files generated during the regular ADAS cycle.
 
