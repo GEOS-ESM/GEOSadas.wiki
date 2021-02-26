@@ -78,8 +78,7 @@ The standalone analysis script can also be submitted by the date and time of the
 
 where yyyymmdd_hh is convention for 4-digit year, 2-digit month, 2-digit day, and 2-digit (synoptic) hour, e.g., 17760704_12z. With this capability, it is also possible to run multiple standalone analyses, for different analysis intervals, simultaneously.  Writing a little scrips might be useful to handle such cases, e.g.,
 
-{{plainlist|
-#!/bin/csh 
+#!/bin/csh  <br>
 set hh = 00
 set yyyy = 2021
 set mm = 01
