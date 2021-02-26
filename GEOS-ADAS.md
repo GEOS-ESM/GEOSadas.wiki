@@ -29,6 +29,18 @@ Note that in the particular case of x-experiment templates, the main job scripts
 
 # Brief Overview of the Experiment Home Directory
 
+In many cases it might be desirable to run the GEOS ADAS analysis in standalone mode. This is useful for developers of the analysis system when running multiple tests are required to adjust an implementation; many time the test is done by running the same case over and over again. If the user has setup an ADAS experiment following the instruction above, the required script to run a standalone analysis can be found under:
+
+FVHOME/anasa/g5anasa.j
+
+If the user has cycle the ADAS for a few cycles, re-running any of the existing analysis can be accomplished easy by following these steps;
+
+`cd FVHOME/anasa`
+`touch standalone.20210215_00z`
+`sbatch g5anasa.j`
+
+ 
+When the user wants to re-run one of the analysis of a cycle in an own experiment all that is re
 The experiment home directory, referred to as FVHOME, is where all controlling scripts, resource files, and restarts live for any given ADAS experiment. This directory should be place in one of discover's nobackup disks since it typically holds large files as the run gets going.
 
 The main subdirectories under FVHOME are:
@@ -39,3 +51,22 @@ The main subdirectories under FVHOME are:
 * asens  - controls running of FSOI (forecast-based sensitivities observation impact)
 
 # Running Standalone Atmospheric Analysis 
+
+Typically, it is possible to run Standalone Analyses in parallel. unning the parallel analyses, the changes in the script are such as not to archive the output … that is, the output will accumulate in your FVHOME directory (etc,ana,obs)
+You can still run things just as you have been running … that is, not in parallel
+You can also run it by doing:
+touch standalone.yyyymmdd_hhz
+            sbatch --export=this_nymdhh=yyyymmdd_hh g5anasa.j
+And finally, to run multiple instances what I do is a write a little dummy script in the anasa directory that looks like this:
+ 
+#!/bin/csh
+set hh = 00
+set yyyy = 2021
+set mm = 01
+foreach dd ( `seq -f %02g  1 2` )
+  set this_nymdhh = ${yyyy}${mm}${dd}_${hh}
+  touch standalone.${this_nymdhh}z
+  sbatch --export=this_nymdhh="${this_nymdhh}" g5anasa.j
+end
+ 
+In the example above, the script runs 2 instances of the analysis one for 20210101_00 and another for 20210102_00 … I suggest when you first try this that you try for 2 cases only … and ultimately, I suggest you be moderate when submitting these jobs doing perhaps 5 or so at a time – they can take over the queue.
