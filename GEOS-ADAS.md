@@ -1,6 +1,6 @@
 Welcome to the GEOSadas wiki!
 
-# Setting up experiments
+# Setting up full ADAS experiments
 
 The easiest why to set up an ADAS experiment is to use an existing experiment template. Such templates are available [here](https://github.com/GEOS-ESM/GEOSadas/tree/main/src/Applications/GEOSdas_App/testsuites). In the initial release of the ADAS v5.27.1_p3 the following experiment templates are available:
 
@@ -26,3 +26,5 @@ Typically, runjob will prompt the user asking whether to submit the main job to 
 cd FVHOME/run sbatch g5das.j
 
 Note that in the particular case of x-experiment templates, the main job scripts are named according to the experiment number, e.g., x0043 as x43.j, for its main job (i.e., replace g5das.j above with x43.j).
+
+# Running Standalone Atmospheric Analysis 
