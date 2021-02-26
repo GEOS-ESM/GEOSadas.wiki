@@ -1,8 +1,8 @@
 Welcome to the GEOSadas wiki!
 
+# Setting up experiments
 
-
-The easiest why to set up an ADAS experiment is to use an existing experiment template. Such templates are available here. In the initial release of the ADAS v5.27.1_p3 the following experiment templates are available:
+The easiest why to set up an ADAS experiment is to use an existing experiment template. Such templates are available [here](https://github.com/GEOS-ESM/GEOSadas/tree/main/src/Applications/GEOSdas_App/testsuites). In the initial release of the ADAS v5.27.1_p3 the following experiment templates are available:
 
 C48f.input - C48 3DVAR
 C90C.input - C90 3DVAR
