@@ -4,13 +4,14 @@ Welcome to the GEOSadas wiki!
 
 The easiest why to set up an ADAS experiment is to use an existing experiment template. Such templates are available [here](https://github.com/GEOS-ESM/GEOSadas/tree/main/src/Applications/GEOSdas_App/testsuites). In the initial release of the ADAS v5.27.1_p3 the following experiment templates are available:
 
-C48f.input - C48 3DVAR
-C90C.input - C90 3DVAR
-C90C_replay.input - C90 hybrid 4DEnVar, with ensemble replayed to the from FP
-C90C_ens.input - C90 hybrid 4DEnVar
-x0043.input - C360 hybrid 4DEnVar; template for actual official x0043 x-test experiment
-x0044.input - C360 hybrid 4DEnVar; template for actual official x0044 x-test experiment
-prePP.input - full resolution, FP-like, Hybrid 4DEnVar
+* C48f.input - C48 3DVAR
+* C90C.input - C90 3DVAR
+* C90C_replay.input - C90 hybrid 4DEnVar, with ensemble replayed to the from FP
+* C90C_ens.input - C90 hybrid 4DEnVar
+* x0043.input - C360 hybrid 4DEnVar; template for actual official x0043 x-test experiment
+* x0044.input - C360 hybrid 4DEnVar; template for actual official x0044 x-test experiment
+* prePP.input - full resolution, FP-like, Hybrid 4DEnVar
+
 The user should copy a template of interest, make minor editing to adjust userID and location of experiment home (referred to as FVHOME), and then use the program runjob to process the template, e.g.,
 
 FULLPATH/GEOSadas/install/bin/runjob -l path_of_user_adjusted_template_.input
@@ -29,8 +30,6 @@ Note that in the particular case of x-experiment templates, the main job scripts
 
 # Brief Overview of the Experiment Home Directory
 
-
-
 The experiment home directory, referred to as FVHOME, is where all controlling scripts, resource files, and restarts live for any given ADAS experiment. This directory should be place in one of discover's nobackup disks since it typically holds large files as the run gets going.
 
 The main subdirectories under FVHOME are:
@@ -48,22 +47,24 @@ FVHOME/anasa/g5anasa.j
 
 If the user has cycled the ADAS for a few cycles, re-running any of the existing analysis can be accomplished easily by following these steps;
 
-cd FVHOME/anasa
-touch standalone.20210215_00z
-sbatch g5anasa.j
+* cd FVHOME/anasa
+* touch standalone.20210215_00z
+* sbatch g5anasa.j
 
 If the user wants to point to a case, or cases, other than the self experiment the following files need to be edited and adjusted to point to the proper experiment:
 
-FVHOME/run/bkg.acq
-FVHOME/run/satbias.acq
-FVHOME/anasa/atmens_replay.acq (in case of hybrid analysis)
+* FVHOME/run/bkg.acq
+* FVHOME/run/satbias.acq
+* FVHOME/anasa/atmens_replay.acq (in case of hybrid analysis)
 
 For example if the user experiment is named myexp and it is expected to use backgrounds from the official x-experiment x0043, the user would need to edit the files above and make changes so as,
 
-original in bkg.acq
+original in bkg.acq:
+
 /archive/u/user/myexp/ana/Y%y4/M%m2/myexp.bkg.eta.%y4%m2%d2_%h2%n2z.nc4
 
-modified
+modified:
+
 /discover/nobackup/projects/gmao/dadev/dao_it/archive/x0043/ana/Y%y4/M%m2/x0043.bkg.eta.%y4%m2%d2_%h2%n2z.nc4 => myexp.bkg.eta.%y4%m2%d2_%h2%n2z.nc4
 
 and similar for all active (non-commented) lines in these acq files.
