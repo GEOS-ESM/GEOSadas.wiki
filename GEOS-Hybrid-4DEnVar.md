@@ -18,3 +18,8 @@ The user should copy a template of interest, make minor editing to adjust userID
 **FULLPATH**/GEOSadas/install/bin/runjob -l path_of_user_adjusted_template_.input
 
 where **FULLPATH** is the remainder of the path to the GEOSadas bin directory.
+
+The existing experiment templates can be adjusted for setting experiments for a time period other than those set in the template, and the observing system can also easily be edited to accommodate users need.
+
+The more experienced users can run the base GEOSadas script, namely **fvsetup**, by hand.
+
