@@ -15,5 +15,6 @@ The easiest why to set up an ADAS experiment is to use an existing experiment te
 
 The user should copy a template of interest, make minor editing to adjust userID and location of experiment home (referred to as FVHOME), and then use the program **runjob** to process the template, e.g.,
 
-**BUILDDIR**/GEOSadas/install/bin/runjob -l path_of_user_adjusted_template_.input
+**FULLPATH**/GEOSadas/install/bin/runjob -l path_of_user_adjusted_template_.input
 
+where **FULLPATH** is the remainder of the path to the GEOSadas bin directory.
