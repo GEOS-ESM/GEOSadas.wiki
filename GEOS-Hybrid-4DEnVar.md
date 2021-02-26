@@ -28,5 +28,5 @@ Typically, runjob will prompt the user asking whether to submit the main job to 
 cd FVHOME/run
 sbatch g5das.j
 
-Note that in the particular case of x-experiment templates, the main job scripts are named according to the experiment number, e.g., x0043 has x43.j for its main job.
+Note that in the particular case of x-experiment templates, the main job scripts are named according to the experiment number, e.g., x0043 as x43.j, for its main job (i.e., replace g5das.j above with x43.j).
 
