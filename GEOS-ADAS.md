@@ -35,11 +35,12 @@ FVHOME/anasa/g5anasa.j
 
 If the user has cycle the ADAS for a few cycles, re-running any of the existing analysis can be accomplished easy by following these steps;
 
-`cd FVHOME/anasa`
-`touch standalone.20210215_00z`
-`sbatch g5anasa.j`
+cd FVHOME/anasa
+touch standalone.20210215_00z
+sbatch g5anasa.j
 
- 
+The job script will fetch the required backgrounds, observations and, in case of hybrid experiments, the corresponding ensemble of background fields forming the ensemble component of the background error covariance and it will archive the output with all files give "sa" identifiers to be distinguishable from files generated during the regular ADAS cycle.
+
 When the user wants to re-run one of the analysis of a cycle in an own experiment all that is re
 The experiment home directory, referred to as FVHOME, is where all controlling scripts, resource files, and restarts live for any given ADAS experiment. This directory should be place in one of discover's nobackup disks since it typically holds large files as the run gets going.
 
