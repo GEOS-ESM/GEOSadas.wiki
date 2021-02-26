@@ -23,3 +23,10 @@ The existing experiment templates can be adjusted for setting experiments for a 
 
 The more experienced users can run the base GEOSadas script, namely **fvsetup**, by hand.
 
+Typically, runjob will prompt the user asking whether to submit the main job to the batch system. In case the user chooses to postpone batch submission, this can be done at a later time by
+
+cd FVHOME/run
+sbatch g5das.j
+
+Note that in the particular case of x-experiment templates, the main job scripts are named according to the experiment number, e.g., x0043 has x43.j for its main job.
+
