@@ -12,3 +12,8 @@ The easiest why to set up an ADAS experiment is to use an existing experiment te
 * x0043.input        - C360 hybrid 4DEnVar; template for actual official x0043 x-test experiment
 * x0044.input        - C360 hybrid 4DEnVar; template for actual official x0044 x-test experiment
 * prePP.input        - full resolution, FP-like, Hybrid 4DEnVar
+
+The user should copy a template of interest, make minor editing to adjust userID and location of experiment home (referred to as FVHOME), and then use the program **runjob** to process the template, e.g.,
+
+**BUILDDIR**/GEOSadas/install/bin/runjob -l path_of_user_adjusted_template_.input
+
