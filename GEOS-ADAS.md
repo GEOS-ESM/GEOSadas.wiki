@@ -30,7 +30,7 @@ Note that in the particular case of x-experiment templates, the main job scripts
 
 # Brief Overview of the Experiment Home Directory
 
-The experiment home directory, referred to as FVHOME, is where all controlling scripts, resource files, and restarts live for any given ADAS experiment. This directory should be place in one of discover's nobackup disks since it typically holds large files as the run gets going.
+The experiment home directory, referred to as FVHOME, is where key controlling scripts, resource files, and restarts live for a given ADAS experiment. This directory should be place in one of discover's nobackup disks, during the setup setup above, since it typically holds large files as the run gets going.
 
 The main subdirectories under FVHOME are:
 
