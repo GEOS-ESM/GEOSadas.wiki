@@ -79,15 +79,17 @@ The standalone analysis script can also be submitted by the date and time of the
 where yyyymmdd_hh is convention for 4-digit year, 2-digit month, 2-digit day, and 2-digit (synoptic) hour, e.g., 17760704_12z. With this capability, it is also possible to run multiple standalone analyses, for different analysis intervals, simultaneously.  Writing a little scrips might be useful to handle such cases, e.g.,
 
 <syntaxhighlight lang="Shell" line='line'>
-#!/bin/csh  <br>
-set hh = 00 <br>
-set yyyy = 1776 <br>
-set mm = 07 <br>
-foreach dd ( `seq -f %02g  4 5` ) <br>
-  set this_nymdhh = ${yyyy}${mm}${dd}_${hh} <br>
-  touch standalone.${this_nymdhh}z <br>
-  sbatch --export=this_nymdhh="${this_nymdhh}" g5anasa.j <br>
-end <br>
+<pre>
+#!/bin/csh 
+set hh = 00 
+set yyyy = 1776 
+set mm = 07 
+foreach dd ( `seq -f %02g  4 5` ) 
+  set this_nymdhh = ${yyyy}${mm}${dd}_${hh} 
+  touch standalone.${this_nymdhh}z 
+  sbatch --export=this_nymdhh="${this_nymdhh}" g5anasa.j 
+end 
+</pre>
 </syntaxhighlight>
 
 In the example above, the script runs 2 instances of the analysis one for 17760704_00 and another for 17760705_00. <br>
