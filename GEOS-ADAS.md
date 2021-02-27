@@ -78,6 +78,7 @@ The standalone analysis script can also be submitted by the date and time of the
 
 where yyyymmdd_hh is convention for 4-digit year, 2-digit month, 2-digit day, and 2-digit (synoptic) hour, e.g., 17760704_12z. With this capability, it is also possible to run multiple standalone analyses, for different analysis intervals, simultaneously.  Writing a little scrips might be useful to handle such cases, e.g.,
 
+<poem>
 #!/bin/csh  <br>
 set hh = 00 <br>
 set yyyy = 1776 <br>
@@ -87,6 +88,8 @@ foreach dd ( `seq -f %02g  4 5` ) <br>
   touch standalone.${this_nymdhh}z <br>
   sbatch --export=this_nymdhh="${this_nymdhh}" g5anasa.j <br>
 end <br>
+</poem>
+
 
 In the example above, the script runs 2 instances of the analysis one for 17760704_00 and another for 17760705_00. <br>
 **CAUTION**: these parallel runs can take over the batch queue, especially if the user has high priority access, so be kind to others and do not submit more than about a few of these at a time (five or six). 
