@@ -1,5 +1,11 @@
 Welcome to the GEOSadas wiki!
 
+# Things you should know before running GEOS ADAS
+
+Although GEOS ADAS supports multiple flavors of assimilation strategies (e.g. 3DVAR, 4DVAR, 3D/4DEnVar, Hybrid 3D/4DEnvar), most entail assimilating observations using an Incremental Analysis Update (IAU; [Bloom et al. 1996](https://journals.ametsoc.org/view/journals/mwre/124/6/1520-0493_1996_124_1256_dauiau_2_0_co_2.xml), [Takacs et al. 2016](https://rmets.onlinelibrary.wiley.com/doi/abs/10.1002/qj.2786)) methodology. That is, corrections provided by its analysis solver, the Gridpoint Statistical Interpolation (GSI; e.g., [Kliest et al. 2009](https://journals.ametsoc.org/view/journals/mwre/137/3/2008mwr2623.1.xml), and references therein), are not used to update model initial conditions, but are rather turned into tendencies used to force the model for (typically) six hours; this period is sometimes referred to as the corrector step of IAU. As such, IAU also involves a so-called predictor step from which the backgrounds fields are derived for each analysis. 
+
+In its more typical workflow,  GEOS ADAS starts three hours before a synoptic hour, e.g., at 0900 UTC from background and initial condition fields available from a previous cycle; collect observations covering the subsequent six-hour interval, i.e., 0900-1500 UTC and solves GSI over this interval; increments from GSI form the IAU tendencies used to force a GEOS AGCM model integration over the six-hour interval starting from initial conditions at 0900 UTC; model initial conditions for the next cycle are written out at the end of this six-hour IAU period, i.e., at 1500 UTC; at this point, the analysis tendencies are zeroed out so that continued integration runs free from the analysis influence; background fields for the next cycle are typically collected by continuing to integrate the model (without stoping) for another six-hours, i.e., until 21000 UTC - backgrounds are written at difference frequency depending on the flavor of variational analysis being exercised. In a setting such as GEOS Forward Processing (FP), the model continues to integrate beyond the six-hour background period, all the way to the end of the desired length forecast.   
+
 # Setting up full ADAS experiments
 
 The easiest why to set up an ADAS experiment is to use an existing experiment template. Such templates are available [here](https://github.com/GEOS-ESM/GEOSadas/tree/main/src/Applications/GEOSdas_App/testsuites). In the initial release of the ADAS v5.27.1_p3 the following experiment templates are available:
@@ -38,6 +44,12 @@ The main subdirectories under FVHOME are:
 * fcst   - controls forecast issued from cycled restart (initial conditions)
 * anasa  - controls running of standalone atmospheric analysis (GSI)
 * asens  - controls running of FSOI (forecast-based sensitivities observation impact)
+
+# Running Model Forecasts with ADAS Context
+ 
+In a near-real-time setting such as that of GEOS FP (Forward Processing), model forecasts are done as extensions of the ADAS cycle. GEOS ADAS cycles typically start 
+
+Most of the experiment templates provide above are set to launch forecasts from
 
 # Running Standalone Atmospheric Analysis 
 
