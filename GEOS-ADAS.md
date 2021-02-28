@@ -76,7 +76,7 @@ The standalone analysis script can also be submitted by the date and time of the
 * touch standalone.yyyymmdd_hhz
 * sbatch --export=this_nymdhh=yyyymmdd_hh g5anasa.j
 
-where yyyymmdd_hh is convention for 4-digit year, 2-digit month, 2-digit day, and 2-digit (synoptic) hour, e.g., 17760704_12z. With this capability, it is also possible to run multiple standalone analyses, for different analysis intervals, simultaneously.  Writing a little scrips might be useful to handle such cases, e.g.,
+where yyyymmdd_hh is convention for 4-digit year, 2-digit month, 2-digit day, and 2-digit hour, e.g., 17760704_12z; hour here must be either 00, 06, 12, or 18. With this capability, it is also possible to run multiple standalone analyses, for different analysis intervals, simultaneously.  Writing a little scrips might be useful to handle such cases, e.g.,
 
 <syntaxhighlight lang="Shell" line='line'>
 <pre>
