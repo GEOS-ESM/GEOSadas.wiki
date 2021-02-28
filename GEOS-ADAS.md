@@ -10,7 +10,7 @@ The "12-hour" corrector-predictor cycle of development mode provides the most ef
 
 Another workflow for the cycle also available in GEOS ADAS, though rarely exercised, is also worthwhile mentioning. This is a workflow supporting 4DVAR-type experiments. In this case, since model trajectories need to be generated to feed in the tangent linear and adjoint models used in the GSI solver, it is more efficient to reverse the workflow described above and start the cycling by integrating the model, free from analysis tendencies, for a period of, say, 6-hours to obtained trajectory and background fields. This integration is followed by a call to the GSI 4D solver. In a single outer loop context, this solver provides increments for an integration of the model started from the same initial condition as that used to generate trajectories and background, but now using a 6-hour IAU corrector setting similar to that described previously, with model initial conditions for the next cycle being written at the end of this six-hour period. In FP-like scenarios, this integration can be extended without stoping the model to cover the whole length to the forecast; in developmemnt mode, the integration ends at the end of the IAU 6-hour period, and a new cycle in started with the model generating trajectories and backgrounds, and so on. The multiple outer-loop strategy is also accommodated in the existing workflow. 
 
-# Setting up full ADAS experiments
+# Setting up full GEOS ADAS experiments
 
 The easiest why to set up an ADAS experiment is to use an existing experiment template. Such templates are available [here](https://github.com/GEOS-ESM/GEOSadas/tree/main/src/Applications/GEOSdas_App/testsuites). In the initial release of the ADAS v5.27.1_p3 the following experiment templates are available:
 
@@ -51,7 +51,7 @@ The main subdirectories under FVHOME are:
 
 # Running Model Forecasts with ADAS Context
  
-In a near-real-time setting such as that of GEOS FP (Forward Processing), model forecasts are done as extensions of the ADAS cycle. GEOS ADAS cycles typically start 
+As mentioned in the introductory section here, in development mode, forecasts from cycled analyses and restarts are performed after the fact; they are not performed as automatic extensions to the predictor step of IAU (as done in FP-like settings). 
 
 Most of the experiment templates provide above are set to launch forecasts from
 
