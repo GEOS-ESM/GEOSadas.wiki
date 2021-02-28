@@ -49,10 +49,11 @@ The main subdirectories under FVHOME are:
 * anasa  - controls running of standalone atmospheric analysis (GSI)
 * asens  - controls running of FSOI (forecast-based sensitivities observation impact)
 
-# Running Model Forecasts with ADAS Context
+# Running Model Forecasts within the ADAS Context
  
 As mentioned in the introductory section here, in development mode, forecasts from cycled analyses and restarts are performed after the fact; they are not performed as automatic extensions to the predictor step of IAU (as done in FP-like settings). 
 
+TBD ... 
 Most of the experiment templates provide above are set to launch forecasts from
 
 # Running Standalone Atmospheric Analysis 
