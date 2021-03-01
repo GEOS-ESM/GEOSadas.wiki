@@ -51,9 +51,21 @@ The main subdirectories under FVHOME are:
 
 # Running Model Forecasts within the ADAS Context
  
-As mentioned in the introductory section here, in development mode, forecasts from cycled analyses and restarts are performed after the fact; they are not performed as automatic extensions to the predictor step of IAU (as done in FP-like settings). 
+As mentioned in the introductory section here, in development mode, forecasts from cycled analyses and restarts are performed after the fact; they are not performed as automatic extensions to the predictor step of IAU (as done in FP-like settings). However, in my of the experiment template examples provided previously, forecasts are launched automatically by the main ADAS driving scripts at 2100 and 1800 UTC. The actual forecast script lives under FVHOME/fcst/g5fcst.j.
 
-TBD ... 
+Users can also launch forecasts on their own by following steps similar to
+
+cd FVHOME/fcst
+touch forecast.19970704_09z
+sbatch g5fcst.j
+
+The length of the forecast is controlled by the CAP.rc.tmpl file under the FVHOME/fcst directory; typically set to 123 hours (5 day and 3 hours). By the default, the example above will retrieve initial conditions from the underlying (user) experiment related to FVHOME. In these cases, the IAU tendency files are retrieved as part of the initial conditions, this is because the forecast framework in ADAS integrates from the beginning of the IAU time, rather than the end of the background time. Specifically, recall from the description and example in the introductory section above that, in the case of the ADAS cycle covering the period from 0900 to 1500 UTC, and the user wanting to have a forecast from 1200 UTC, there are three possibilities to perform the forecast:
+
+Start at the initial time of the cycle, i.e., 0900 UTC
+Start at the end of the IAU corrector step, i.e., 0300 UTC
+Start at the end of the background period, i.e., 1500 UTC
+
+Forecasts issued from multiple 
 Most of the experiment templates provide above are set to launch forecasts from
 
 # Running Standalone Atmospheric Analysis 
