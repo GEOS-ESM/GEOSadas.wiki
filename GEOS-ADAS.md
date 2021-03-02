@@ -59,13 +59,16 @@ cd FVHOME/fcst <br>
 touch forecast.19970704_09z <br>
 sbatch g5fcst.j <br>
 
-The length of the forecast is controlled by the CAP.rc.tmpl file under the FVHOME/fcst directory. In the x-like experimental settings the length of the forecasts are controlled by files CAP_15.rc.tmpl and CAP_21.rc.tmpl: the former is set to run forecasts from 1500 UTC initial conditions for 33 hours; the latter controls forecasts from 2100 UTC initial conditions and is set to 123 hours (5 day and 3 hours).  The initial time of these forecasts and their corresponding length is associated with machinery for deriving observation impacts through the Forecast-based Sensitivity Observation Impact (FSOI; e.g., [Diniz and Todling 2019](https://rmets.onlinelibrary.wiley.com/doi/full/10.1002/qj.3705), and references therein); more on this in subsequent sections.
+The length of the forecast is controlled by the CAP.rc.tmpl file under the FVHOME/fcst directory. By default, the example above will retrieve initial conditions from the underlying (user) experiment related to FVHOME. In these cases, the IAU tendency files are also retrieved as part of the initial conditions, this is because the forecast framework in ADAS integrates from the beginning of the IAU period, rather than another time (see below). Specifically, in the example case in the introduction when the ADAS cycle covers the period from 0900 to 1500 UTC, forecasts from a 1200 UTC analysis can be issued in three possible ways:
+ 
+1. Starting at the end of the background period, i.e., 1500 UTC
+2. Starting at the end of the IAU corrector step, i.e., 0300 UTC
+3. Starting at the initial time of the cycle, i.e., 0900 UTC
 
-By default, the example above will retrieve initial conditions from the underlying (user) experiment related to FVHOME. In these cases, the IAU tendency files are retrieved as part of the initial conditions, this is because the forecast framework in ADAS integrates from the beginning of the IAU time, rather than the end of the background time. Specifically, recall from the description and example in the introductory section above that, in the case of the ADAS cycle covering the period from 0900 to 1500 UTC, and the user wanting to have a forecast from 1200 UTC, there are three possibilities to perform the forecast:
 
-1. Start at the initial time of the cycle, i.e., 0900 UTC
-2. Start at the end of the IAU corrector step, i.e., 0300 UTC
-3. Start at the end of the background period, i.e., 1500 UTC
+
+
+In the x-like experimental settings the length of the forecasts are controlled by files CAP_15.rc.tmpl and CAP_21.rc.tmpl: the former is set to run forecasts from 1500 UTC initial conditions for 33 hours; the latter controls forecasts from 2100 UTC initial conditions and is set to 123 hours (5 day and 3 hours).  The initial time of these forecasts and their corresponding length is associated with machinery for deriving observation impacts through the Forecast-based Sensitivity Observation Impact (FSOI; e.g., [Diniz and Todling 2019](https://rmets.onlinelibrary.wiley.com/doi/full/10.1002/qj.3705), and references therein); more on this in subsequent sections.
 
 Forecasts issued from multiple 
 Most of the experiment templates provide above are set to launch forecasts from
