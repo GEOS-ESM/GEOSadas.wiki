@@ -40,7 +40,7 @@ cd FVHOME/run sbatch g5das.j
 
 Note that in the particular case of x-experiment templates, the main job scripts are named according to the experiment number, e.g., x0043 as x43.j, for its main job (i.e., replace g5das.j above with x43.j).
 
-# Brief Overview of the Experiment Home Directory
+# Brief Overview of a GEOS ADAS Experiment Home Directory
 
 The experiment home directory, referred to as FVHOME, is where key controlling scripts, resource files, and restarts live for a given ADAS experiment. This directory should be place in one of discover's nobackup disks, during the setup setup above, since it typically holds large files as the run gets going.
 
