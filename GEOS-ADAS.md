@@ -71,8 +71,26 @@ The quickest and most economic way is (1) above since it avoids redundancy in re
 
 In the x-like experimental settings the length of the forecasts are controlled by files CAP_15.rc.tmpl and CAP_21.rc.tmpl: the former is set to run forecasts from 1500 UTC initial conditions for 33 hours; the latter controls forecasts from 2100 UTC initial conditions and is set to 123 hours (5 day and 3 hours).  The initial time of these forecasts and their corresponding length is associated with machinery for deriving observation impacts through the Forecast-based Sensitivity Observation Impact (FSOI; e.g., [Diniz and Todling 2019](https://rmets.onlinelibrary.wiley.com/doi/full/10.1002/qj.3705), and references therein); more on this in subsequent sections.
 
-Forecasts issued from multiple 
-Most of the experiment templates provide above are set to launch forecasts from
+It is simple to turn off the automatic generation of forecasts while the ADAS cycles. This is controlled by the environment variable FCSTIMES in the main ADAS job scripts (e.g., g5das.j). Commenting out the settings for this environment variable shuts off any automation in the launching of forecasts. This is sometimes useful when the batch queues are too full or the user is mainly interested in the what happens in the cycle itself. As we have seen above, forecasts can always be issued after the fact; offline.
+
+Assuming that initial conditions are available, that is, that the underlying ADAS has cycled through the period of interest, it is also possible to run multiple forecasts simultaneously.  For example, the little script below can be placed in the FVHOME/fcst directory
+
+<syntaxhighlight lang="Shell" line='line'>
+<pre>
+#!/bin/csh
+set hh = 21
+set yyyy = 1776
+set mm = 07
+foreach dd ( `seq -f %02g  4 10` )
+    set this_nymdhh = ${yyyy}${mm}${dd}_${hh}
+    touch forecast.${this_nymdhh}z
+    sbatch --export=this_nymdhh="${this_nymdhh}" g5fcst.j
+  end
+end
+</pre>
+</syntaxhighlight>
+
+and be executed at command line.
 
 # Running Standalone Atmospheric Analysis 
 
