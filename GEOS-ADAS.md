@@ -152,3 +152,5 @@ In the example above, the script runs 2 instances of the analysis one for 177607
 Note that when the submission command line with the option _this_nymdhh_ is used, the output of the standalone experiment will not be archived; the output will transfer from _tmpdir_ to subdirectories of FVHOME.
  
 # Generating FSOI from GEOS ADAS
+
+The GMAO implementation of a strategy to generate observation impacts combines the work of [Langland and Baker 2004] (https://www.tandfonline.com/doi/abs/10.3402/tellusa.v56i3.14413) and that of [Tremolet 2008](https://www.tandfonline.com/doi/abs/10.1111/j.1600-0870.2008.00349.x)
