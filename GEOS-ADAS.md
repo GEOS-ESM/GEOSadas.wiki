@@ -160,4 +160,4 @@ Whenever talking about the sensitivity of the analysis or the sensitivity of the
 x0044.fsens_twe.eta.17760703_15z+17760705_00z-17760704_00z.nc4 <br>
 x0044.fsens_twe.eta.17760703_21z+17760705_00z-17760704_00z.nc4 <br>
 
-The three date/time tags in the filenames indicate the _initial_date/time+final_fcst_date/time-analysis_date/time_
+The three date/time tags in the filenames indicate the _initial_date/time+final_fcst_date/time-analysis_date/time_. In reference to the filenames above, the refer to forecasts start six-hours apart from each other, one starting at 1500 UTC another starting at 2100 UTC of 3 Jul 1776; both forecasts end at 0000 UTC on 5 July 1776 - that is, one is a 33-hour forecast, and the other a 27-hour forecast; and both run the adjoint model (backwards in time) to generate 24-hour sensitivities valid at 0000 UTC on 4 July 1776. 
