@@ -159,3 +159,5 @@ Whenever talking about the sensitivity of the analysis or the sensitivity of the
 
 x0044.fsens_twe.eta.17760703_15z+17760705_00z-17760704_00z.nc4 <br>
 x0044.fsens_twe.eta.17760703_21z+17760705_00z-17760704_00z.nc4 <br>
+
+The three date/time tags in the filenames indicate the _initial_date/time+final_fcst_date/time-analysis_date/time_
