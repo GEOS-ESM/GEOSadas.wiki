@@ -51,15 +51,17 @@ The main subdirectories under FVHOME are:
 
 # Running Model Forecasts within the ADAS Context
  
-As mentioned in the introductory section here, in development mode, forecasts from cycled analyses and restarts are performed after the fact; they are not performed as automatic extensions to the predictor step of IAU (as done in FP-like settings). However, in my of the experiment template examples provided previously, forecasts are launched automatically by the main ADAS driving scripts at 2100 and 1800 UTC. The actual forecast script lives under FVHOME/fcst/g5fcst.j.
+As mentioned in the introductory section here, in development mode, forecasts from cycled analyses and restarts are performed after the fact; they are not performed as automatic extensions to the predictor step of IAU (as done in FP-like settings). However, in many of the experiment template examples provided previously, forecasts are launched automatically by the main ADAS driving scripts at 1500 and 2100 UTC; the corresponding 1800 and 0000 UTC analyses. The actual forecast script, _g5fcst.j_, lives under FVHOME/fcst.
 
 Users can also launch forecasts on their own by following steps similar to
 
-cd FVHOME/fcst
-touch forecast.19970704_09z
-sbatch g5fcst.j
+cd FVHOME/fcst <br>
+touch forecast.19970704_09z <br>
+sbatch g5fcst.j <br>
 
-The length of the forecast is controlled by the CAP.rc.tmpl file under the FVHOME/fcst directory; typically set to 123 hours (5 day and 3 hours). By the default, the example above will retrieve initial conditions from the underlying (user) experiment related to FVHOME. In these cases, the IAU tendency files are retrieved as part of the initial conditions, this is because the forecast framework in ADAS integrates from the beginning of the IAU time, rather than the end of the background time. Specifically, recall from the description and example in the introductory section above that, in the case of the ADAS cycle covering the period from 0900 to 1500 UTC, and the user wanting to have a forecast from 1200 UTC, there are three possibilities to perform the forecast:
+The length of the forecast is controlled by the CAP.rc.tmpl file under the FVHOME/fcst directory. In the x-like experimental settings the length of the forecasts are controlled by files CAP_15.rc.tmpl and CAP_21.rc.tmpl: the former is set to run forecasts from 1500 UTC initial conditions for 33 hours; the latter controls forecasts from 2100 UTC initial conditions and is set to 123 hours (5 day and 3 hours).  The initial time of these forecasts and their corresponding length is associated with machinery for deriving observation impacts through the Forecast-based Sensitivity Observation Impact (FSOI; e.g., [Diniz and Todling 2019](https://rmets.onlinelibrary.wiley.com/doi/full/10.1002/qj.3705), and references therein); more on this in subsequent sections.
+
+By default, the example above will retrieve initial conditions from the underlying (user) experiment related to FVHOME. In these cases, the IAU tendency files are retrieved as part of the initial conditions, this is because the forecast framework in ADAS integrates from the beginning of the IAU time, rather than the end of the background time. Specifically, recall from the description and example in the introductory section above that, in the case of the ADAS cycle covering the period from 0900 to 1500 UTC, and the user wanting to have a forecast from 1200 UTC, there are three possibilities to perform the forecast:
 
 1. Start at the initial time of the cycle, i.e., 0900 UTC
 2. Start at the end of the IAU corrector step, i.e., 0300 UTC
