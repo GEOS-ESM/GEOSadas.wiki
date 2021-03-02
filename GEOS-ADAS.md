@@ -170,6 +170,7 @@ Just as seen in previous cases for offline forecasts and standalone analyses, he
 
 <syntaxhighlight lang="Shell" line='line'>
 <pre>
+#!/bin/csh
 set yyyymm = 177607
 set hh = 00
 foreach dd (`seq -f %02g 3 5`)
