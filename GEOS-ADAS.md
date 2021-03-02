@@ -153,4 +153,4 @@ Note that when the submission command line with the option _this_nymdhh_ is used
  
 # Generating FSOI from GEOS ADAS
 
-The GMAO implementation of a strategy to generate observation impacts combines the work of [Langland and Baker (2004)](https://www.tandfonline.com/doi/abs/10.3402/tellusa.v56i3.14413) and that of [Tremolet (2008)](https://www.tandfonline.com/doi/abs/10.1111/j.1600-0870.2008.00349.x)
+The GMAO implementation of a strategy to generate observation impacts combines the work of [Langland and Baker (2004)](https://www.tandfonline.com/doi/abs/10.3402/tellusa.v56i3.14413) and that of [Tremolet (2008)](https://www.tandfonline.com/doi/abs/10.1111/j.1600-0870.2008.00349.x) through the so-called Forecast-based Sensitivity Observation Impact (FSOI) methodology. 
