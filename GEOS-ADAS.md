@@ -166,3 +166,16 @@ The final step in deriving observation impacts involves processing the forecast 
 
 sbatch --export=this_nymdhh="17760704_00" g5asens.j
 
+Just as seen in previous cases for offline forecasts and standalone analyses, here too, these analysis sensitivity jobs can be submitted in parallel. A simple script place in the FVHOME/asens directory
+
+<syntaxhighlight lang="Shell" line='line'>
+<pre>
+set yyyymm = 177607
+set hh = 00
+foreach dd (`seq -f %02g 3 5`)
+  sbatch --export=this_nymdhh="${yyyymm}${dd}_${hh}" g5asens.j
+end
+</pre>
+</syntaxhighlight>
+
+and executed at command line will do the job -- the case above submits three such jobs simultaneously. **CAUTION**: again must be exercised to not overtake the batch system, especially from users with access to high priority.
