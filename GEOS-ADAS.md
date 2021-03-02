@@ -81,7 +81,7 @@ Assuming that initial conditions are available, that is, that the underlying ADA
 set hh = 21
 set yyyy = 1776
 set mm = 07
-foreach dd ( `seq -f %02g  4 10` )
+foreach dd ( `seq -f %02g  1 6` )
     set this_nymdhh = ${yyyy}${mm}${dd}_${hh}
     touch forecast.${this_nymdhh}z
     sbatch --export=this_nymdhh="${this_nymdhh}" g5fcst.j
@@ -90,7 +90,8 @@ end
 </pre>
 </syntaxhighlight>
 
-and be executed at command line.
+and executed at command line. In this example,  seven forecast jobs are submitted to the batch queue for the 0000 UTC analyses from 1-7 July 1776. The user should know that in this mode (i.e., when a date and time is passed at command line to the g5fcst.j script), no automatic archiving of the output from the forecasts will take place; all output will be left under FVHOME/prog. <br>
+**CAUTION**: Depending on the level of priority queue these parallel forecasts can overtake the batch system, please be considered to others and run only a handful of these at a time.
 
 # Running Standalone Atmospheric Analysis 
 
