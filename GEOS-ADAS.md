@@ -183,6 +183,8 @@ end
 
 and executed at command line will do the job -- the case above submits three such jobs simultaneously. **CAUTION**: again must be exercised to not overtake the batch system, especially from users with access to high priority.
 
+### Alternative Verification for FSOI Calculation
+
 # Additional Features and Capabilities
 
 ## Analysis Increment Sensitivity to Observations
