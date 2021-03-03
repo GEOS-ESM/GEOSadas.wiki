@@ -189,17 +189,18 @@ and executed at command line will do the job -- the case above submits three suc
 
 Say, sensitivity on the analysis increment at 20130115_00z is to be calculated:
 
-a) touch a file named <br>
-      standalone.20130115_00z+20130115_00z-20130115_00z <br>
-   under the FVHOME/asens directory <br>
-b) as with regular analysis sensitivity runs, this calculation uses <br>
-       gsi_sens.rc.tmpl as driver of adjoint-GSI <br>
-    note: output ODS files will show up under Y2013/M01/D15/H00 with name <br>
-          type imp1_inc <br>
-    c) if user wants to apply an initadj-like norm to the increment: <br>
-       copy an existing initadj.rc to $FVHOME/asens/initadj4inc.rc and edit at will <br>
-    d) look in fvpsas.rc to properly set reference_eta_filename and <br>
-       verifcation_eta_filename <br>
-       entries. <br>
-    e) make sure ana.acq brings in your reference and verification states
-
+<pre>
+a) touch a file named 
+      standalone.20130115_00z+20130115_00z-20130115_00z 
+   under the FVHOME/asens directory 
+b) as with regular analysis sensitivity runs, this calculation uses 
+       gsi_sens.rc.tmpl as driver of adjoint-GSI 
+    note: output ODS files will show up under Y2013/M01/D15/H00 with name 
+          type imp1_inc 
+c) if user wants to apply an initadj-like norm to the increment: 
+       copy an existing initadj.rc to $FVHOME/asens/initadj4inc.rc and edit at will 
+d) look in fvpsas.rc to properly set reference_eta_filename and 
+       verifcation_eta_filename 
+   entries. 
+e) make sure ana.acq brings in your reference and verification states
+</pre>
