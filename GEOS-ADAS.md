@@ -185,6 +185,8 @@ and executed at command line will do the job -- the case above submits three suc
 
 ### Alternative Verification for FSOI Calculation
 
+    # WARNING: working on this section - 
+
 say your control is (my) x0044, and all you want from your experiment is that when it is calculating FSOI it uses for verification your experiment, say x0044_yz. The follow is what you need to do:
  
 Edit the file asm.acq in the run directory and replace
