@@ -213,7 +213,7 @@ Another possibility is that a user might want to calculate FSOI with respect to 
 
 in the file FVHOME/fcst/g5fcst.j. This cases the scripts to look at the file ana.acq in FVHOME/run instead of asm.acq. Just as before, it is possible to verify against an alternative analysis (from a unrelated experiment) but in this case editing ana.acq, instead of asm.acq.
 
-User should know that there has been a lot of experimentation comparing FSOI verified against the assimilation versus that verified against the analysis.  Although the level of forecast errors, say 24 and 30 hours, changes when the verification changes, the actual total impact - basically the difference between 24 and 30 hours errors - does not change. The observation impact for different classes of observations also does not change in any significant way. This is not to say that verifying against an independent experiment does not change results; that is a different matter.
+Users should know that there has been a lot of experimentation done comparing FSOI verified against the assimilation versus that verified against the analysis.  Although the level of forecast errors, say the 24 and 30 hour errors change when the verification changes, the actual total impact - basically the difference between the 24 and 30 hours errors - does not change. The split of the impact into various  observation classes also does not change in any significant way. This is not to say that verifying against an _independent_ experiment does not change results; that is a different matter; results certainly change.
 
 # Additional Features and Capabilities
 
