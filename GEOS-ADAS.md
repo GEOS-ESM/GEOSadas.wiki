@@ -187,9 +187,33 @@ and executed at command line will do the job -- the case above submits three suc
 
     # WARNING: working on this section - 
 
-say your control is (my) x0044, and all you want from your experiment is that when it is calculating FSOI it uses for verification your experiment, say x0044_yz. The follow is what you need to do:
- 
-Edit the file asm.acq in the run directory and replace
+By default the verification used for FSOI is given by results from the experiment running FSOI, i.e., self verification. Recall that FSOI involves defining an aspect of the forecast to be evaluated. This is typically represented as a quadratic quantity:
+
+J= < e’ C e >, 
+
+with e = xf – xv; xf the vector of forecast fields at given time; and xv the vector of verification fields valid at that same time. By default the file asm.acq under FVHOME/run controls the verification and points to self, that is, assuming user USER runs experiment MYEXP, and output gets stored in the archive, asm.acq looks like:
+
+`/archive/u/USER/MYEXP/ana/Y%y4/M%2/MYEXP.asm.eta.%y4%m2%d2_%h2%n2z.nc4`
+
+Suppose the users wants to, instead, verify against FP (e.g., f5127_fp). All that needs to be done is for the user to:
+
+1. Edit asm.acq so that it looks like:
+
+`/home/dao_ops/f5271_fp/run/.../archive/ana/Y%y4/M%2/f5271_fp.asm.eta.%y4%m2%d2_%h2%n2z.nc4`
+
+and
+
+2. Edit FVHOME/fcst/g5fcst.j and add the following env variable:
+
+setenv VEXPID f5271_fp
+
+
+
+Without IAU, the most common (self) verification is given by the analysis, i.e., xv = xa. With IAU, as the discussion earlier described, there are two valid states at the time of the analysis, one being the analysis it self and another being the output of out model integration at the time of the analysis during the 6-hour IAU period. We refer to this as the  assimilated state. This has the advantage of being (partially) initialized (this is the function of IAU), and the longer the lead time of the forecast, the closer the assimilated state is to the analysis.
+
+It is possible to redefine the verification for FSOI purposes following two simple steps: 
+
+1. Edit the file asm.acq in the run directory and replace
 
 `/archive/u/yzhu/x0044_yz/ana/Y%y4/M%2/x0044_yz.asm.eta.%y4%m2%d2_%h2%n2z.nc4`
 
