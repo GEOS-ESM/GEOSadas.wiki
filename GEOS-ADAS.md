@@ -185,6 +185,28 @@ and executed at command line will do the job -- the case above submits three suc
 
 ### Alternative Verification for FSOI Calculation
 
+say your control is (my) x0044, and all you want from your experiment is that when it is calculating FSOI it uses for verification your experiment, say x0044_yz. The follow is what you need to do:
+ 
+Edit the file asm.acq in the run directory and replace
+
+`/archive/u/yzhu/x0044_yz/ana/Y%y4/M%2/x0044_yz.asm.eta.%y4%m2%d2_%h2%n2z.nc4`
+
+with
+
+`/discover/nobackup/projects/gmao/dadev/rtodling/archive/x0044/ana/Y%y4/M%m2/x0044.asm.eta.%y4%m2%d2_%h2%n2z.nc4`
+
+Edit fcst/g5fcst.j and add the following env setting:
+
+setenv VEXPID x0044
+ 
+These are it. These are the only two things you need to change. You should not change bkg.acq, satbias.acq, asens.acq … none of these. All these files should still be pointing to your own experiment – not to the control. If you change these files to point to my run (the control) you’ll be running FSOI for the control – and that is not what you want to do.
+ 
+Just FYI, the file ana.acq is similar to asm.acq except that it points to the ana.eta files in place of the asm.eta files.  The point is this: by default, we verify forecasts against the asm fields. This means that the calculation of the FSOI J is done with the verification set to asm: J= < e’ C e >, for e = xf – xv, with xv = asm. We can alternatively, calculate FSOI against the analysis, that is xv = ana; this can be done by adding the following env variable to fcst/g5fcst.j
+ 
+setenv FCSTVERIFY ana
+ 
+You should know that I have done quite a lot of experimentation calculating FSOI w/ verification again ana or asm … the total FSOI does not change in any significant way; and the change in FSOI when we look at different instruments does not change significantly either. As a matter of fact, this is an experiment that I do from time to time, over and again – to make sure that things are qualitatively the same regardless of the verification. The reason the default is asm is simply that this is consistent for how we typically verify forecasts at GMAO.
+
 # Additional Features and Capabilities
 
 ## Analysis Increment Sensitivity to Observations
