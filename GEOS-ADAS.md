@@ -207,31 +207,13 @@ and
 
 setenv VEXPID f5271_fp
 
+Another possibility is that a user might want to calculate FSOI with respect to the analysis rather than the assimilation fields. Recall from the presentation earlier that under IAU there are two states valid at say, a synoptic hour: the analysis and the assimilation. The first one is the state produced by simply adding the GSI increment to the original background field, the second corresponds to the output of the model integration within the IAU 6-hour period. By default, we verify against the assimilation, but changing to verify against the analysis requires simple the definition of the following env variable
 
+`setenv FCSTVERIFY ana`
 
-Without IAU, the most common (self) verification is given by the analysis, i.e., xv = xa. With IAU, as the discussion earlier described, there are two valid states at the time of the analysis, one being the analysis it self and another being the output of out model integration at the time of the analysis during the 6-hour IAU period. We refer to this as the  assimilated state. This has the advantage of being (partially) initialized (this is the function of IAU), and the longer the lead time of the forecast, the closer the assimilated state is to the analysis.
+in the file FVHOME/fcst/g5fcst.j. This cases the scripts to look at the file ana.acq in FVHOME/run instead of asm.acq. Just as before, it is possible to verify against an alternative analysis (from a unrelated experiment) but in this case editing ana.acq, instead of asm.acq.
 
-It is possible to redefine the verification for FSOI purposes following two simple steps: 
-
-1. Edit the file asm.acq in the run directory and replace
-
-`/archive/u/yzhu/x0044_yz/ana/Y%y4/M%2/x0044_yz.asm.eta.%y4%m2%d2_%h2%n2z.nc4`
-
-with
-
-`/discover/nobackup/projects/gmao/dadev/rtodling/archive/x0044/ana/Y%y4/M%m2/x0044.asm.eta.%y4%m2%d2_%h2%n2z.nc4`
-
-Edit fcst/g5fcst.j and add the following env setting:
-
-setenv VEXPID x0044
- 
-These are it. These are the only two things you need to change. You should not change bkg.acq, satbias.acq, asens.acq … none of these. All these files should still be pointing to your own experiment – not to the control. If you change these files to point to my run (the control) you’ll be running FSOI for the control – and that is not what you want to do.
- 
-Just FYI, the file ana.acq is similar to asm.acq except that it points to the ana.eta files in place of the asm.eta files.  The point is this: by default, we verify forecasts against the asm fields. This means that the calculation of the FSOI J is done with the verification set to asm: J= < e’ C e >, for e = xf – xv, with xv = asm. We can alternatively, calculate FSOI against the analysis, that is xv = ana; this can be done by adding the following env variable to fcst/g5fcst.j
- 
-setenv FCSTVERIFY ana
- 
-You should know that I have done quite a lot of experimentation calculating FSOI w/ verification again ana or asm … the total FSOI does not change in any significant way; and the change in FSOI when we look at different instruments does not change significantly either. As a matter of fact, this is an experiment that I do from time to time, over and again – to make sure that things are qualitatively the same regardless of the verification. The reason the default is asm is simply that this is consistent for how we typically verify forecasts at GMAO.
+User should know that there has been a lot of experimentation comparing FSOI verified against the assimilation versus that verified against the analysis.  Although the level of forecast errors, say 24 and 30 hours, changes when the verification changes, the actual total impact - basically the difference between 24 and 30 hours errors - does not change. The observation impact for different classes of observations also does not change in any significant way. This is not to say that verifying against an independent experiment does not change results; that is a different matter.
 
 # Additional Features and Capabilities
 
