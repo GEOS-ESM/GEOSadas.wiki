@@ -238,8 +238,6 @@ e) make sure ana.acq brings in your reference and verification states
 </pre>
 
 
-## Overwriting Satellite Databased with User's Own Changes
-
 ## Replaying ADAS to Given Analyses
 
 ## Replaying ADAS to Given Aerosol Analyses
