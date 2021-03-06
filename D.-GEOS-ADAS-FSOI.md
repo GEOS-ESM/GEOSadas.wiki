@@ -34,16 +34,16 @@ and executed at command line will do the job -- the case above submits three suc
 ### Norm Specification
 
 A blurb on the mathematical formulation for the FSOI procedure implemented in GEOS ADAS is given [here](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/GEOSADAS-DOC/v1/fsoi_theory_p1.pdf). 
-This is typically represented as a quadratic quantity:
+The forecast verification measure evaluated in FSOI is defined through a quadratic quantity of the form:
 
-J= < e’ C e >, 
+J = < e’ C e >, 
 
-with e = xf – xv; xf the vector of forecast fields at given time; and xv the vector of verification fields valid at that same time. 
+with e = xf – xv; xf the vector of forecast fields at given time; and xv the vector of verification fields valid at that same time. The procedure involves differentiation of this quantity which in GEOS ADAS performed by a program called _initadj.x_. This program requires the resource file _initadj.rc_ mentioned previously. Its default setting correspond to defining the matrix C above as a linearized version of the moist total energy; alternative options are also available and indicated in the file itself. The program takes two vector fields xf and xv and generate the gradient of J, which is written out to a file whose template name is
 
-The essential aspect of the forecast employed by the methodology is control by a program called initadj.x. This program requires the resource file initadj.rc file mentioned previously. Its default setting correspond to use of a linearized version of the moist total energy.
+`%s.Jgradf_NORM.eta.%y4%m2%d2_%h2z+%y4%m2%d2_%h2z.nc4`
 
+where NORM a specific three-character identifier of the selection made in _initadj.rc_, the default being _twe_, the moist energy form cited above.
 ### Alternative Verification for FSOI Calculation
-
 
 By default the verification used for FSOI is given by results from the experiment running FSOI, i.e., self verification. Recall that FSOI involves defining an aspect of the forecast to be evaluated. 
 
