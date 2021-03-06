@@ -33,18 +33,20 @@ and executed at command line will do the job -- the case above submits three suc
 
 ### Norm Specification
 
-A blurb on the mathematical formulation for the FSOI procedure implemented in GEOS ADAS is given here. The essential aspect of the forecast employed by the methodology is control by a program called initadj.x. This program requires the resource file initadj.rc file mentioned previously. Its default setting correspond to use of a linearized version of the moist total energy.
+A blurb on the mathematical formulation for the FSOI procedure implemented in GEOS ADAS is given . 
+This is typically represented as a quadratic quantity:
+
+J= < e’ C e >, 
+
+with e = xf – xv; xf the vector of forecast fields at given time; and xv the vector of verification fields valid at that same time. 
+
+The essential aspect of the forecast employed by the methodology is control by a program called initadj.x. This program requires the resource file initadj.rc file mentioned previously. Its default setting correspond to use of a linearized version of the moist total energy.
 
 ### Alternative Verification for FSOI Calculation
 
 
 By default the verification used for FSOI is given by results from the experiment running FSOI, i.e., self verification. Recall that FSOI involves defining an aspect of the forecast to be evaluated. 
 
-This is typically represented as a quadratic quantity:
-
-J= < e’ C e >, 
-
-with e = xf – xv; xf the vector of forecast fields at given time; and xv the vector of verification fields valid at that same time. 
 
 By default the file asm.acq under FVHOME/run controls the verification and points to self, that is, assuming user USER runs experiment MYEXP, and output gets stored in the archive, asm.acq looks like:
 
