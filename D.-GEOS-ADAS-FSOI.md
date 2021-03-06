@@ -74,7 +74,9 @@ Users should know that there has been a lot of experimentation done comparing FS
 
 ### A few more specifics on the GEOS ADAS approach to FSOI
 
-There are multiple ways to implement traditional FSOI. By traditional here it is meant implementations applied to variational data assimilation strategies such as that of the hybrid 4DEnVar employed in the GSI GEOS ADAS. A brief summary of the main approaches appears [here] (https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/GEOSADAS-DOC/v1/fsoi_theory_p2.pdf).   
+There are multiple ways to implement traditional FSOI. By traditional here it is meant implementations applied to variational data assimilation strategies such as that of the hybrid 4DEnVar employed in the GSI GEOS ADAS. A brief summary of the main approaches appears [here](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/GEOSADAS-DOC/v1/fsoi_theory_p2.pdf). In short, GMAO follows a recompilation strategy which requires the analysis solver (GSI) to be used to minimize a cost similar to that used in the forward, regular, ADAS, but with a term replacement that corresponds to redefining the righ-hand-side of solver. 
+
+A faster solution to FSOI that specifically relies on the Lanczos vectors corresponding to the approximate Hessian inversion performed in the forward GSI is also available as an alternative method to calculate FSOI in GSI. However, this choice requires storing the Lanczos vectors of the forward minimization, for as many outer loops as employed in the minimization. As it stands, this amounts to a considerably large output from the forward GSI, as files are written for each vector and each processor, for example, saving 75 vectors (total between the two outer loops) in the present 672 PE MPI configuration of the analysis, require storing 50400 files, this is found to be more cumbersome than simply re-running the solver. 
 
 ### Analysis Increment Sensitivity to Observations
 
