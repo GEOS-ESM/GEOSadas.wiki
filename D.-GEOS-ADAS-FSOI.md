@@ -42,17 +42,17 @@ with e = xf – xv; xf the vector of forecast fields at given time; and xv the v
 
 `%s.Jgradf_NORM.eta.%y4%m2%d2_%h2z+%y4%m2%d2_%h2z.nc4`
 
-where NORM a specific three-character identifier of the selection made in _initadj.rc_, the default being _twe_, the moist energy form cited above.
+where NORM is a specific three-character identifier of the selection made in _initadj.rc_, the default being _twe_, the moist energy form cited above.
+
 ### Alternative Verification for FSOI Calculation
 
-By default the verification used for FSOI is given by results from the experiment running FSOI, i.e., self verification. Recall that FSOI involves defining an aspect of the forecast to be evaluated. 
-
-
-By default the file asm.acq under FVHOME/run controls the verification and points to self, that is, assuming user USER runs experiment MYEXP, and output gets stored in the archive, asm.acq looks like:
+By default the verification (xv) used for constructing the J measure of FSOI is a self verification. In the usual ADAS settings, the file _asm.acq_ under FVHOME/run controls this verification and points to the assimilation state found under,
 
 `/archive/u/USER/MYEXP/ana/Y%y4/M%2/MYEXP.asm.eta.%y4%m2%d2_%h2%n2z.nc4`
 
-Suppose the users wants to, instead, verify against FP (e.g., f5127_fp). All that needs to be done is for the user to:
+assuming user USER runs experiment MYEXP, and output gets stored in the archive.
+
+It is possible to replace the verification with that provided by another experiment (not self verifying), as for example, GEOS FP (say, f5127_fp). All that needs to be done in this case is for the user to:
 
 1. Edit asm.acq so that it looks like:
 
