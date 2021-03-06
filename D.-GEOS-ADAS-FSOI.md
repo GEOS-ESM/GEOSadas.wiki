@@ -33,7 +33,7 @@ and executed at command line will do the job -- the case above submits three suc
 
 ### Norm Specification
 
-A blurb on the mathematical formulation for the FSOI procedure implemented in GEOS ADAS is given . 
+A blurb on the mathematical formulation for the FSOI procedure implemented in GEOS ADAS is given [here](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/GEOSADAS-DOC/v1/fsoi_theory_p1.pdf). 
 This is typically represented as a quadratic quantity:
 
 J= < e’ C e >, 
