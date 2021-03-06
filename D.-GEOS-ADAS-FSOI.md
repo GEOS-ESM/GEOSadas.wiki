@@ -93,3 +93,4 @@ d) look in fvpsas.rc to properly set reference_eta_filename and
 e) make sure ana.acq brings in your reference and verification states
 </pre>
 
+### Ensemble-based (Adjoint-free) FSOI
