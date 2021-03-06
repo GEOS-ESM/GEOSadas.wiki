@@ -72,6 +72,9 @@ in the file FVHOME/fcst/g5fcst.j. This cases the scripts to look at the file ana
 
 Users should know that there has been a lot of experimentation done comparing FSOI verified against the assimilation versus that verified against the analysis.  Although the level of forecast errors, say the 24 and 30 hour errors change when the verification changes, the actual total impact - basically the difference between the 24 and 30 hours errors - does not change. The split of the impact into various  observation classes also does not change in any significant way. This is not to say that verifying against an _independent_ experiment does not change results; that is a different matter; results certainly change.
 
+### A few more specifics on the GEOS ADAS approach to FSOI
+
+There are multiple ways to implement traditional FSOI. By traditional here it is meant implementations applied to variational data assimilation strategies such as that of the hybrid 4DEnVar employed in the GSI GEOS ADAS. A brief summary of the main approaches appears [here] (https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/GEOSADAS-DOC/v1/fsoi_theory_p2.pdf).   
 
 ### Analysis Increment Sensitivity to Observations
 
