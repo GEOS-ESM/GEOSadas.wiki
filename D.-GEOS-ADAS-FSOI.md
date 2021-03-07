@@ -98,4 +98,6 @@ d) look in fvpsas.rc to properly set reference_eta_filename and
 e) make sure ana.acq brings in your reference and verification states
 </pre>
 
-### Ensemble-based (Adjoint-free) FSOI
+### Ensemble-based (model adjoint-free) FSOI
+
+As seen above, the first requirement of implementing traditional FSOI is the availability of an adjoint model of the tangent linear model of the nonlinear forward atmospheric general circulation model.  GMAO has had numerous versions of such from the original implementation of FSOI relying on the [Giering et al. (2006)](https://link.springer.com/chapter/10.1007/3-540-28438-9_24) written for the regular latitude-longitude finite-volume hydrodynamics of [Lin (2004)](https://journals.ametsoc.org/view/journals/mwre/132/10/1520-0493_2004_132_2293_avlfdc_2.0.co_2.xml), to its present cubed-sphere finite-volume hydrodynamics version (e.g., [Holdaway et al. (2014)](https://journals.ametsoc.org/view/journals/mwre/142/1/mwr-d-13-00193.1.xml).
