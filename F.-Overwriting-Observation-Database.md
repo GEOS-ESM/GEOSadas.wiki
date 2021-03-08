@@ -12,9 +12,19 @@ in the Git build they are found under:
 
 The available databases are:
 
-(i) gmao_convinfo.db  -- prototype database handling the conventional observing system (not used at the moment) <br>
-(ii) gmao_satinfo.db  -- satellite radiance observations <br>
-(iii) gmao_ozinfo.db  -- satellite ozone observations <br>
-(iv) gmao_pcscaling.db -- scaling of satellite radiance bias correction (very recently introduced in ADAS) 
+(i) gmao_convinfo.db (MKSICN_SIDB_ - prototype database handling the conventional observing system (not used at the moment) <br>
+(ii) gmao_satinfo.db (MKSI_SIDB) - satellite radiance observations <br>
+(iii) gmao_ozinfo.db (MKSIOZ_SIDB) - satellite ozone observations <br>
+(iv) gmao_pcscaling.db - scaling of satellite radiance bias correction (very recently introduced in ADAS) 
  
-As mentioned above the two main databases are (ii) and (iii). The names above are subdirectories of the build etc directory. 
+As mentioned above the two main databases are (ii) and (iii). The names above are subdirectories of the build etc directory.  
+
+When the need for modifying one (or more of the) database arises, the user should copy the database of interest and define a corresponding env variable (names in parenthesis above) in the ADAS configuration file FVDAS_Run_Config (found under FVHOME/run directory or any experiment).
+
+For example, say the user wants to investigate the consequences of adding channels 1-3 of AMSU-A from various platforms. A good place to put a copy of the  _gmao_satinfo.db_ database is FVHOME/run. In this case, the user should add the line:
+
+setenv MKSI_SIDB $FVHOME/run/gmao_satinfo.db
+
+to the bottom of the FVHOME/run/FVDAS_Run_Config.
+
+**WARNING**: it is recommended the above settings be added to FVDAS_Run_Config rather than to, say, the main ADAS job script since other procedures also use the database, and if not done globally there will be inconsistency in how various procedures use the input data. For example, in case a adding the user-specific settings to the main ADAS script and a hybrid system being exercise, consistency would require the same env setting to be added to the ensemble ADAS script. Similarly, if the user decides to exercise the standalone analysis for the experiment using the modified input database, the standalone script would also need to be edited for consistency. Since FVDAS_Run_Config is source in all procedures, it represents the best and only consistent place to have the env setting added to.
