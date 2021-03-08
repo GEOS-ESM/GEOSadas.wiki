@@ -2,5 +2,5 @@
 
 ## Replaying ADAS to alternative analyses
 
-## Replaying ADAS to alternative aerosol analysis
+## Replaying ADAS to alternative aerosol analyses
 
