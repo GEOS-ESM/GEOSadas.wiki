@@ -12,9 +12,9 @@ in the Git build they are found under:
 
 The available databases are:
 
-(i) gmao_convinfo.db  -- prototype database handling the conventional observing system (not used at the moment)
-(ii) gmao_satinfo.db  -- satellite radiance observations
-(iii) gmao_ozinfo.db  -- satellite ozone observations
-(iv) gmao_pcscaling.db -- scaling of satellite radiance bias correction (very recently introduced in ADAS)
+(i) gmao_convinfo.db  -- prototype database handling the conventional observing system (not used at the moment) <br>
+(ii) gmao_satinfo.db  -- satellite radiance observations <br>
+(iii) gmao_ozinfo.db  -- satellite ozone observations <br>
+(iv) gmao_pcscaling.db -- scaling of satellite radiance bias correction (very recently introduced in ADAS) 
  
 As mentioned above the two main databases are (ii) and (iii). The names above are subdirectories of the build etc directory. 
