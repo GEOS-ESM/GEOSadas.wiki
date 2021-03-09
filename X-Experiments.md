@@ -1,5 +1,5 @@
 
-List of X-Experiments
+### List of X-Experiments
 Exp Name | Period                      | Tag/Version         | Storage |  Strategy | Blurb | 
 :------: | :--------:                  | :---------:         | :---    | :----     | :---  |
 [x0027_ctl](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0027_ctl/)   | Winter 2019-20 | EnADAS-5_17_0p5    |
@@ -14,7 +14,7 @@ x0044    | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1_p3  | PRJ/dadev/rtodlin
           
 Note: PRJ stands for /discover/nobackup/projects/gmao <br>
 
-Forward Processing Upgrades as Consequence of X-Experiments
+### Forward Processing Upgrades as Consequence of X-Experiments
 FP    | Tag/Version  | date   | X-Exp Baseline | Main Feature
 :--:  | :---:        | :---:  | :---: | :--- | 
 f516_fp | GEOSadas-5_16_0_p5 | 01 Nov 2016 |  xxx  | Hybrid 3DEnVar | 
@@ -24,22 +24,22 @@ f522_fp | GEOSadas-5_22_0_p9 | 13 Mar 2019 |  xxx    | [see](#x0039) |
 f525_fp | GEOSadas-5_25_1_p6 | 30 Jan 2020 |  x0039(p5/p6)  | [see](#x0039) | 
 f5271_fp | GEOSadas-5_27_1_p2 | 25 Jan 2021 |  x0044  | [see](#x0044) | 
 
-### <a name="x0035_Aana"></a> x0035_Aana
+#### <a name="x0035_Aana"></a> x0035_Aana
 
-### <a name="x0039"></a> x0039
+#### <a name="x0039"></a> x0039
 
-### <a name="x0039_p6"></a> x0039_p6 blurb
+#### <a name="x0039_p6"></a> x0039_p6 blurb
 
-### <a name="x0041"></a> x0041
+#### <a name="x0041"></a> x0041
 
-### <a name="x0042"></a> x0042
+#### <a name="x0042"></a> x0042
 
-### <a name="x0042c2"></a> x0042c2
+#### <a name="x0042c2"></a> x0042c2
 
-### <a name="x0042t1"></a> x0042t1
+#### <a name="x0042t1"></a> x0042t1
 
-### <a name="x0043"></a> x0043 blurb
+#### <a name="x0043"></a> x0043 blurb
 
-### <a name="x0044"></a> x0044 blurb
+#### <a name="x0044"></a> x0044 blurb
 
 
