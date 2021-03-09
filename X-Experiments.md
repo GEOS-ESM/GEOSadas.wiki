@@ -16,8 +16,8 @@ x0044    | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1_p3  | PRJ/dadev/rtodlin
 Forward Processing Upgrades as Consequence of X-Experiments
 FP Tag/Version  | date   | X-Exp Baseline | Main Feature
    :---:        | :---:  | :---: | :--- | 
-GEOSadas-5_16_0_p5 | 01 Nov 2016 |  xxx    | Hybrid 3DEnVar | 
-GEOSadas-5_17_0_p5 | 24 Jan 2017 |  xxx    | Hybrid 4DEnVar | 
+GEOSadas-5_16_0_p5 | 01 Nov 2016 |  x0005  | Hybrid 3DEnVar | 
+GEOSadas-5_17_0_p5 | 24 Jan 2017 |  xxx    | [Hybrid 4DEnVar](https://gmao.gsfc.nasa.gov/pubs/docs/Todling1019.pdf) | 
 GEOSadas-5_27_1_p2 | 25 Jan 2021 |  x0044  | [See](#x0044) | 
 
 
