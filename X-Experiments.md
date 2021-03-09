@@ -18,8 +18,8 @@ x0044    | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1_p3  | PRJ/dadev/rtodlin
           
 
 
-### x0041-Blurb: <br id="x0041">
-Something here
+### x0041-Blurb: {: id="foo"}
+Something here 
 
 ### x0042-Blurb:  <br id="x0042">
 Something here
@@ -29,3 +29,6 @@ Something here
 
 ### x0044-Blurb:  <br id="x0044">
 Something here
+
+
+I want this to link to foo](#foo)
