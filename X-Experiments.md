@@ -18,7 +18,7 @@ Note: PRJ stands for /discover/nobackup/projects/gmao <br>
 ### Key Forward Processing Upgrades and Corresponding X-Experiments
 FP    | Tag/Version  | date   | X-Exp Baseline | Main Feature
 :--:  | :---:        | :---:  | :---: | :--- | 
-e513_fp | GEOSadas-5_13_1_p2 | ??          |  xxx  | Hybrid 3DEnVar | 
+e513_fp | GEOSadas-5_13_1_p2 | ??          |  x0016  | Hybrid 3DEnVar | 
 f516_fp | GEOSadas-5_16_0_p5 | 01 Nov 2016 |  xxx  | 12.5 km system | 
 f517_fp | GEOSadas-5_17_0_p5 | 24 Jan 2017 |  x0027A | [Hybrid 4DEnVar](https://gmao.gsfc.nasa.gov/pubs/docs/Todling1019.pdf) | 
 f521_fp | GEOSadas-5_21_2    | 11 Jul 2018 |  x0034     | [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#) |
