@@ -12,6 +12,8 @@ and it should be placed under FVHOME/run. Notice the redirect notation (=>) in l
 
 It is opportune to point out that this ensemble-replay strategy is employed in the calculation of FSOI. Since [GEOS ADAS FSOI](https://github.com/GEOS-ESM/GEOSadas/wiki/D.-GEOS-ADAS-FSOI) strategy involves re-running the analysis solver, the ensemble of background fields need to be made available for the analysis sensitivity run. By default, in this case, the replay is a self replay, that is, one that retrieves the ensemble from from the cycling ADAS. In the case, of setting the forward ADAS to replay to an external ensemble, it is necessary to edit the file FVHOME/asens/atmens_asens.acq and get it to be consistent with setting in FVHOME/run/atmens_replay.acq (e.g., as above). Similarly, if [Standalone Analyses](https://github.com/GEOS-ESM/GEOSadas/wiki/C.-Running-Standalone-Analysis) will be exercised within the scope of the user's experiment with the ensemble being replayed to an external analyses, the file FVHOME/anasa/atmens_replay.acq needs to equal that under FVHOME/run.
 
+One more point on replaying the ensemble of backgrounds that might be useful to users to know is that the resolution on the ensemble is not an issue. Differences in experiment resolution and that of the replayed ensemble are automatically addressed on the fly.
+ 
 ## Replaying ADAS to its own outputs 
 
 ## Replaying ADAS to alternative analyses
