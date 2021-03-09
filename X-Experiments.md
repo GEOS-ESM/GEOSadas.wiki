@@ -10,9 +10,17 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 x0044    | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1_p3  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0044). | 
           
 
-* [Chapter 1](#Chapter1)
+* [x0041](#x0041)
+* [x0042](#x0042)
 * [x0044](#x0044)
-* [Chapter 3](#Chapter3)
+
+<div id="x0041"></div>
+### x0041-Blurb: 
+Something here
+
+<div id="x0042"></div>
+### x0042-Blurb: 
+Something here
 
 <div id="x0044"></div>
 ### x0044-Blurb: 
