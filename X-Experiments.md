@@ -12,14 +12,16 @@ x0044    | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1_p3  | PRJ/dadev/rtodlin
 
 * [x0041](#x0041)
 * [x0042](#x0042)
+* [x0043](#x0043)
 * [x0044](#x0044)
 
-<div id="x0041"></div>
-### x0041-Blurb: 
+### x0041-Blurb: <br id="x0041">
 Something here
 
-<div id="x0042"></div>
-### x0042-Blurb: 
+### x0042-Blurb:  <br id="x0042">
+Something here
+
+### x0043-Blurb:  <br id="x0043">
 Something here
 
 ### x0044-Blurb:  <br id="x0044">
