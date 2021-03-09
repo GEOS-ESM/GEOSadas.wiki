@@ -1,3 +1,10 @@
+
+* [x0041](#x0041)
+* [x0042](#x0042)
+* [x0043](#x0043)
+* [x0044](#x0044)
+
+
 Exp Name | Period                      | Tag/Version         | Storage |  Strategy | Blurb | 
 :------: | :--------:                  | :---------:         | :---    | :----     | :---  |
 [x0039_p5](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0039_p5/)   | Winter 2019-20 | rt-GEOSadas-5_25_1p5   | PRJ/dadev/dao_it/archive | Full ADAS | Baseline |
@@ -10,10 +17,6 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 x0044    | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1_p3  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0044) | 
           
 
-* [x0041](#x0041)
-* [x0042](#x0042)
-* [x0043](#x0043)
-* [x0044](#x0044)
 
 ### x0041-Blurb: <br id="x0041">
 Something here
