@@ -18,13 +18,12 @@ FP Tag/Version  | date   | X-Exp Baseline | Main Feature
    :---:        | :---:  | :---: | :--- | 
 GEOSadas-5_16_0_p5 | 01 Nov 2016 |  x0005  | Hybrid 3DEnVar | 
 GEOSadas-5_17_0_p5 | 24 Jan 2017 |  xxx    | [Hybrid 4DEnVar](https://gmao.gsfc.nasa.gov/pubs/docs/Todling1019.pdf) | 
-GEOSadas-5_25_1_p6 | 01 Nov 2016 |  x0039(p5/p6)  | see(#x0039) | 
-GEOSadas-5_27_1_p2 | 25 Jan 2021 |  x0044  | [See](#x0044) | 
+GEOSadas-5_25_1_p6 | 01 Nov 2016 |  x0039(p5/p6)  | [see](#x0039) | 
+GEOSadas-5_27_1_p2 | 25 Jan 2021 |  x0044  | [see](#x0044) | 
 
 ### <a name="x0035_Aana"></a> x0035_Aana
 
 ### <a name="x0039"></a> x0039
-As you can see, we are adding an anchor tag (HTML element) to the Markdown to make it work. Having HTML in markdown file is not that nice and some linters will complain about the same, this as a dirty hack.
 
 
 ### <a name="x0039_p6"></a> x0039_p6 blurb
