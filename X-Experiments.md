@@ -26,21 +26,21 @@ f522_fp | GEOSadas-5_22_0_p9 | 13 Mar 2019 |  [x0035_Ana](#x0035_Ana)  | [see](h
 f525_fp | GEOSadas-5_25_1_p6 | 30 Jan 2020 |  [x0039(p5/p6)](#x0039)  | [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#) | 
 f5271_fp | GEOSadas-5_27_1_p2 | 25 Jan 2021 |  [x0044](#x0044)  |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#) | 
 
-#### <a name="x0035_Ana"></a> x0035_Ana
+#### <a name="x0035_Ana"></a> x0035_Ana blurb
 
 GCM Jason + CrIS (FSR) and ATMS NOAA-20, retune the polar AMV’s, NEXRAD winds off, OMPS ozone mapper on, and AIRS and IASI correlated errors.
 
-#### <a name="x0039"></a> x0039
+#### <a name="x0039"></a> x0039 blurb
 
 #### <a name="x0039_p6"></a> x0039_p6 blurb
 
-#### <a name="x0041"></a> x0041
+#### <a name="x0041"></a> x0041 blurb
 
-#### <a name="x0042"></a> x0042
+#### <a name="x0042"></a> x0042 blurb
 
-#### <a name="x0042c2"></a> x0042c2
+#### <a name="x0042c2"></a> x0042c2 blurb
 
-#### <a name="x0042t1"></a> x0042t1
+#### <a name="x0042t1"></a> x0042t1 blurb
 
 #### <a name="x0043"></a> x0043 blurb
 
