@@ -4,7 +4,13 @@ The idea of replaying the ADAS to a given analysis is applicable to multiple cir
 
 In recent years, the ADAS replay strategy that has been mostly exercised and found to be important in getting preliminary results from first-order testing is that of ensemble-replay.  Clearly, this strategy applies to systems that run some form of hybrid ensemble-variational methodology (either 3D or 4D).
 
-Replaying a new experiment to the existing ensemble of another is controlled by a file named _atmens_replay.acq_. This is a single-line file providing the templated name of the location of a previously 
+Replaying a new experiment to the existing ensemble of another is controlled by a file named _atmens_replay.acq_. This is a single-line file providing the templated name of the location of a existing set of ensemble background fields. Say, the user has an experiment named MYEXP and wants to replay the ensemble to that of GEOS FP f5271_fp, the acquire file _atmens_replay.acq_ should look like
+
+`/home/dao_ops/f527_fp/run/.../archive/atmens/Y%y4/M%m2/f5271_fp.atmens_ebkg.%y4%m2%d2_%h2z.tar => MYEXP.atmens_ebkg.%y4%m2%d2_%h2z.tar`
+
+and it should be placed under FVHOME/run. Notice the redirect notation (=>) in line above responsible for the automatic rename of the external file to a name consistent with the user experiment name.
+
+It is opportune to point out that this ensemble-replay strategy is employed in the calculation of FSOI. Since GEOS ADAS FSOI strategy involves re-running the analysis solver, the ensemble of background fields need to be made available for the analysis sensitivity run. By default, in this case, the replay is a self replay, that is, one that retrieves the ensemble from from the cycling ADAS. In the case, of setting the forward ADAS to replay to an external ensemble, it is necessary to edit the file FVHOME/asens/atmens_asens.acq and get it to be consistent with setting in FVHOME/run/atmens_replay.acq (e.g., as above). Similarly, if standalone analyses will be exercised within the scope of the user's experiment with the ensemble being replayed to an external analysis, the file FVHOME/anasa/atmens_replay.acq needs to equal that under FVHOME/run.
 
 ## Replaying ADAS to its own outputs 
 
