@@ -20,3 +20,8 @@ One more point on replaying the ensemble of backgrounds that might be useful to 
 
 ## Replaying ADAS to alternative aerosol analyses
 
+Replaying ADAS to given analysis can be accomplished by renaming an acquire file found under FVHOME/run/, that is,
+
+`mv noreplay.acq atmens_replay.acq`
+
+Typically, this file would need to be edited and adapted to the needs of the user; its defaults are to replay to MERRA-2 analyses which would require some extra work by the user.
