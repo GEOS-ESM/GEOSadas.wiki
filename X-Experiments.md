@@ -2,6 +2,7 @@
 List of X-Experiments
 Exp Name | Period                      | Tag/Version         | Storage |  Strategy | Blurb | 
 :------: | :--------:                  | :---------:         | :---    | :----     | :---  |
+[x0027_ctl](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0027_ctl/)   | Winter 2019-20 | EnADAS-5_17_0p5    |
 [x0039_p5](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0039_p5/)   | Winter 2019-20 | rt-GEOSadas-5_25_1p5   | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0039)|
 [x0039_p6](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0039_p6/)   | Summer 2019 | rt-GEOSadas-5_25_1p6   | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0039) |
 [x0041](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0041/)    | Summer 2019; Winter 2019-20 | GEOSadas-5_26_0_p3   | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0041) | 
@@ -16,8 +17,8 @@ x0044    | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1_p3  | PRJ/dadev/rtodlin
 Forward Processing Upgrades as Consequence of X-Experiments
 FP    | Tag/Version  | date   | X-Exp Baseline | Main Feature
 :--:  | :---:        | :---:  | :---: | :--- | 
-f516_fp | GEOSadas-5_16_0_p5 | 01 Nov 2016 |  x0005  | Hybrid 3DEnVar | 
-f517_fp | GEOSadas-5_17_0_p5 | 24 Jan 2017 |  xxx    | [Hybrid 4DEnVar](https://gmao.gsfc.nasa.gov/pubs/docs/Todling1019.pdf) | 
+f516_fp | GEOSadas-5_16_0_p5 | 01 Nov 2016 |  xxx  | Hybrid 3DEnVar | 
+f517_fp | GEOSadas-5_17_0_p5 | 24 Jan 2017 |  x0027_ctl | [Hybrid 4DEnVar](https://gmao.gsfc.nasa.gov/pubs/docs/Todling1019.pdf) | 
 f521_fp | GEOSadas-5_21_2    | 11 Jul 2018 |  xxx    | [see](#x0039) |
 f522_fp | GEOSadas-5_22_0_p9 | 13 Mar 2019 |  xxx    | [see](#x0039) |
 f525_fp | GEOSadas-5_25_1_p6 | 30 Jan 2020 |  x0039(p5/p6)  | [see](#x0039) | 
