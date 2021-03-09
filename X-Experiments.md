@@ -22,6 +22,5 @@ Something here
 ### x0042-Blurb: 
 Something here
 
-<div id="x0044"></div>
-### x0044-Blurb: 
+### x0044-Blurb:  <br id="x0044">
 Something here
