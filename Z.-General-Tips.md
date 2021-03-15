@@ -16,3 +16,9 @@ Setting up env: <br>
 
 `https://dphttpdev01.nccs.nasa.gov/data-services/scorecard/v1/?exp=x0044.21z&cntrl=x0043.21z&bdate=20191122&edate=20191219`
 
+4. GAAS analysis efficient run.  When a particular QOS is used to run the jobs in the DAS this should serve as a warning that the job associated with GAAS must adjusted by hand to accommodate the particular QOS used by the user.  Edit file:
+
+`expid/run/gaas/ana_aod.j.tmpl`
+
+and adjust the SLURM/PBS options as needed.
+
