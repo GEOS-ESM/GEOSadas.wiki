@@ -22,3 +22,8 @@ Setting up env: <br>
 
 and adjust the SLURM/PBS options as needed.
 
+5. Getting monthly plots to run on priority queue: if you have access to a priority queue and want the monthly plots to run off that queue, you need to edit the file
+
+`EXPID/run/monthly_plots/plot/gcm_plot.tmpl`
+
+and add the SLURM QOS and other parameters related to your priority queue access.
