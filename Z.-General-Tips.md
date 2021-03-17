@@ -18,7 +18,7 @@ Setting up env: <br>
 
 4. GAAS analysis efficient run.  When a particular QOS is used to run the jobs in the DAS this should serve as a warning that the job associated with GAAS must adjusted by hand to accommodate the particular QOS used by the user.  Edit file:
 
-`expid/run/gaas/ana_aod.j.tmpl`
+`EXPID/run/gaas/ana_aod.j.tmpl`
 
 and adjust the SLURM/PBS options as needed.
 
