@@ -28,7 +28,7 @@ f517_fp | GEOSadas-5_17_0_p5 | 24 Jan 2017 |  x0027A | [Hybrid 4DEnVar](https://
 f521_fp | GEOSadas-5_21_2    | 11 Jul 2018 |  x0034     | [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#) |
 f522_fp | GEOSadas-5_22_0_p9 | 13 Mar 2019 |  [x0035_Ana](#x0035_Ana)  | [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#) |
 f525_fp | GEOSadas-5_25_1_p6 | 30 Jan 2020 |  [x0039(p5/p6)](#x0039)  | [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#) | 
-f5271_fp | GEOSadas-5_27_1_p2 | 25 Jan 2021 |  [x0044](#x0044)  |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#) | 
+f5271_fp | GEOSadas-5_27_1_p2 | 25 Jan 2021 |  [x0044](#x0044)  |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM | 
 
 #### <a name="x0035_Ana"></a> x0035_Ana blurb
 
