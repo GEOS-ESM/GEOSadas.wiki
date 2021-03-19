@@ -60,9 +60,9 @@ Revised CrIS radiance assimilation: (i) CrIS-FSR for SNPP; (ii) revised FSR chan
 
 #### <a name="x0044"></a> x0044 blurb
 
-Changes in x0043 plus:
-Ozone-sensitive radiances for all hyperspectral IR <br>
-CrIS-FSR over ocean waters only <br>
+As x0043 but: <br>
+* Ozone-sensitive radiances for all hyperspectral IR <br>
+* CrIS-FSR over ocean waters only <br>
 
 
 
