@@ -47,11 +47,11 @@ GCM Jason + CrIS (FSR) and ATMS NOAA-20, retune the polar AMV’s, NEXRAD winds 
 
 #### <a name="x0042c2"></a> x0042c2 blurb
 
-As x0042 plus COSMIC-2 GPSRO
+* As x0042 plus COSMIC-2 GPSRO
 
 #### <a name="x0042t1"></a> x0042t1 blurb
 
-Replay to x0042 ensemble, with Deterministic ADAS removing the Dry Mass Constraint
+* Replay to x0042 ensemble, with Deterministic ADAS removing the Dry Mass Constraint
   
 #### <a name="x0043"></a> x0043 blurb
 
