@@ -51,6 +51,18 @@ GCM Jason + CrIS (FSR) and ATMS NOAA-20, retune the polar AMV’s, NEXRAD winds 
 
 #### <a name="x0043"></a> x0043 blurb
 
+Variational bias correction of aircraft observations <br>
+Modified observation operator for GNSS RO <br>
+All-sky MHS and AMSR-2 radiances <br>
+Add Metop-C: AMSU-A and MHS radiances, as well as GRAS GNSS RO <br>
+Add COSMIC-2 GNSS RO <br>
+Revised CrIS radiance assimilation: (i) CrIS-FSR for SNPP; (ii) revised FSR channels for both SNPP and NOAA-20; (iii) account for inter-channel observation error correlations <br>
+
 #### <a name="x0044"></a> x0044 blurb
+
+Changes in x0043 plus:
+Ozone-sensitive radiances for all hyperspectral IR <br>
+CrIS-FSR over ocean waters only <br>
+
 
 
