@@ -48,7 +48,7 @@ Mainly changes to AGCM: see the GEOSgcm_App ChangeLog file for GCM updates for J
 * Implement new regrid.pl for proper use with LAND (fixes long-standing errors with regridding)
 * many others; see ChangeLog
 
-#### <a name="x0039_p6"></a> x0039_p6 blurb
+#### <a name="x0039_p6"></a> x0039_p6 (p5) blurb
 
 * Correction to RRTMG Shortwave to remove/significantly_reduce stratospheric cold bias.
 
