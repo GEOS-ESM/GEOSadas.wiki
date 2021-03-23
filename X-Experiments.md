@@ -39,7 +39,19 @@ GCM Jason + CrIS (FSR) and ATMS NOAA-20, retune the polar AMV’s, NEXRAD winds 
 
 #### <a name="x0039"></a> x0039 blurb
 
+Mainly changes to AGCM: see the GEOSgcm_App ChangeLog file for GCM updates for Jason-3_3 & Jason-3_4 <br> 
+* RRTMG updates for version 4.10 from Eli
+* Correction to RRTMG Shortwave to remove/significantly_reduce stratospheric cold bias.
+* Correction to GF diagnostics.
+* Updates to produce stratospheric forecast statistics
+* Correction to gcm_run.j & gcm_forecast.tmpl related to REPLAY with GAAS aod files
+* Updated Aerosol Tuning and Transport with GF.
+* Implement new regrid.pl for proper use with LAND (fixes long-standing errors with regridding)
+* many others; see ChangeLog
+
 #### <a name="x0039_p6"></a> x0039_p6 blurb
+
+
 
 #### <a name="x0041"></a> x0041 blurb
 
