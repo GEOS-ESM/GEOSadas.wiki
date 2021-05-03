@@ -27,3 +27,39 @@ and adjust the SLURM/PBS options as needed.
 `EXPID/run/monthly_plots/plot/gcm_plot.tmpl`
 
 and add the SLURM QOS and other parameters related to your priority queue access.
+
+
+6. Producing energy fields from error fields
+
+`dyndiff.x -g5 -txt mynorm.txt -ene_scale -rc initadj.rc fcst.nc4 verif.nc4`
+ 
+initadj.rc is typically found in the fcst directory of x-like experiments.
+ 
+The above will produce a text file in the format of Jnormf.txt (produced in the DAS when running fsens); for example:
+
+`Date: 20210105 Time: 000000 Norm type: twe
+sum, u, v, t, ps, q
+      4.987192259405      1.832882427525      1.829440192886      0.635617107003      0.015451936209      0.673800595781`
+ 
+ 
+The execution of dyndiff (w/ the opts above) will also produce an nc4 file named enepert.nc4 (this name is wired – sorry) which holds the energy partition in different terms: kinetic, moist-static, etc …
+ 
+If, for example, you open the file in grads, choose (say) txe and do
+ 
+define aa = sum(twe,z=1,z=72)
+d asum(aa,g)
+ 
+you will get the first number in the text file (in the case above, 4.9871…); in my case the energy norm is twe; you can get txe (w/o moist component) from the text file by subtracting total from last term in the numbers line; in grads you can do the calculation above using the txe field instead … an so, you can reproduce in grads all the terms in the text file.
+ 
+Notice also that in the typical way of running this – meaning something equivalent to what we do in fsens – the input files   fcst.nc4 and verif.nc4  in the command line above, correspond to prog.eta and asm.eta files.
+ 
+Futhermore, notice also that dyndiff expects the two input files to be at the same resolution; prog.eta and asm.eta are at the same resolution for the x-exps.
+ 
+Also know that, if you are going to compare what you get from the command above with what you see come out from the x-exps (Jnorm) you need to remember that because the analysis runs at a reduced resolution, the files prog.eta and asm.eta are converted to a consistent resolution w/ that of GSI (in x-exps: 576x361). To do the proper comparison you’d need to run dyn2dyn in both prog.eta and asm.eta (as done online), e.g.,
+ 
+`dyn2dyn.x -g5 -res d -o dresfile.nc4 input.nc4`
+ 
+The change in resolution also implies a change in the value of total energy.
+ 
+Let me know if you have questions.
+ 
