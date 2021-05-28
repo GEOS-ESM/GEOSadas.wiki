@@ -12,9 +12,8 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0042c2](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0042c2/)  | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1   | PRJ/dadev/dao_it/archive | Full ADAS | [COSMIC-2](#x0042c2) |
 [x0042t1](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0042c2/)  | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1   | PRJ/dadev/rtodling/archive | En-Replay | [No DMC](#x0042t1) |
 [x0043](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0043/)  | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1     | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0043) |
-[x0044](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0044/)   | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1_p3  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0044) | 
-[x0044](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0044/)   | Winter 2020-21 | rt-GEOSadas-5_27_1_p3 (GIT)  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0044) | 
-          
+[x0044](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0044/)   | Summer 2019; Winter 2019-20; Winter 2020-21 | rt-GEOSadas-5_27_1_p3 (GIT) | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0044) | 
+
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
 * Removed refers to experiments removed from archive and no longer available
@@ -79,6 +78,7 @@ Mainly changes to AGCM: see the GEOSgcm_App ChangeLog file for GCM updates for J
 As x0043 but: <br>
 * Ozone-sensitive radiances for all hyperspectral IR <br>
 * CrIS-FSR over ocean waters only <br>
+* x0044 also is a skip-ahead experiment that moves the baseline to Winter 2020/21
 
 
 
