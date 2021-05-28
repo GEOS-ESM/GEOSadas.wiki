@@ -13,6 +13,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0042t1](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0042c2/)  | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1   | PRJ/dadev/rtodling/archive | En-Replay | [No DMC](#x0042t1) |
 [x0043](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0043/)  | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1     | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0043) |
 [x0044](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0044/)   | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1_p3  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0044) | 
+[x0044](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0044/)   | Winter 2020-21 | rt-GEOSadas-5_27_1_p3 (GIT)  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0044) | 
           
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
