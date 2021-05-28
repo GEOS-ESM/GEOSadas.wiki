@@ -78,7 +78,7 @@ Mainly changes to AGCM: see the GEOSgcm_App ChangeLog file for GCM updates for J
 As x0043 but: <br>
 * Ozone-sensitive radiances for all hyperspectral IR <br>
 * CrIS-FSR over ocean waters only <br>
-* x0044 also is a skip-ahead experiment that moves the baseline to Winter 2020/21
+* x0044 is also a skip-ahead experiment that moves the baseline to Winter 2020/21
 
 
 
