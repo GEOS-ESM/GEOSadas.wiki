@@ -2,7 +2,7 @@
 ### List of X-Experiments
 Exp Name | Period                      | Tag/Version         | Storage |  Strategy | Blurb | 
 :------: | :--------:                  | :---------:         | :---    | :----     | :---  |
-[x0016](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0016/)   | Summer 2015/Winter 2015-16 |  GEOSadas-5_13_1_p2    | N/A | Full ADAS | Baseline|
+[x0016](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0016/)   | Summer 2015; Winter 2015-16 |  GEOSadas-5_13_1_p2    | N/A | Full ADAS | Baseline|
 [x0027_ctl](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0027_ctl/)   | Winter 2016-17 | EnADAS-5_17_0p5    | /archive/u/mfuente2/ | Full ADAS | Baseline|
 [x0027A](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0027A/)   | Winter 2016-17 | EnADAS-5_17_0p5    | /archive/u/rtodling/ | Full ADAS | Hyb-4DEnVar |
 [x0039_p5](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0039_p5/)   | Winter 2019-20 | rt-GEOSadas-5_25_1p5   | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0039)|
