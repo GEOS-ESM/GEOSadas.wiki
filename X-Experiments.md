@@ -34,11 +34,13 @@ f5271_fp | GEOSadas-5_27_1_p2 | 25 Feb 2021 |  [x0044](#x0044)  |  [see](https:/
 **Note**: 
 Additional information on GEOS Forward Processing (FP) updates and other GEOS Atmospheric Assimilation Products is available by following this [link](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php).
 
-#### <a name="x0035_Ana"></a> x0035_Ana blurb
+### Blurb on Experiments
+
+#### <a name="x0035_Ana"></a> x0035_Ana 
 
 GCM Jason + CrIS (FSR) and ATMS NOAA-20, retune the polar AMV’s, NEXRAD winds off, OMPS ozone mapper on, and AIRS and IASI correlated errors.
 
-#### <a name="x0039"></a> x0039 blurb
+#### <a name="x0039"></a> x0039
 
 Mainly changes to AGCM: see the GEOSgcm_App ChangeLog file for GCM updates for Jason-3_3 & Jason-3_4 <br> 
 * RRTMG updates for version 4.10 from Eli
@@ -49,23 +51,23 @@ Mainly changes to AGCM: see the GEOSgcm_App ChangeLog file for GCM updates for J
 * Implement new regrid.pl for proper use with LAND (fixes long-standing errors with regridding)
 * many others; see ChangeLog
 
-#### <a name="x0039_p6"></a> x0039_p6 (p5) blurb
+#### <a name="x0039_p6"></a> x0039_p6 (p5)
 
 * Correction to RRTMG Shortwave to remove/significantly_reduce stratospheric cold bias.
 
-#### <a name="x0041"></a> x0041 blurb
+#### <a name="x0041"></a> x0041
 
-#### <a name="x0042"></a> x0042 blurb
+#### <a name="x0042"></a> x0042
 
-#### <a name="x0042c2"></a> x0042c2 blurb
+#### <a name="x0042c2"></a> x0042c2
 
 * As x0042 plus COSMIC-2 GPSRO
 
-#### <a name="x0042t1"></a> x0042t1 blurb
+#### <a name="x0042t1"></a> x0042t1
 
 * Replay to x0042 ensemble, with Deterministic ADAS removing the Dry Mass Constraint
   
-#### <a name="x0043"></a> x0043 blurb
+#### <a name="x0043"></a> x0043
 
 * Variational bias correction of aircraft observations <br>
 * Modified observation operator for GNSS RO <br>
@@ -74,7 +76,7 @@ Mainly changes to AGCM: see the GEOSgcm_App ChangeLog file for GCM updates for J
 * Add COSMIC-2 GNSS RO <br>
 * Revised CrIS radiance assimilation: (i) CrIS-FSR for SNPP; (ii) revised FSR channels for both SNPP and NOAA-20; (iii) account for inter-channel observation error correlations <br>
 
-#### <a name="x0044"></a> x0044 blurb
+#### <a name="x0044"></a> x0044
 
 As x0043 but: <br>
 * Ozone-sensitive radiances for all hyperspectral IR <br>
@@ -82,7 +84,7 @@ As x0043 but: <br>
 * x0044 is also a skip-ahead experiment that moves the baseline to Winter 2020/21
 
 
-#### <a name="x0045"></a> x0045 blurb
+#### <a name="x0045"></a> x0045
 
 Looks at the consequences of:
 * Adding extra RO observations: PAZ (kx=44), KOMPSAT(kx=825), COMMERCIAL: GeoOptics(kx=265) & Spire (kx=269)
