@@ -87,6 +87,7 @@ As x0043 but: <br>
 #### <a name="x0045"></a> x0045
 
 Looks at the consequences of:
-* Additional sources of RO observations: PAZ (kx=44), KOMPSAT(kx=825), COMMERCIAL: GeoOptics(kx=265) & Spire (kx=269)
+* Additional sources of RO observations (#28): PAZ (kx=44), KOMPSAT(kx=825), COMMERCIAL: GeoOptics(kx=265) & Spire (kx=269)
 * Additional IASI from Metop-C (kx=877; treated as IASI on Metop-A and -B)
 * Replace version of CRTM to CRTM-2.3.0
+* Correction for high-latitude buoy handling (#23)
