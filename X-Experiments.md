@@ -85,6 +85,6 @@ As x0043 but: <br>
 #### <a name="x0045"></a> x0045 blurb
 
 Looks at the consequences of:
-* Adding extra RO observations: PAZ, KOMPSAT, COMMERCIAL
-* Adding IASI from Metop-C (treated as IASI on Metop-A and -B)
+* Adding extra RO observations: PAZ (kx=44), KOMPSAT(kx=825), COMMERCIAL: GeoOptics(kx=265) & Spire (kx=269)
+* Adding IASI from Metop-C (kx=877; treated as IASI on Metop-A and -B)
 * Replacing version of CRTM to CRTM-2.3.0
