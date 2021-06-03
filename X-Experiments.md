@@ -20,9 +20,9 @@ Notes:
 * Removed refers to experiments removed from archive and no longer available
 
 ### Key GEOS-IT Upgrades and Related X-Experiments
-x-Exp-BASE | Tag/Version  | date   | X-Exp Baseline | Main Feature
-:--:     | :---:        | :---:  | :---: | :--- | 
- x0044   | rt-GEOSadas-5_27_1_p4 | 01 Jun 2021 |  N/A  | 3DVar | 
+ Tag/Version  | date   | X-Exp Baseline | Main Feature
+ :---:        | :---:  | :---: | :--- | 
+ rt-GEOSadas-5_27_1_p4 | 01 Jun 2021 |  x0044  | 3DVar | 
 
 
 ### Key Forward Processing Upgrades and Corresponding X-Experiments
