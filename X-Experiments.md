@@ -20,10 +20,9 @@ Notes:
 * Removed refers to experiments removed from archive and no longer available
 
 ### Key GEOS-IT Upgrades and Related X-Experiments
-GEOS-IT | Tag/Version  | date   | X-Exp Baseline | Main Feature
-:--:  | :---:        | :---:  | :---: | :--- | 
- | GEOSadas-5_13_1_p2 | ??          |  x0016  | Hybrid 3DEnVar | 
- N/A    | rt-GEOSadas-5_27_1_p4 | 01 Nov 2016 |  xxx  | 12.5 km system | 
+x-Exp-BASE | Tag/Version  | date   | X-Exp Baseline | Main Feature
+:--:     | :---:        | :---:  | :---: | :--- | 
+ x0044   | rt-GEOSadas-5_27_1_p4 | 01 Jun 2021 |  N/A  | 3DVar | 
 
 
 ### Key Forward Processing Upgrades and Corresponding X-Experiments
