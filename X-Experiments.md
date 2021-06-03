@@ -19,10 +19,10 @@ Notes:
 * PRJ stands for /discover/nobackup/projects/gmao <br>
 * Removed refers to experiments removed from archive and no longer available
 
-### Key GEOS-IT Upgrades and Related X-Experiments
+### Key GEOS-IT (C180/3DVar) Upgrades and Related X-Experiments
  Tag/Version  | date   | X-Exp Baseline | Main Feature
  :---:        | :---:  | :---: | :--- | 
- rt-GEOSadas-5_27_1_p4 | 01 Jun 2021 |  x0044  | 3DVar | 
+ rt-GEOSadas-5_27_1_p4 | 01 Jun 2021 |  x0044  | --- | 
 
 
 ### Key Forward Processing Upgrades and Corresponding X-Experiments
