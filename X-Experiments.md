@@ -12,7 +12,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0042c2](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0042c2/)  | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1   | PRJ/dadev/dao_it/archive | Full ADAS | [COSMIC-2](#x0042c2) |
 [x0042t1](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0042c2/)  | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1   | PRJ/dadev/rtodling/archive | En-Replay | [No DMC](#x0042t1) |
 [x0043](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0043/)  | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1     | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0043) |
-:------: | :--------:                  | :---------:         | :---    | :----     | :---  |
+         |                 | ##HERE ON ALL GIT TAGS         |    |      |   |
 [x0044](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0044/)   | Summer 2019; Winter 2019-20; Winter 2020-21 | rt-GEOSadas-5_27_1_p3 (GIT) | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0044) | 
 [x0045](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | rt-GEOSadas-5_28_0_p1 (GIT) | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0044) | 
 
