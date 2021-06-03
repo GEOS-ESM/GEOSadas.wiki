@@ -19,6 +19,12 @@ Notes:
 * PRJ stands for /discover/nobackup/projects/gmao <br>
 * Removed refers to experiments removed from archive and no longer available
 
+### Key GEOS-IT Upgrades and Related X-Experiments
+GEOS-IT | Tag/Version  | date   | X-Exp Baseline | Main Feature
+:--:  | :---:        | :---:  | :---: | :--- | 
+ | GEOSadas-5_13_1_p2 | ??          |  x0016  | Hybrid 3DEnVar | 
+ N/A    | rt-GEOSadas-5_27_1_p4 | 01 Nov 2016 |  xxx  | 12.5 km system | 
+
 
 ### Key Forward Processing Upgrades and Corresponding X-Experiments
 FP    | Tag/Version  | date   | X-Exp Baseline | Main Feature
