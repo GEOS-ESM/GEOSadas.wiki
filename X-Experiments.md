@@ -14,7 +14,8 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0043](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0043/)  | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1     | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0043) |
    ---      |         --------        |  **HERE ON: ALL GIT TAGS**         | --------   |   --------   | --------  |
 [x0044](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0044/)   | Summer 2019; Winter 2019-20; Winter 2020-21 | rt-GEOSadas-5_27_1_p3  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0044) | 
-[x0045](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | rt-GEOSadas-5_28_0_p1  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0044) | 
+[x0045](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | rt-GEOSadas-5_28_0_p3  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0044) |
+[x0046](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | rt-GEOSadas-5_29_0_prep2  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0045) | 
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
@@ -100,3 +101,8 @@ Looks at the consequences of:
   Note starting date: 20210104_00z
 * Replace version of CRTM to CRTM-2.3.0
 * Correction for high-latitude buoy handling (#23)
+
+#### <a name="x0046"></a> x0046
+
+* From the analysis perspective this is the same as in x0045
+* The changes relate to the MAPL-2 update and version v1.12.2 of the model (that has been shown to give largely neutral results as compared to x0044 - before the x0045 changes have been added).
