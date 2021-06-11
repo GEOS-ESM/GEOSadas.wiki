@@ -24,7 +24,8 @@ Notes:
 ### Key GEOS-IT (C180/3DVar) Upgrades and Related X-Experiments
  Tag/Version  | date   | X-Exp Baseline | Main Feature
  :---:        | :---:  | :---: | :--- | 
- rt-GEOSadas-5_27_1_p4 | 01 Jun 2021 |  x0044  | --- | 
+ rt-GEOSadas-5_27_1_p4i1 | 01 Jun 2021 |  x0044  | --- | 
+ rt-GEOSadas-5_27_1_p4i2 | 11 Jun 2021 |  x0044  | minor fix obsess |
 
 
 ### Key Forward Processing Upgrades and Corresponding X-Experiments
