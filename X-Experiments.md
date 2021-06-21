@@ -104,7 +104,7 @@ Looks at the consequences of:
 * Replace version of CRTM to CRTM-2.3.0
 * Correction for high-latitude buoy handling (#23)
 
-<span style="color:red">red writing</span> An error was found in the settings of this exp that cause RO data to be exactly doubled at read. As it turns out, given how GSI handles superob/RO weighting this turns out to be minor, but the experiment is being re-run (see x0045a).
+<span style="color:#0f0"">Note 1:</span> An error was found in the settings of this exp that cause RO data to be exactly doubled at read. As it turns out, given how GSI handles superob/RO weighting this turns out to be minor, but the experiment is being re-run (see x0045a).
 
 <span style="color:#FFF5F5">Note 2: </span> A series of independently run OSE's has identified assimilation of SatWind observations to degrade ADAS results. Further and closer investigation identifies the issue to be with how GOES-R is not being thinned and it is having its errors cut down to half, causing the fits to be overwhelmingly force toward GOES-R at the detriment of fits to other data.
 
