@@ -14,7 +14,9 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
    ---      |         --------        |  **HERE ON: ALL GIT TAGS**         | --------   |   --------   | --------  |
 [x0044](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0044/)   | Summer 2019; Winter 2019-20; Winter 2020-21 | rt-GEOSadas-5_27_1_p3  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0044) | 
 [x0045](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | rt-GEOSadas-5_28_0_p3  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0044) |
-[x0046](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | rt-GEOSadas-5_29_0_prep2  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0045) | 
+[x0045z](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | rt-GEOSadas-5_28_0_p5z  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0044) |
+[x0045a](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | rt-GEOSadas-5_28_0_p5  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0044) |
+[x0046](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | rt-GEOSadas-5_29_0_prep2  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0045a) | 
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
@@ -107,7 +109,7 @@ Looks at the consequences of:
 <span style="color:#FFF5F5">Note 2: </span> A series of independently run OSE's has identified assimilation of SatWind observations to degrade ADAS results. Further and closer investigation identifies the issue to be with how GOES-R is not being thinned and it is having its errors cut down to half, causing the fits to be overwhelmingly force toward GOES-R at the detriment of fits to other data.
 
 
-#### <a name="x004?"></a> x004?
+#### <a name="x0046"></a> x0046
 
-* From the analysis perspective this is the same as in x0045
+* From the analysis perspective this is the same as in x0045a
 * The changes relate to the MAPL-2 update and version v1.12.2 of the model (that has been shown to give largely neutral results as compared to x0044 - before the x0045 changes have been added).
