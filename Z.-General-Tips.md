@@ -80,4 +80,4 @@ Back on discover, go to the directory containing your plots. <br>
 Issue the command from your build:    …src/GMAO_Shared/GEOS_Util/plots/moveplot  -expid EXPID  -year Yyyyy <br>
 where EXPID and Yyyyy are the ID and year of your experiment <br>
 
-(*) To open a tunel look here: https://geos5.org/wiki/index.php?title=Setting_up_to_create_an_experiment_page_on_GMAO_Intranet
+(*) For how to open a tunnel look here: https://geos5.org/wiki/index.php?title=Setting_up_to_create_an_experiment_page_on_GMAO_Intranet
