@@ -65,3 +65,19 @@ The change in resolution also implies a change in the value of total energy.
 
 
 See: https://github.com/GEOS-ESM/GEOSadas/wiki/G.-Updating-Climatological-Background-Error-Statistics
+
+8. Posting experiments
+
+Log into train (or polar) <br>
+Create a tunnel(*) to CVS <br>
+Go to the model web server location: <br>
+If train, web server location is:  /gmao/intranet/research/modeling/agcm/geos5 <br>
+If polar, web server location is:  /www/html/intranet/research/modeling/agcm/geos5 <br>
+Enter the command:  ./makexp  <br>
+and answer the questions related to your experiment <br>
+
+Back on discover, go to the directory containing your plots. <br>
+Issue the command from your build:    …src/GMAO_Shared/GEOS_Util/plots/moveplot  -expid EXPID  -year Yyyyy <br>
+where EXPID and Yyyyy are the ID and year of your experiment <br>
+
+(*) To open a tunel look here: https://geos5.org/wiki/index.php?title=Setting_up_to_create_an_experiment_page_on_GMAO_Intranet
