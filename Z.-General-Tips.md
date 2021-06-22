@@ -68,13 +68,13 @@ See: https://github.com/GEOS-ESM/GEOSadas/wiki/G.-Updating-Climatological-Backgr
 
 8. Posting experiments
 
-Log into train (or polar) <br>
-Create a tunnel(*) to CVS <br>
-Go to the model web server location: <br>
-If train, web server location is:  /gmao/intranet/research/modeling/agcm/geos5 <br>
-If polar, web server location is:  /www/html/intranet/research/modeling/agcm/geos5 <br>
-Enter the command:  ./makexp  <br>
-and answer the questions related to your experiment <br>
+* Log into train (or polar) <br>
+* Create a tunnel(*) to CVS <br>
+* Go to the model web server location: <br>
+* If train, web server location is:  /gmao/intranet/research/modeling/agcm/geos5 <br>
+* If polar, web server location is:  /www/html/intranet/research/modeling/agcm/geos5 <br>
+* Enter the command:  ./makexp  <br>
+* and answer the questions related to your experiment <br>
 
 Back on discover, go to the directory containing your plots. <br>
 Issue the command from your build:    …src/GMAO_Shared/GEOS_Util/plots/moveplot  -expid EXPID  -year Yyyyy <br>
