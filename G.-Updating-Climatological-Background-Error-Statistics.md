@@ -1,4 +1,4 @@
-** Overriding default Background Error Covariance
+### Overriding default Background Error Covariance
 
 It is something desirable to override the defaults background error covariance. Examples of cases in which that is necessary are (i) when trying to re-tune background errors due to systems changes; or (ii) testing with a new resolution (horizontal or vertical). The location of the background error files is defined by the environment variable BERROR. The ideal location to reset this variable is in the env configuration file FVDAS_Run_Config residing in FVHOME.
 
