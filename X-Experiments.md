@@ -100,7 +100,6 @@ Looks at the consequences of:
 * Additional commercial RO observations (#28): GeoOptics(kx=265) & Spire (kx=269) <br>
   Note period of availability: 20201218_00z-20210114_18z
 * Additional IASI from Metop-C (kx=877; treated as IASI on Metop-A and -B) <br>
-  Note starting date: 20210104_00z
 * Replace version of CRTM to CRTM-2.3.0
 * Correction for high-latitude buoy handling (#23)
 
