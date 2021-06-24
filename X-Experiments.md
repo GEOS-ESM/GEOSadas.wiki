@@ -122,7 +122,7 @@ As in x0045, and: <br>
   Note period of availability: 20201218_00z-20210114_18z
 * Additional IASI from Metop-C (kx=877; treated as IASI on Metop-A and -B) <br>
 * Replace version of CRTM to CRTM-2.3.0
-* Correction for high-latitude buoy handling (#23)
+* Correction for high-latitude buoy handling (#23) <br>
 but unlike x0045 this now includes: <br> 
 * Correction for double RO data error in original x0045, and
 * Revised handling of GOES-R: thinning applied to kx=245 and 246, and ob-error as in prep-error-table.
