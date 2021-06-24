@@ -109,15 +109,22 @@ Looks at the consequences of:
 
 #### <a name="x0045z"></a> x0045z
 
-* As in x0044
+As in x0044 and: <br>
 * CRTM update to CRTM-2.3.0
 * Correction for high-latitude buoy handling (#23)
 * Revised handling of GOES-R: thinning applied to kx=245 and 246, and ob-error as in prep-error-table.
 
 #### <a name="x0045a"></a> x0045a
 
-* As in x0045
-* Correction for double RO data
+As in x0045, and: <br>
+* Additional sources of RO observations (#28): PAZ (kx=44), KOMPSAT(kx=825)
+* Additional commercial RO observations (#28): GeoOptics(kx=265) & Spire (kx=269) <br>
+  Note period of availability: 20201218_00z-20210114_18z
+* Additional IASI from Metop-C (kx=877; treated as IASI on Metop-A and -B) <br>
+* Replace version of CRTM to CRTM-2.3.0
+* Correction for high-latitude buoy handling (#23)
+but unlike x0045 this now includes: <br> 
+* Correction for double RO data error in original x0045, and
 * Revised handling of GOES-R: thinning applied to kx=245 and 246, and ob-error as in prep-error-table.
 
 #### <a name="x0046"></a> x0046
