@@ -105,7 +105,7 @@ Looks at the consequences of:
 
 <span style="color:#FFF5F5"> Note 1: </span> An error was found in the settings of this exp that cause RO data to be exactly doubled at read. As it turns out, given how GSI handles superob/RO weighting this turns out to be minor, but the experiment is being re-run (see x0045a).
 
-<span style="color:#FFF5F5">Note 2: </span> A series of independently run OSE's has identified assimilation of SatWind observations to degrade ADAS results. Further and closer investigation identifies the issue to be with how GOES-R is not being thinned and it is having its errors cut down to half, causing the fits to be overwhelmingly force toward GOES-R at the detriment of fits to other data.
+<span style="color:#FFF5F5">Note 2: </span> A series of independently-run OSE's has identified assimilation of SatWind observations to degrade ADAS results. Further and closer investigation identifies the issue to be with how GOES-R is not being thinned and it is having its errors cut down to half, causing the fits to be overwhelmingly force toward GOES-R at the detriment of fits to other data.
 
 #### <a name="x0045z"></a> x0045z
 
