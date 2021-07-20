@@ -16,7 +16,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0045](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | rt-GEOSadas-5_28_0_p3  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0044) |
 [x0045z](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | rt-GEOSadas-5_28_0_p5z  | PRJ/dadev/dao_it/archive | Full ADAS | [Test](#x0044) |
 [x0045a](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | rt-GEOSadas-5_28_0_p5  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0045z) |
-[x0046](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | rt-GEOSadas-5_29_0_prep4  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0045a) | 
+[x0046](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | v5.29.1  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0045a) | 
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
@@ -131,4 +131,4 @@ but unlike x0045 this now includes: <br>
 #### <a name="x0046"></a> x0046
 
 * From the analysis perspective this is the same as in x0045a
-* The changes relate to the MAPL-2 update and version v1.12.2 of the model (that has been shown to give largely neutral results as compared to x0044 - before the x0045 changes have been added).
+* The changes relate to the MAPL-2 update and version v1.12.3 of the model (that has been shown to give largely neutral results as compared to x0044 - before the x0045 changes have been added).
