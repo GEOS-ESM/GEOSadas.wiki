@@ -131,4 +131,4 @@ but unlike x0045 this now includes: <br>
 #### <a name="x0046"></a> x0046
 
 * From the analysis perspective this is the same as in x0045a
-* The changes relate to the MAPL-2 update and version v1.12.3 of the model (that has been shown to give largely neutral results as compared to x0044 - before the x0045 changes have been added).
+* Updates MAPL to MAPL-2 and incorporates version v1.12.3 of the model (this having been shown to give largely neutral results as compared viz. z0044 vs x0044).
