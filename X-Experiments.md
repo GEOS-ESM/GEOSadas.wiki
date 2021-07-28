@@ -126,7 +126,7 @@ As in x0045, and: <br>
 
 but unlike x0045 this now includes: <br> 
 * Correction for double RO data error in original x0045, and
-* Revised handling of GOES-R: thinning applied to kx=245 and 246, and ob-error as in prep-error-table.
+* Revised handling of GOES-R: thinning applied to kx=245 and 246, and ob-error as in prep-error-table (bypass halving of ob error wired by NCEP).
 
 #### <a name="x0046"></a> x0046
 
