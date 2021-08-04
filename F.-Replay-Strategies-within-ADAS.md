@@ -32,7 +32,9 @@ The following are the steps to replay in the scenarios just described:
 
 be aware that some of the variables above are already defined in the main job script, that is, make sure the settings above take precedence.
 
-2. Rename the file noreplay.acq as:
+2. Required acquire files:
+
+> Rename the file noreplay.acq as:
 
 `mv noreplay.acq replay.acq`
 
@@ -42,13 +44,13 @@ This file needs to be edited and point to the desired analysis file, as in for e
 
 where USREXP represents the name of the user (new; replayed) experiment.
 
-Moreover, the user should add to FVHOME/run a file named:  `noreplay_agcm.acq` and have it set as, for example:
+> Add to FVHOME/run a file named:  `noreplay_agcm.acq` and have it set as, for example:
 
 `/home/dao_ops/d5271_it_sample/run/.../archive/rs/Y%y4/M%m2/d5271_it_sample.agcm_import_rst.%y4%m2%d2_%h200z.nc4 => USREXP.agcm_import_rst.%y4%m2%d2_%h200z.nc4`
 
 This ensures the model will see the IAU forcing term from the original experiment (d5271_it_sample, in the example here).
 
-Finally, the user needs to add to FVHOME/run a file named:  `replay_aod.acq` with contents similar to: 
+> Finally, add to FVHOME/run a file named:  `replay_aod.acq` with contents similar to: 
 
 `/home/dao_ops/d5271_it_sample/run/.../archive/chem/Y%y4/M%m2/d5271_it_sample.aod_a.sfc.%y4%m2%d2_%h200z.nc4 => USREXP.aod_a.sfc.%y4%m2%d2_%h200z.nc4`
 
