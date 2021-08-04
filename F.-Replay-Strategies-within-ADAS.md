@@ -14,18 +14,63 @@ It is opportune to point out that this ensemble-replay strategy is employed in t
 
 One more point on replaying the ensemble of backgrounds that might be useful to users to know is that the resolution on the ensemble is not an issue. Differences in experiment resolution and that of the replayed ensemble are automatically addressed on the fly.
  
-## Replaying ADAS to its own outputs 
+## Replaying 3D-ADAS
 
-## Replaying ADAS to alternative analyses
+There are at least two options in this context. The first is when the user wants to exactly reproduce the cycle and results of a given experiment. The second is when wants to experiment with, say, changes to the model but relying still on a given analysis from another experiment. The first case is typical when trying to recover model diagnostic output that has been lost or left our in the original experiment. The second case is useful to test relatively mild changes to the model when these are not expected to change the analyses too drastically.
 
-Replaying ADAS to given analysis can be accomplished by renaming an acquire file found under FVHOME/run/, that is,
+The following are the steps to replay in the scenarios just described:
 
-`mv noreplay.acq atmens_replay.acq`
+1. Edit either the main job script under the FVHOME/run add the following environment settings:
 
-Typically, this file would need to be edited and adapted to the needs of the user; its defaults are to replay to MERRA-2 analyses which would require some extra work by the user.
+` setenv GAAS_ANA 0 ` 
 
-This setting is such that it leaves the aerosol analysis untouched, i.e., aerosols are still fully analyzed. If the replay if the self meteorological analyses, and nothing is changed in the aerosol analysis, the ADAS should binary reproduce its results to the corresponding fully cycling ADAS. If the user wants to reconfigure the aerosol analysis in its own way, results would provide a testbed for the user's exercise.
+` setenv SKIPANA 1`
 
-## Replaying ADAS to alternative aerosol analyses
+` setenv LOCAL_ACQUIRE 0`
+
+` setenv aod_parallel_flag 0`
+
+be aware that some of the variables above are already defined in the main job script, that is, make sure the settings above take precedence.
+
+2. Rename the file noreplay.acq as:
+
+`mv noreplay.acq replay.acq`
+
+This file needs to be edited and point to the desired analysis file, as in for example:
+
+`/home/dao_ops/d5271_it_sample/run/.../archive/ana/Y%y4/M%m2/d5271_it_sample.ana.eta.%y4%m2%d2_%h200z.nc4 => USREXP.ana.eta.%y4%m2%d2_%h200z.nc4`
+
+where USREXP represents the name of the user (new; replayed) experiment.
+
+Moreover, the user should add to FVHOME/run a file named:  `noreplay_agcm.acq` and have it set as, for example:
+
+`/home/dao_ops/d5271_it_sample/run/.../archive/rs/Y%y4/M%m2/d5271_it_sample.agcm_import_rst.%y4%m2%d2_%h200z.nc4 => USREXP.agcm_import_rst.%y4%m2%d2_%h200z.nc4`
+
+This ensures the model will see the IAU forcing term from the original experiment (d5271_it_sample, in the example here).
+
+Finally, the user needs to add to FVHOME/run a file named:  `replay_aod.acq` with contents similar to: 
+
+`/home/dao_ops/d5271_it_sample/run/.../archive/chem/Y%y4/M%m2/d5271_it_sample.aod_a.sfc.%y4%m2%d2_%h200z.nc4 => USREXP.aod_a.sfc.%y4%m2%d2_%h200z.nc4`
+
+`/home/dao_ops/d5271_it_sample/run/.../archive/chem/Y%y4/M%m2/d5271_it_sample.aod_f.sfc.%y4%m2%d2_%h200z.nc4 => USREXP.aod_f.sfc.%y4%m2%d2_%h200z.nc4`
+
+`/home/dao_ops/d5271_it_sample/run/.../archive/chem/Y%y4/M%m2/d5271_it_sample.aod_k.sfc.%y4%m2%d2_%h200z.nc4 => USREXP.aod_k.sfc.%y4%m2%d2_%h200z.nc4`
+
+This ensures the aerosol analysis used in the original experiment is also used in the replayed experiment.
+
+
+## Replaying 3D-ADAS but still running AOD analysis.
+
+A possible desirable scenario is one in which the user is testing changes to the GAAS - the aerosol analysis - component of the ADAS. Since the interaction between the atmospheric analysis and that of the aerosol analysis is very indirect, it is rather conceivable to test changes to the latter without having to take the burden of having to run the former. 
+
+This can be easily accomplished with a minor modification of the instructions above (for replaying 3D-ADAS):
+
+1. In step (1) above, simply remove the setting:
+
+` setenv GAAS_ANA 0 ` 
+
+the default is to have GAAS_ANA set to 1 - run it.
+
+2. Do not place a file `replay_aod.acq` under FVHOME/run.
 
 
