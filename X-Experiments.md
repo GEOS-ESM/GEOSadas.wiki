@@ -5,9 +5,9 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0016](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0016/)   | Summer 2015; Winter 2015-16 |  GEOSadas-5_13_1_p2    | N/A | Full ADAS | Baseline|
 [x0027_ctl](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0027_ctl/)   | Winter 2016-17 | EnADAS-5_17_0p5    | /archive/u/mfuente2/ | Full ADAS | Baseline|
 [x0027A](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0027A/)   | Winter 2016-17 | EnADAS-5_17_0p5    | /archive/u/rtodling/ | Full ADAS | Hyb-4DEnVar |
-[x0035_Ana](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0035_Ana/)   | Winter 2017-18; Summer 2018 | GEOSadas-5_22_0   | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0035)|
-[x0039_p5](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0039_p5/)   | Winter 2019-20 | rt-GEOSadas-5_25_1p5   | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0039)|
-[x0039_p6](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0039_p6/)   | Summer 2019 | rt-GEOSadas-5_25_1p6   | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0039) |
+[x0035_Ana](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0035_Ana/)   | Winter 2017-18; Summer 2018 | GEOSadas-5_22_0   | /archive/u/dao_it | Full ADAS | [Baseline](#x0035)|
+[x0039_p5](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0039_p5/)   | Winter 2019-20 | rt-GEOSadas-5_25_1p5   | /archive/u/dao_it | Full ADAS | [Baseline](#x0039)|
+[x0039_p6](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0039_p6/)   | Summer 2019 | rt-GEOSadas-5_25_1p6   | /archive/u/dao_it | Full ADAS | [Baseline](#x0039) |
 [x0041](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0041/)    | Summer 2019; Winter 2019-20 | GEOSadas-5_26_0_p3   | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0041) | 
 [x0042](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0042/)    | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1   | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0042) | 
 [x0042c2](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0042c2/)  | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1   | PRJ/dadev/dao_it/archive | Full ADAS | [COSMIC-2](#x0042c2) |
