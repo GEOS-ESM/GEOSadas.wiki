@@ -132,7 +132,7 @@ but unlike x0045 this now includes: <br>
 #### <a name="x0046"></a> x0046
 
 * From the analysis perspective the following has been changed:
-   > Removal of GeoOptics
-   > Mild revision to RO operator 
+   1. Removal of GeoOptics <br>
+   2. Mild revision to RO operator 
 * Updates MAPL to MAPL-2 and incorporates version v1.12.3 of the model (this having been shown to give largely neutral results as compared viz. z0044 vs x0044).
 * Tag for this experiment has not been versionized (but it will be to form an FPP tag)
