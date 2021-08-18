@@ -133,6 +133,6 @@ but unlike x0045 this now includes: <br>
 
 * From the analysis perspective the following has been changed:
    1. Removal of GeoOptics <br>
-   2. Mild revision to RO operator (see 4a08f32bf8df99d9c83a597d20b5901384f141fd )
+   2. Mild revision to RO operator (see [Revision from Lidia](https://github.com/GEOS-ESM/GEOSana_GridComp/commit/4a08f32bf8df99d9c83a597d20b5901384f141fd#diff-5d58e8f460c51b9e2f6544ed81493b90216dd5c6d8ee6a9fb81f31ed87cdc6a9) )
 * Updates MAPL to MAPL-2 and incorporates version v1.12.3 of the model (this having been shown to give largely neutral results as compared viz. z0044 vs x0044).
 * Tag for this experiment has not been versionized (but it will be to form an FPP tag)
