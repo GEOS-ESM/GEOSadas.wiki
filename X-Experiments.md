@@ -108,7 +108,7 @@ Looks at the consequences of:
 
 <span style="color:#FFF5F5">Note 2: </span> A series of independently-run OSE's has identified assimilation of SatWind observations to degrade ADAS results. Further and closer investigation identifies the issue to be with how GOES-R is not being thinned and it is having its errors cut down to half, causing the fits to be overwhelmingly force toward GOES-R at the detriment of fits to other data.
 
-#### <a name="x0045z"></a> x0045z
+#### <a name="x0045z"></a> x0045z (never actually ran)
 
 As in x0044 and: <br>
 * CRTM update to CRTM-2.3.0
