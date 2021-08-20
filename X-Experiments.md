@@ -76,7 +76,7 @@ Mainly changes to AGCM: see the GEOSgcm_App ChangeLog file for GCM updates for J
 
 #### <a name="x0042"></a> x0042
 
-* Update to Atmos-Ocean Skin Layer (though same formulation of in x0041)
+* Update to Atmos-Ocean Skin Layer (though same formulation as in x0041)
 * Revise GNSSRO foward operator (code change to reduce bias)
 
 #### <a name="x0042c2"></a> x0042c2
