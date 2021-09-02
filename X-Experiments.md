@@ -142,7 +142,7 @@ but unlike x0045 this now includes: <br>
 #### <a name="x0046"></a> x0046
 
 * From the analysis perspective the following has been changed:
-   1. Removal of GeoOptics <br>
+   1. Removal of GeoOptics & Spire <br>
    2. Mild revision to RO operator (see [Revision from Lidia](https://github.com/GEOS-ESM/GEOSana_GridComp/commit/4a08f32bf8df99d9c83a597d20b5901384f141fd#diff-5d58e8f460c51b9e2f6544ed81493b90216dd5c6d8ee6a9fb81f31ed87cdc6a9) )
    3. Also includes Jing changes to support trace gas analysis (zero-diff for meteorology [see](https://github.com/GEOS-ESM/GEOSana_GridComp/tree/feature/jguo%2Ftgas-2_merge_061a082))
    4. Windowed-out AIRS data for 1 Dec 2020; data is corrupt in its default location ([see obsys.rc](https://github.com/GEOS-ESM/GMAO_Shared/commit/269425c046a62ce2d5b4f2fd76ff944af3446344#diff-c6735a01d2f1d09a2baebb08ede270c1bfde2b4a8e9b6b5e0d7722327f7492df))
