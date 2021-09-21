@@ -1,0 +1,1 @@
+ git clone https://git.mysmce.com/astg/training/py_materials.git
