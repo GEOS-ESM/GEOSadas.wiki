@@ -44,7 +44,7 @@ This file needs to be edited and point to the desired analysis file, as in for e
 
 where USREXP represents the name of the user (new; replayed) experiment.
 
-> Add to FVHOME/run a file named:  `noreplay_agcm.acq` and have it set as, for example:
+> Add to FVHOME/run a file named:  `replay_agcm.acq` and have it set as, for example:
 
 `/home/dao_ops/d5271_it_sample/run/.../archive/rs/Y%y4/M%m2/d5271_it_sample.agcm_import_rst.%y4%m2%d2_%h200z.nc4 => USREXP.agcm_import_rst.%y4%m2%d2_%h200z.nc4`
 
