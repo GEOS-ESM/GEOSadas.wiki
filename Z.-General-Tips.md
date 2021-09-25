@@ -82,3 +82,8 @@ Issue the command from your build:
 where EXPID and Yyyyy are the ID and year of your experiment <br>
 
 (*) For how to open a tunnel look here: https://geos5.org/wiki/index.php?title=Setting_up_to_create_an_experiment_page_on_GMAO_Intranet
+
+
+9. Observation Access Tutorial
+
+git clone https://git.mysmce.com/astg/training/py_materials.git
