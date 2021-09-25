@@ -1,4 +1,3 @@
-### General Tips
 
 1. **Failed compilation in CRTM: temporary remedy:**
 
