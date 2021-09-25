@@ -1,10 +1,10 @@
 ### General Tips
 
-1. Failed compilation in CRTM: temporary remedy:
+1. **Failed compilation in CRTM: temporary remedy:**
 
 `./parallel_build.csh -tmpdir /tmp`
 
-2. Getting GMAOpy capability:
+2. **Getting GMAOpy capability:**
  
 Setting up env: <br>
  `setenv MODULEPATH /home/dao_ops/gmao_packages/modules:$MODULEPATH ` <br>
@@ -12,24 +12,28 @@ Setting up env: <br>
  `setenv SEMPERPY_CONFIG /home/dao_ops/gmao_packages/o2h/o2h/config `
 
 
-3. Viewing scorecard: replace control and experiment names as well as applicable dates in line below, and paste it in web browser command line
+3. **Viewing scorecard: replace control and experiment names as well as applicable dates in line below, and paste it in web browser command line**
 
 `https://dphttpdev01.nccs.nasa.gov/data-services/scorecard/v1/?exp=x0044.21z&cntrl=x0043.21z&bdate=20191122&edate=20191219`
 
-4. GAAS analysis efficient run.  When a particular QOS is used to run the jobs in the DAS this should serve as a warning that the job associated with GAAS must adjusted by hand to accommodate the particular QOS used by the user.  Edit file:
+4. **GAAS analysis efficient run.**
+
+When a particular QOS is used to run the jobs in the DAS this should serve as a warning that the job associated with GAAS must adjusted by hand to accommodate the particular QOS used by the user.  Edit file:
 
 `EXPID/run/gaas/ana_aod.j.tmpl`
 
 and adjust the SLURM/PBS options as needed.
 
-5. Getting monthly plots to run on priority queue: if you have access to a priority queue and want the monthly plots to run off that queue, you need to edit the file
+5. **Getting monthly plots to run on priority queue.**
+
+If you have access to a priority queue and want the monthly plots to run off that queue, you need to edit the file
 
 `EXPID/run/monthly_plots/plot/gcm_plot.tmpl`
 
 and add the SLURM QOS and other parameters related to your priority queue access.
 
 
-6. Producing energy fields from error fields
+6. **Producing energy fields from error fields**
 
 `dyndiff.x -g5 -txt mynorm.txt -ene_scale -rc initadj.rc fcst.nc4 verif.nc4`
  
@@ -61,12 +65,12 @@ Also know that, if you are going to compare what you get from the command above 
  
 The change in resolution also implies a change in the value of total energy.
  
-7. Overriding default Background Error Covariance
+7.** Overriding default Background Error Covariance**
 
 
 See: https://github.com/GEOS-ESM/GEOSadas/wiki/G.-Updating-Climatological-Background-Error-Statistics
 
-8. Posting experiments
+8. **Posting experiment results**
 
 * Log into train (or polar) <br>
 * Create a tunnel(*) to CVS <br>
@@ -84,6 +88,6 @@ where EXPID and Yyyyy are the ID and year of your experiment <br>
 (*) For how to open a tunnel look here: https://geos5.org/wiki/index.php?title=Setting_up_to_create_an_experiment_page_on_GMAO_Intranet
 
 
-9. GMAO Python Tutorial
+9. **GMAO Python Tutorial**
 
 git clone https://git.mysmce.com/astg/training/py_materials.git
