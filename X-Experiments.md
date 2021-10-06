@@ -151,7 +151,7 @@ but unlike x0045 this now includes: <br>
    
 * Tag for this experiment has not been versionized (but it will be to form a release for FPP)
 
-* REMARK: This run failed: CO2 from model was found to have a problem (it was being removed by deposition and affecting the radiance assimilation in an undesirable fashion - see x0046aRPY and x0046a for replacement.
+* REMARK: This run failed: CO2 from model was found to have a problem (it was being removed by deposition and affecting the radiance assimilation in an undesirable fashion). See x0046aRPY and x0046a for replacement.
 
 #### <a name="x0046aPRY"></a> x0046aRPY
 
