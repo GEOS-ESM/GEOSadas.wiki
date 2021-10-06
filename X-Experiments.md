@@ -18,6 +18,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0045z](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | rt-GEOSadas-5_28_0_p5z  | PRJ/dadev/dao_it/archive | Full ADAS | [Test](#x0044) |
 [x0045a](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045a/)   | Winter 2021 | rt-GEOSadas-5_28_0_p5  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0045z) |
 [x0046](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046/)   | Winter 2021 | rt-GEOSadas-5_29_1  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0045a) | 
+[x0046aRPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046aRPY/)   | Winter 2021 | rt-GEOSadas-5_29_2  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0045a) |
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
@@ -149,3 +150,9 @@ but unlike x0045 this now includes: <br>
 * Updates MAPL to MAPL-2 and incorporates version v1.12.3 of the model (this having been shown to give largely neutral results as compared viz. z0044 vs x0044).
    
 * Tag for this experiment has not been versionized (but it will be to form a release for FPP)
+
+#### <a name="x0046aPRY"></a> x0046aRPY
+
+*  This is identical to x0046, expect:
+   1. CO2 bug is now fixed (no deposition of carbon species)
+   2. Replay ensemble to x0045a: this is for a "quick" check to see that all is well with the fix (see x0046a for full run) 
