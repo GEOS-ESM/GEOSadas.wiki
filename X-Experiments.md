@@ -165,4 +165,4 @@ but unlike x0045 this now includes: <br>
 
 *  This is identical to x0046aRPY, expect that:
    1. Runs full ADAS (on Skylake nodes)
-   2. Adds capability to run in Skylake and Cascade
+   2. Adds capability to run on Skylake and Cascade
