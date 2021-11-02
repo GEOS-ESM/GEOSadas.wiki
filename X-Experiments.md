@@ -163,6 +163,7 @@ but unlike x0045 this now includes: <br>
 
 #### <a name="x0046a"></a> x0046a
 
-*  This is identical to x0046aRPY, expect that:
-   1. Runs full ADAS (on Skylake nodes)
-   2. Adds capability to run on Skylake and Cascade
+*  This is nearly identical to x0046aRPY, expect that:
+   1. Turns off ASCAT from Metop-A (leaving that from Metop-B on) see [full explanation]( https://github.com/GEOS-ESM/GEOSana_GridComp/issues/66)
+   2. Runs full ADAS (on Skylake nodes)
+   3. Adds capability to run on Skylake and Cascade
