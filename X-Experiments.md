@@ -19,7 +19,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0045a](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045a/)   | Winter 2021 | rt-GEOSadas-5_28_0_p5  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0045z) |
 [x0046](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046/)   | Winter 2021 | rt-GEOSadas-5_29_1  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0045a) | 
 [x0046aRPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046aRPY/)   | Winter 2021 | rt-GEOSadas-5_29_2  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0045a) |
-[x0046a](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046a/)   | S/2019 W/2021 | rt-GEOSadas-5_29_3_p2  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046a) |
+[x0046a](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046a/)   | S/2019 W/2021 | rt-GEOSadas-5_29_3_p2(*)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046a) |
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
@@ -167,3 +167,7 @@ but unlike x0045 this now includes: <br>
    1. Turns off ASCAT from Metop-A (leaving that from Metop-B on) see [full explanation]( https://github.com/GEOS-ESM/GEOSana_GridComp/issues/66)
    2. Runs full ADAS (on Skylake nodes)
    3. Adds capability to run on Skylake and Cascade
+
+* Summer case actually uses: GEOSadas-5_29_3_p3; relevant changes from tag rt-GEOSadas-5_29_3_p2 used for Winter case are:
+   1. Trim of aircraft bias correction file (to have reproducibility in Winter case, use setenv CLEANUP_BIAS 0)
+   
