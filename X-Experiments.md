@@ -169,5 +169,9 @@ but unlike x0045 this now includes: <br>
    3. Adds capability to run on Skylake and Cascade
 
 * Summer case actually uses: GEOSadas-5_29_3_p3; relevant changes from tag rt-GEOSadas-5_29_3_p2 used for Winter case are:
-   1. Trim of aircraft bias correction file (to have reproducibility in Winter case, use setenv CLEANUP_BIAS 0)
+   1. Trim of aircraft bias correction file (to have reproducibility in Winter case, use ``setenv CLEANUP_BIAS 0'').
+   2. Version 5 (as opposed to V4) MLS-T data; these data are presently only used passively for verification; so results are not really affected; reversal to v4 is possible by simply editing obsys.rc.
+   3. Fix to auto-launch of monthly means script  (zero diff).
+   4. Fix for (SLURM) constraint in script controlling ASENS jobs (zero-diff).
+   5. There also numerous other changes but those related to procedures not involved in x-exps or FP-like applications.
    
