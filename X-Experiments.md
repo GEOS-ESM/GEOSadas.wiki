@@ -43,6 +43,7 @@ f522_fp | GEOSadas-5_22_0_p9 | 13 Mar 2019 |  [x0035_Ana](#x0035_Ana)  | [see](h
 f525_fp | GEOSadas-5_25_1_p6 | 30 Jan 2020 |  [x0039(p5/p6)](#x0039)  | [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#) | 
 f5271_fp | GEOSadas-5_27_1_p2 | 25 Feb 2021 |  [x0044](#x0044)  |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM | 
 f5293_fpp | rt-GEOSadas-5_29_3_p2 | 1 Nov 2021 |  [x0046a](#x0046a) |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM |
+f5293_fpp | rt-GEOSadas-5_29_4 | 3 Feb 2022 |  [x0046a](#x0046a) |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM |
 
 **Note**: 
 Additional information on GEOS Forward Processing (FP) updates and other GEOS Atmospheric Assimilation Products is available by following this [link](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php).
