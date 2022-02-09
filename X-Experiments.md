@@ -187,6 +187,7 @@ but unlike x0045 this now includes: <br>
 Mild revision to RO operator (see [Revision from Lidia](https://github.com/GEOSESM/GEOSana_GridComp/commit/4a08f32bf8df99d9c83a597d20b5901384f141fd#diff-5d58e8f460c51b9e2f6544ed81493b90216dd5c6d8ee6a9fb81f31ed87cdc6a9) )
    * Changes to support trace gas analysis (zero-diff for meteorology [see](https://github.com/GEOSESM/GEOSana_GridComp/tree/feature/jguo%2Ftgas-2_merge_061a082))
    * MAPL-2.8.0 - patched
+   * Integrated RadMon
    * On the model side: <br>
      (i) no deposition of carbon species; <br>
      (ii) revised Henry's Law constant for NH3 following https://doi.org/10.5194/acp-17-12911-2017
