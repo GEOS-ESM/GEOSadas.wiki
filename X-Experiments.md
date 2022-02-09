@@ -192,3 +192,4 @@ Mild revision to RO operator (see [Revision from Lidia](https://github.com/GEOSE
      (i) no deposition of carbon species; <br>
      (ii) revised Henry's Law constant for NH3 following https://doi.org/10.5194/acp-17-12911-2017
    * Running on Skylake <br>
+   * And a host of minor changes/fixes/expanded scripting workflow capabilities
