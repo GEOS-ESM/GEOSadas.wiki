@@ -43,7 +43,7 @@ f522_fp | GEOSadas-5_22_0_p9 | 13 Mar 2019 |  [x0035_Ana](#x0035_Ana)  | [see](h
 f525_fp | GEOSadas-5_25_1_p6 | 30 Jan 2020 |  [x0039(p5/p6)](#x0039)  | [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#) | 
 f5271_fp | GEOSadas-5_27_1_p2 | 25 Feb 2021 |  [x0044](#x0044)  |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM | 
 f5293_fpp | rt-GEOSadas-5_29_3_p2 | 1 Nov 2021 |  [x0046a](#x0046a) |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM |
-f5293_fpp | rt-GEOSadas-5_29_4 | 3 Feb 2022 |  [x0046a](#x0046a) |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM |
+f5293_fpp | GEOSadas-5_29_4 | 3 Feb 2022 |  [x0046a](#x0046a) |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM |
 
 **Note**: 
 Additional information on GEOS Forward Processing (FP) updates and other GEOS Atmospheric Assimilation Products is available by following this [link](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php).
@@ -175,4 +175,21 @@ but unlike x0045 this now includes: <br>
    3. Fix to auto-launch of monthly means script  (zero diff).
    4. Fix for (SLURM) constraint in script controlling ASENS jobs (zero-diff).
    5. There also numerous other changes but those related to procedures not involved in x-exps or FP-like applications.
-   
+
+
+### <a name="f5294_fp"></a> f5294_fp
+
+Upgrade from 5.27.1 to 5.29.3 includes:
+
+   * Additional sources of RO observations (#28): PAZ (kx=44), KOMPSAT(kx=825) <br>
+   * Additional IASI from Metop-C (kx=877; treated as IASI on Metop-A and -B) <br>  
+   * Upgrade version of CRTM to CRTM-2.3.0 <br>
+   * Correction for high-latitude buoy handling (#23) <br>
+   * Revised handling of GOES-R: thinning applied to kx=245 and 246, and ob-error as in prep-error-table <br>
+Mild revision to RO operator (see [Revision from Lidia](https://github.com/GEOSESM/GEOSana_GridComp/commit/4a08f32bf8df99d9c83a597d20b5901384f141fd#diff-5d58e8f460c51b9e2f6544ed81493b90216dd5c6d8ee6a9fb81f31ed87cdc6a9) )
+   * Changes to support trace gas analysis (zero-diff for meteorology [see](https://github.com/GEOSESM/GEOSana_GridComp/tree/feature/jguo%2Ftgas-2_merge_061a082))
+   * MAPL-2.8.0 - patched
+   * On the model side:
+     (i) no deposition of carbon species;
+     (ii) revised Henry's Law constant for NH3 
+   * Running on Skylake <br>
