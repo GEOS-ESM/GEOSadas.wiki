@@ -177,9 +177,7 @@ but unlike x0045 this now includes: <br>
    5. There also numerous other changes but those related to procedures not involved in x-exps or FP-like applications.
 
 
-### <a name="f5294_fp"></a> f5294_fp
-
-Upgrade from 5.27.1 to 5.29.3 includes:
+### <a name="f5294_fp"></a> Milestone: Upgrade from 5.27.1 to 5.29.4
 
    * Additional sources of RO observations (#28): PAZ (kx=44), KOMPSAT(kx=825) <br>
    * Additional IASI from Metop-C (kx=877; treated as IASI on Metop-A and -B) <br>  
