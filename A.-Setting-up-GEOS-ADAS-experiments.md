@@ -7,7 +7,7 @@ The easiest why to set up an ADAS experiment is to use an existing experiment te
 * C90C.input - C90 3DVAR
 * C90C_replay.input - C90 hybrid 4DEnVar, with ensemble replayed to the from FP
 * C90C_ens.input - C90 hybrid 4DEnVar
-* C180RPYT14.input - coupled model with atmospheric analysis
+* C180T14RPY.input - coupled model with atmospheric analysis
 * x????.input - C360 hybrid 4DEnVar; template for official latest x-experiment
 * prePP.input - full resolution, FP-like, Hybrid 4DEnVar
 
