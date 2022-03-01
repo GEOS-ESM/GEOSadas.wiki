@@ -9,6 +9,7 @@ The easiest why to set up an ADAS experiment is to use an existing experiment te
 * C90C_ens.input - C90 hybrid 4DEnVar
 * C180T14RPY.input - coupled model with atmospheric analysis
 * x????.input - C360 hybrid 4DEnVar; template for official latest x-experiment
+* geos_it.input - sets up GEOS-IT 
 * prePP.input - full resolution, FP-like, Hybrid 4DEnVar
 
 The user should copy a template of interest, make minor editing to adjust userID and location of experiment home (referred to as FVHOME), and then use the program runjob to process the template, e.g.,
