@@ -20,6 +20,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0046](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046/)   | Winter 2021 | rt-GEOSadas-5_29_1  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0045a) | 
 [x0046aRPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046aRPY/)   | Winter 2021 | rt-GEOSadas-5_29_2  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0045a) |
 [x0046a](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046a/)   | S/2019 W/2021 | rt-GEOSadas-5_29_3_p2(*)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046a) |
+[x0046b](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046a/)   | W/2022 | GEOSadas-5_29_4  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046a) |
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
