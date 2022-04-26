@@ -163,7 +163,7 @@ but unlike x0045 this now includes: <br>
    1. CO2 bug is now fixed (no deposition of carbon species)
    2. Replay ensemble to x0045a: this is for a "quick" check to see that all is well with the fix (see x0046a for full run) 
 
-#### <a name="x0046a"></a> x0046a
+#### <a name="x0046a"></a> x0046a (under dao_it)
 
 *  This is nearly identical to x0046aRPY, expect that:
    1. Turns off ASCAT from Metop-A (leaving that from Metop-B on) see [full explanation]( https://github.com/GEOS-ESM/GEOSana_GridComp/issues/66)
@@ -198,7 +198,7 @@ Mild revision to RO operator (see [Revision from Lidia](https://github.com/GEOSE
    * Running on Skylake <br>
    * And a host of minor changes/fixes/expanded scripting workflow capabilities
 
-#### <a name="x0046b"></a> x0046b
+#### <a name="x0046b"></a> x0046b (under rtodling)
 
 * As in x0046a, but running over Dec 2021 and Jan 2022 testing addition of Spire RO
 * The follow parameters associated with RO have been adjusted:
