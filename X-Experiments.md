@@ -179,6 +179,7 @@ but unlike x0045 this now includes: <br>
 
 * Second Winter covering Nov 2021 to Jan 2022 uses: FP tag GEOSadas-5_29_4
    1. Incorporates all changes in both Winter and Summer above.
+   2. Moves control period ahead in time (see x0046b).
 
 ### <a name="f5294_fp"></a> Milestone: Upgrade from 5.27.1 to 5.29.4
 
