@@ -191,9 +191,9 @@ Mild revision to RO operator (see [Revision from Lidia](https://github.com/GEOSE
    * Running on Skylake <br>
    * And a host of minor changes/fixes/expanded scripting workflow capabilities
 
-#### <a name="x0046b"></a> x0046b (under rtodling)
+#### <a name="x0046c"></a> x0046c (under rtodling)
 
-* As in x0046a, but running over Dec 2021 and Jan 2022 testing addition of Spire RO
+* As in x0046a, but running over Dec 2021 and Jan 2022 testing addition of Spire RO:  commgpstop=45.,spiregpserrinf=2.
 * The follow parameters associated with RO have been adjusted:
    `nsig_ext=18,gpstop=55`
 The justification for the top adjustment is to follow recommendation above others (Rick Anthes & U.K. Met Office) in thinking that RO above 55 km has error that are not properly handled in our current systems.
