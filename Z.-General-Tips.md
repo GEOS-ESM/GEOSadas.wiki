@@ -32,10 +32,6 @@ If you have access to a priority queue and want the monthly plots to run off tha
 and add the SLURM QOS and other parameters related to your priority queue access.
 
 
-To find out more about how to post plots visit:
-
-[Posting Experiments](https://geos5.org/wiki/index.php?title=Setting_up_to_create_an_experiment_page_on_GMAO_Intranet)
-
 6. **Producing energy fields from error fields**
 
 `dyndiff.x -g5 -txt mynorm.txt -ene_scale -rc initadj.rc fcst.nc4 verif.nc4`
@@ -88,7 +84,9 @@ Issue the command from your build:
 <code> …src/GMAO_Shared/GEOS_Util/plots/moveplot  -expid EXPID  -year Yyyyy </code> <br>
 where EXPID and Yyyyy are the ID and year of your experiment <br>
 
-(*) For how to open a tunnel look here: https://geos5.org/wiki/index.php?title=Setting_up_to_create_an_experiment_page_on_GMAO_Intranet
+(*) For how to open a tunnel look here: [posting experiments](https://geos5.org/wiki/index.php?title=Setting_up_to_create_an_experiment_page_on_GMAO_Intranet)
+
+https://geos5.org/wiki/index.php?title=Setting_up_to_create_an_experiment_page_on_GMAO_Intranet
 
 
 9. **GMAO Python Tutorial**
