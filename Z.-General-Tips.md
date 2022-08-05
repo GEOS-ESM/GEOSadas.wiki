@@ -86,8 +86,6 @@ where EXPID and Yyyyy are the ID and year of your experiment <br>
 
 (*) For how to open a tunnel look here: [posting experiments](https://geos5.org/wiki/index.php?title=Setting_up_to_create_an_experiment_page_on_GMAO_Intranet)
 
-https://geos5.org/wiki/index.php?title=Setting_up_to_create_an_experiment_page_on_GMAO_Intranet
-
 
 9. **GMAO Python Tutorial**
 
