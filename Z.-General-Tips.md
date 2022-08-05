@@ -32,6 +32,10 @@ If you have access to a priority queue and want the monthly plots to run off tha
 and add the SLURM QOS and other parameters related to your priority queue access.
 
 
+To find out more about how to post plots visit:
+
+[Posting Experiments](https://geos5.org/wiki/index.php?title=Setting_up_to_create_an_experiment_page_on_GMAO_Intranet)
+
 6. **Producing energy fields from error fields**
 
 `dyndiff.x -g5 -txt mynorm.txt -ene_scale -rc initadj.rc fcst.nc4 verif.nc4`
