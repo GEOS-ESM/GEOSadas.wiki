@@ -18,6 +18,8 @@ e. <b> Job nickname: </b> you can put and reasonable name for what will become t
 
 f. <b> Select group: </b>  Fill in answer as appropriate.
 
+g. <b> Ending year-month-day: </b> User should be able to adjust end date of experiment as desired.
+
 2. When editing the input file, leave all defaults as they are. 
 
 3. Before running the runjob script with your newly edited file remember to tell the setup where you will be archiving the data if not in the actual discover main archive system, that is, do: 
@@ -35,6 +37,7 @@ the experiment will be stored in the location above under $ARCHIVE/expid  - wher
     5b. run/gaas/ana_aod.j.tmpl <p>
     5c. run/monthly_plots/plot/gcm_plot.tmpl <p>
 and adjust the batch queue priority settings, e.g., specifying partition and qos.
+
 
 
 ### Key GEOS-IT (C180/3DVar) Upgrades and Related X-Experiments
