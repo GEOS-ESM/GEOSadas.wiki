@@ -30,6 +30,13 @@ the experiment will be stored in the location above under $ARCHIVE/expid  - wher
     <span style="color:red"> /full/path/GEOSadas/install/bin/runjob -l ./yourexpid.input </span> </b>
     assuming the file is in the local directory.
 
+5. Recall that, after the run has been setup (step 4 above), the user should edit the following files: <p>
+    5a. main job script <p>
+    5b. run/gaas/ana_aod.j.tmpl <p>
+    5c. run/monthly_plots/plot/gcm_plot.tmpl <p>
+and adjust the batch queue priority settings, e.g., specifying partition and qos.
+
+
 ### Key GEOS-IT (C180/3DVar) Upgrades and Related X-Experiments
  Tag/Version             | date        | X-Exp Baseline  | General Remarks  | Issues | 
  :---:                   | :---:       | :---:           | :---             | :--- | 
