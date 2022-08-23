@@ -26,7 +26,9 @@ the experiment will be stored in the location above under $ARCHIVE/expid  - wher
 
 <b> You should not need to change anything else. </b>
 
-
+4. To run runjob simply do: <b>
+    ` /full/path/GEOSadas/install/bin/runjob -l ./yourexpid.input ` </b>
+    assuming the file is in the local directory.
 
 ### Key GEOS-IT (C180/3DVar) Upgrades and Related X-Experiments
  Tag/Version             | date        | X-Exp Baseline  | General Remarks  | Issues | 
