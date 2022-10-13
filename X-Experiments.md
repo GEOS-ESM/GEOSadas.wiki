@@ -204,4 +204,5 @@ The justification for the top adjustment is to follow recommendation above other
 
 #### <a name="x0046d"></a> x0046d (under rtodling)
 
-* will write about soon ...
+* Winter 2021-22: Spire RO test in the configuration of NCEP's operations
+* Summer 2022: Spire RO test in the configuration of NCEP's operations
