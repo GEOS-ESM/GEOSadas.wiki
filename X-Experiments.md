@@ -207,4 +207,4 @@ The justification for the top adjustment is to follow recommendation above other
 * Winter 2021-22: Spire RO test in the configuration of NCEP's operations; also lower top of RO use to 55km.
 * Summer 2022: Spire RO test in the configuration of NCEP's operations (this is a move ahead experiment, i.e., there is no control for it); also lower top of RO use to 55km.
 * Summer 2022: includes solar parameter updates in the model that were not in the winter case
-* Winter and Summer based on mildly different tags (see table above); the difference being in RO assimilation top; model solar parameters; and source of Spire data.
+* Winter and Summer based on mildly different tags (see table above); the difference being in RO assimilation top; and model solar parameters.
