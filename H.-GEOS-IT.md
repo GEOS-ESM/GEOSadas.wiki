@@ -64,7 +64,7 @@ and adjust the batch queue priority settings, e.g., specifying partition and qos
 
 
 ### Actual GEOS-IT runs and location of various diagnostics
- Tag/Version             | Stream 1    | Stream 2  | Stream 3  | Issues | 
+ General Info            | Stream 1    | Stream 2  | Stream 3  | Issues | 
  :---:                   | :---:       | :---:           | :---             | :--- | 
  ExpID                   | d5294_geosit_jan98 |  d5294_geosit_jan08    | d5294_geosit_jan18        |  --- | 
  Monthly Means | [Fields](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/d5294_geosit_jan98/) | [Fields](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/d5294_geosit_jan08/) | [Fields](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/d5294_geosit_jan18/) | --- | 
