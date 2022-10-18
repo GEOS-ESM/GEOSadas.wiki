@@ -60,3 +60,12 @@ and adjust the batch queue priority settings, e.g., specifying partition and qos
  GEOSchem_GridComp       | rt1.6.2                 | feature/aelakkra/r21c_geosit_updates |  rt1.6.2_geosit
  GOCART                  | rt1.0.1_CEDS            | feature/aelakkra/r21c_geosit_updates |  rt1.0.1_geosit
  GEOSgcm_App             | rt1.5.6_geosit_hist1    | never mind                           |  rt1.5.6_geosit_hist2
+
+
+
+### Actual GEOS-IT runs and location of various diagnostics
+ Tag/Version             | Stream 1    | Stream 2  | Stream 3  | Issues | 
+ :---:                   | :---:       | :---:           | :---             | :--- | 
+ ExpID                   | d5294_geosit_jan98 |  d5294_geosit_jan08    | d5294_geosit_jan18        |  --- | 
+ Monthly Means | here |  here | here              | --- | 
+ 
