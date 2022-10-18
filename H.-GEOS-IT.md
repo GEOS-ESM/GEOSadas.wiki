@@ -67,5 +67,5 @@ and adjust the batch queue priority settings, e.g., specifying partition and qos
  Tag/Version             | Stream 1    | Stream 2  | Stream 3  | Issues | 
  :---:                   | :---:       | :---:           | :---             | :--- | 
  ExpID                   | d5294_geosit_jan98 |  d5294_geosit_jan08    | d5294_geosit_jan18        |  --- | 
- Monthly Means | here |  here | here              | --- | 
+ Monthly Means | [here](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/d5294_geosit_jan98/) | [here](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/d5294_geosit_jan08/) | [here](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/d5294_geosit_jan18/) | --- | 
  
