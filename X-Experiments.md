@@ -207,3 +207,9 @@ The justification for the top adjustment is to follow recommendation above other
 * Winter 2021-22: Spire RO test in the configuration of NCEP's operations; also lower top of RO use to 55km.
 * Summer 2022: Similar RO configuration as from Winter case.
 * Winter and Summer based on mildly different tags (see table above); the difference being the model solar parameters.
+
+### <a name="f5295_fp"></a> Milestone: Upgrade from 5.29.4 to 5.29.5
+
+* Add Spire RO (NOAA/NCEP operational version)
+* Update model solar parameters
+* Revise MAPL regrid options in HISTORY (not for background fields, so zero-diff in this sense)
