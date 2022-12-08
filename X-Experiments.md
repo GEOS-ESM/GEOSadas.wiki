@@ -213,3 +213,4 @@ The justification for the top adjustment is to follow recommendation above other
 * Add Spire RO (NOAA/NCEP operational version)
 * Update model solar parameters
 * Revise MAPL regrid options in HISTORY (not for background fields, so zero-diff in this sense)
+* Introduce convinfo database as a means to control in/out data considered conventional (zero-diff)
