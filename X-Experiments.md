@@ -211,6 +211,7 @@ The justification for the top adjustment is to follow recommendation above other
 ### <a name="f5295_fp"></a> Milestone: Upgrade from 5.29.4 to 5.29.5
 
 * Tag: GEOSadas-5.29.5-p2 (same as GEOSadas-5.29.4-p3 - the GEOS-IT tag)
+* GEOS-IT ready
 * Add Spire RO (NOAA/NCEP operational version)
 * Update model solar parameters
 * Revise MAPL regrid options in HISTORY (not for background fields, so zero-diff in this sense)
