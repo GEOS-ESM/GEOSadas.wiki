@@ -213,6 +213,7 @@ The justification for the top adjustment is to follow recommendation above other
 * Tag: GEOSadas-5.29.5-p2 (same as GEOSadas-5.29.4-p3 - the GEOS-IT tag)
 * GEOS-IT ready
 * Add Spire RO (NOAA/NCEP operational version)
+* Lower RO top from 60km to 55km
 * Update model solar parameters
 * Revise MAPL regrid options in HISTORY (not for background fields, so zero-diff in this sense)
 * Introduce convinfo database as a means to control in/out data considered conventional (zero-diff)
