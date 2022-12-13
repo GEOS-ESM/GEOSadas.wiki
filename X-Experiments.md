@@ -23,6 +23,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0046c](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046c/)   | W2022 | GEOSadas-5.29.4.1  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0046a) |
 [x0046d](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | W2022 | GEOSadas-5.29.4.1  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0046a) |
 [x0046d](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | S2022 | GEOSadas-5.29.5-p1  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0046d) |
+[x0047RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | S2022 | TBD-5.30.X  | PRJ/dadev/rtodling/archive | Replay ADAS | [Baseline](#x0046d) |
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
@@ -217,3 +218,9 @@ The justification for the top adjustment is to follow recommendation above other
 * Update model solar parameters
 * Revise MAPL regrid options in HISTORY (not for background fields, so zero-diff in this sense)
 * Introduce convinfo database as a means to control in/out data considered conventional (zero-diff)
+
+#### <a name="x0047RPY"></a> x0047RPY (under rtodling)
+
+* Summer 2022: Similar x0046d, but updating model to v10.23.0 (including MAPL and related repos).
+* The main addition here is GOCART-2G.
+* This exp replays the ensemble to that from x0046d (its control).
