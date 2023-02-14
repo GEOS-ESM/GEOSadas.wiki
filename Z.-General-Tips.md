@@ -1,7 +1,7 @@
-0. Getting GEOSadas and compiling:
-  0a) clone GEOSadas from this repo (see clone box)
-  0b) cd GEOSadas
-      ./parallel_build.csh
+0. Getting GEOSadas and compiling: <br>
+  `0a) clone GEOSadas from this repo (see clone box)` <br>
+  `0b) cd GEOSadas ` <br>
+  `    ./parallel_build.csh` <br>
 1. **Failed compilation in CRTM: temporary remedy:**
 
 `./parallel_build.csh -tmpdir /tmp`
