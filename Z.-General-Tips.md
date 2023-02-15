@@ -2,6 +2,12 @@
   `0a) clone GEOSadas from this repo (see clone box)` <br>
   `0b) cd GEOSadas ` <br>
   `    ./parallel_build.csh` <br>
+   If user wants to compile something by hand (typically after the steps above), just do: <br>
+   `0A) source GEOSadas/install/bin/g5_modules` <br>
+   `0B) cd GEOSadas/build/src/somewhere` <br>
+   `0C) make -j4` <br>
+   in the case above, the executables created are not installed (not copied to install/bin), but remain instead under build/bin until a full install is done using the parallel_build script. <br>
+
 1. **Failed compilation in CRTM: temporary remedy:**
 
 `./parallel_build.csh -tmpdir /tmp`
