@@ -56,3 +56,5 @@ In the example above, the script runs 2 instances of the analysis one for 177607
 
 Note that when the submission command line with the option _this_nymdhh_ is used, the output of the standalone experiment will not be archived; the output will transfer from _tmpdir_ to subdirectories of FVHOME.
  
+
+# Running Standalone Ozone Analysis 
