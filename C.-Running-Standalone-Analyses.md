@@ -59,16 +59,29 @@ Note that when the submission command line with the option _this_nymdhh_ is used
 
 # Running Standalone Ozone Analysis 
 
-A feature that's been available in GSI since roughly 2012 has been the ability to run, for example, an Ozone-only analysis. The only fields needed as input backgrounds would be ozone, surface pressure (to define the vertical eta coordinate system). Additionally, if a desire exists in looking a the impact of the temperature, virtual temperature and specific humidity would also need to be available in the input background. 
+A feature that's been available in GSI since roughly 2012 has been the ability to run, for example, an Ozone-only analysis. The only fields needed as input backgrounds would be ozone, surface pressure (to define the vertical eta coordinate system). Additionally, if a desire exists in studying the impact of temperature on ozone, virtual temperature and specific humidity would also be required to be present in the background file. Typically, the bkg.eta files produced within a regular ADAS can be used as inputs to GSI in this case. Unlike the full atmospheric analysis, GSI would not need the bkg.sfc and cbkg.eta files as part of the background. There is also no need to provide satellite bias coefficients as input data to GSI since GSI does not bias-correct ozone observations.
 
-When an experiment is now created with the latest ADAS, the user will find a directory FVHOME/o3anasa with contest related to such a standalone ozone analysis. The control job script is still named g5anasa.j. Just as with the standalone analysis, before running this the user must touch a file named 
+When an experiment is created with more recent versions of the ADAS, the user will find a directory FVHOME/o3anasa with contents related to the settings of such standalone ozone analysis. Files such as gsi.rc.tmpl, gmao_global_anavinfo.rc are placed in this directory and overwrite the default settings in FVHOME/run when exercising this standalone analysis. The control job script for the standalone analysis is still named g5anasa.j. Just as with the standalone analysis, before running this the user must touch a file with the date/time of the run. The steps for exercising this feature are not different than those explained above, with one addition:
 
-`standalone.yyyymmdd_hhz` 
 
-the defines the synoptic hour of the analysis of interest. The default settings perform a 3DVar analysis and rely on the bkg.eta file produced within the experiment itself to perform the run.
+* edit the file FVHOME/run/FVDAS_Run_Config and proceed as explained below
+* cd FVHOME/anasa
+* touch standalone.17760704_00z
+* sbatch g5anasa.j
 
-In addition, before submitting the g5anasa.j job, the user should  edit the file FVHOME/run/FVDAS_Run_Config and set an desirable ozone-related observing system via the env variable called OBSCLASS_O3 , as for example, add a line like this:
+The additional step laid out above, requires the user to edit the file FVHOME/run/FVDAS_Run_Config and set a desirable ozone-related observing system via the env variable called OBSCLASS_O3 , as for example, add a line like this:
 
 `setenv OBSCLASS_O3 ncep_aura_omi_bufr,npp_ompsnm_bufr`  
+
+The default settings perform a 3DVar analysis and rely on the bkg.eta file produced within the experiment itself to perform the run. 
+
+Specifically, the files used to control the run (and placed in FVHOME/o3anasa) are:
+
+* gmao_global_anavinfo_rcov.rc  
+* gsi.rc.tmpl                  
+* o3anasastorage.arc
+* gmao_global_anavinfo.rc  
+* GSI_GridComp.rc.tmpl          
+*  o3bkg.acq
 
 Once the analysis is finished the output is left in FVHOME under various subdirectories, namely, ana, etc and obs. For example, the file `expid.o3anasa.etc.yyyymmdd_hhz.nc4` will how the offline Ozone analysis. 
