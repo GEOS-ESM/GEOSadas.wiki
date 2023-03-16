@@ -23,7 +23,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0046c](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046c/)   | W2022 | GEOSadas-5.29.4.1  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0046a) |
 [x0046d](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | W2022 | GEOSadas-5.29.4.1  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0046a) |
 [x0046d](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | S2022 | GEOSadas-5.29.5-p1  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0046d) |
-[x0047RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | S2022 | TBD-5.30.X  | PRJ/dadev/rtodling/archive | Replay ADAS | [Baseline](#x0046d) |
+[x0047RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | S2022 | rt-GEOSadas-5.30.0-x0047  | PRJ/dadev/rtodling/archive | Replay ADAS | [Baseline](#x0046d) |
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
