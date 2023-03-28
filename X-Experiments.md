@@ -24,6 +24,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0046d](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | W2022 | GEOSadas-5.29.4.1  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0046a) |
 [x0046d](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | S2022 | GEOSadas-5.29.5-p1  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0046d) |
 [x0047RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | S2022 | rt-GEOSadas-5.30.0-x0047  | PRJ/dadev/rtodling/archive | Replay ADAS | [Baseline](#x0046d) |
+[x0048](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0047RPY/)   | S2022 | GEOSadas-5.30.1  | PRJ/dadev/dao_it/archive | Replay ADAS | [Baseline](#x0047RPY) |
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
@@ -224,3 +225,10 @@ The justification for the top adjustment is to follow recommendation above other
 * Summer 2022: Similar x0046d, but updating model to v10.23.0 (including MAPL and related repos).
 * The main addition here is GOCART-2G.
 * This exp replays the ensemble to that from x0046d (its control).
+
+#### <a name="x0048"></a> x0048 
+
+* As x0047PRY, but running full ADAS (including ensemble).
+* Main purpose: test various fixes related to assimilation of hyperspectral IR observations: revide cloud detection for CrIS-FSR; adjust QC; adjust varBC.
+* Supports tracer analysis with reference to minimal background information (no need for sfc and upper air meteorological fields).
+* Model version v10.25
