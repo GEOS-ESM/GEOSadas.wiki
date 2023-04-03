@@ -230,5 +230,6 @@ The justification for the top adjustment is to follow recommendation above other
 
 * As x0047PRY, but running full ADAS (including ensemble).
 * Main purpose: test various fixes related to assimilation of hyperspectral IR observations: revide cloud detection for CrIS-FSR; adjust QC; adjust varBC.
+* This experiment also introduces: CRTM v2.4.0 (in NCEP_Shared)
 * Supports tracer analysis with reference to minimal background information (no need for sfc and upper air meteorological fields).
 * Model version v10.25.1 (zero-diff to v10.25.0, but aided with R21C output needs).
