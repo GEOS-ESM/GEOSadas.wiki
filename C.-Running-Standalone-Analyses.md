@@ -56,6 +56,17 @@ In the example above, the script runs 2 instances of the analysis one for 177607
 
 Note that when the submission command line with the option _this_nymdhh_ is used, the output of the standalone experiment will not be archived; the output will transfer from _tmpdir_ to subdirectories of FVHOME.
  
+For testing purposes it is many times useful to run only a single outer loop of GSI (i.e., adjusting the gsi.rc.tmpl or gist.rc.tmpl files). In such cases, please notice the following line should be placed in the g5anasa.j job script:
+
+setenv USRMITER 1
+
+Also remember the in this single outer loop context, to get ODS files out of the GSI diag output, users should replace edit the write_diag variables in the gsi.rc.tmpl accordingly, that is, replacing the default:
+
+write_diag(1)=.true.,write_diag(2)=.false.,write_diag(3)=.true.,
+
+to 
+
+write_diag(1)=.true.,write_diag(2)=.true.,write_diag(3)=.false.,
 
 # Running Standalone Ozone Analysis 
 
