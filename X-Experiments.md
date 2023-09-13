@@ -26,6 +26,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0047RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | S2022 | rt-GEOSadas-5.30.0-x0047  | PRJ/dadev/rtodling/archive | Replay ADAS | [Baseline](#x0046d) |
 [x0048](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0048/)   | S2022 | GEOSadas-5.30.1  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0047RPY) |
 [x0048](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0048/)   | W2021-22 | GEOSadas-5.30.2  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
+[x0049](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0048/)   | S2023 | GEOSadas-5.30.?  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
@@ -210,6 +211,7 @@ The justification for the top adjustment is to follow recommendation above other
 * Winter 2021-22: Spire RO test in the configuration of NCEP's operations; also lower top of RO use to 55km.
 * Summer 2022: Similar RO configuration as from Winter case.
 * Winter and Summer based on mildly different tags (see table above); the difference being the model solar parameters.
+* Summer 2023 - run with slightly modified sat-db to match FP's choice (since running very two-weeks behind real-time).
 
 ### <a name="f5295_fp"></a> Milestone: Upgrade from 5.29.4 to 5.29.5
 
@@ -239,3 +241,5 @@ The justification for the top adjustment is to follow recommendation above other
 
 * Mostly similar to x0048-Summer, but set up using revised restarts for the satellite biases; both IR and MW.
 * Details of changes can be found in the [release notes](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.2).
+
+#### <a name="x0049"></a> x0049
