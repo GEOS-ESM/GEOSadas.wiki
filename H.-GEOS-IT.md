@@ -50,6 +50,8 @@ and adjust the batch queue priority settings, e.g., specifying partition and qos
  GEOSadas-5.29.4-p1      | 13 May 2022 |  x0046a         | [additions](#rep1)  | https://github.com/GEOS-ESM/GEOSadas/issues/180
  GEOSadas-5.29.4-p3      | Sep 2022    |  x0046d         | Use for actual GEOS-IT  | scientifically identical to GEOSadas-5.29.5-p2
 
+
+
 #rep1 - Additions to Baseline 5.29.4
  Repo                    | Original                | Dev-Branch                           | Tag
  :---                    |  :---                   | :---:                                | :--- | 
@@ -64,9 +66,9 @@ and adjust the batch queue priority settings, e.g., specifying partition and qos
 
 
 ### Actual GEOS-IT runs and location of various diagnostics
- General Info            | Stream 1    | Stream 2  | Stream 3  | Issues | 
- :---:                   | :---:       | :---:           | :---             | :--- | 
- ExpID                   | d5294_geosit_jan98 |  d5294_geosit_jan08    | d5294_geosit_jan18        |  --- | 
- Monthly Means | [Fields](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/d5294_geosit_jan98/) | [Fields](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/d5294_geosit_jan08/) | [Fields](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/d5294_geosit_jan18/) | --- | 
- Obs System             | [Obs](https://gmao.gsfc.nasa.gov/intranet/science/gms/d5294_geosit_jan98/TERRA_html/obs2html) | [Obs](https://gmao.gsfc.nasa.gov/intranet/science/gms/d5294_geosit_jan08/TERRA_html/obs2html) | [Obs](https://gmao.gsfc.nasa.gov/intranet/science/gms/d5294_geosit_jan18/TERRA_html/obs2html) | --- | 
+ General Info            | Stream 1    | Stream 2  | Stream 3  | Issues |  Version | 
+ :---:                   | :---:       | :---:           | :---             | :--- | :--- |
+ ExpID                   | d5294_geosit_jan98 |  d5294_geosit_jan08    | d5294_geosit_jan18        |  --- | [v5.29.4.4](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.29.4.4)
+ Monthly Means | [Fields](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/d5294_geosit_jan98/) | [Fields](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/d5294_geosit_jan08/) | [Fields](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/d5294_geosit_jan18/) | --- | --- | 
+ Obs System             | [Obs](https://gmao.gsfc.nasa.gov/intranet/science/gms/d5294_geosit_jan98/TERRA_html/obs2html) | [Obs](https://gmao.gsfc.nasa.gov/intranet/science/gms/d5294_geosit_jan08/TERRA_html/obs2html) | [Obs](https://gmao.gsfc.nasa.gov/intranet/science/gms/d5294_geosit_jan18/TERRA_html/obs2html) | --- | --- |
  
