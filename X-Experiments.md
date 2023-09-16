@@ -13,7 +13,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0042c2](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0042c2/)  | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1   | PRJ/dadev/dao_it/archive | Full ADAS | [COSMIC-2](#x0042c2) |
 [x0043](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0043/)  | Summer 2019; Winter 2019-20 | GEOSadas-5_27_1     | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0043) |
    ---      |         --------        |  **HERE ON: ALL GIT TAGS**         | --------   |   --------   | --------  |
-[x0044](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0044/)   | Summer 2019; Winter 2019-20; Winter 2020-21 | rt-GEOSadas-5_27_1_p3  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0044) | 
+[x0044](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0044/)   | S2019; W2019-20; W2020-21 | rt-GEOSadas-5_27_1_p3  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0044) | 
 [x0045](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | rt-GEOSadas-5_28_0_p3  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0044) |
 [x0045z](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045/)   | Winter 2021 | rt-GEOSadas-5_28_0_p5z  | PRJ/dadev/dao_it/archive | Full ADAS | [Test](#x0044) |
 [x0045a](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0045a/)   | Winter 2021 | rt-GEOSadas-5_28_0_p5  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0045z) |
@@ -25,8 +25,8 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0046d](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | S2022 | GEOSadas-5.29.5-p1  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0046d) |
 [x0047RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | S2022 | rt-GEOSadas-5.30.0-x0047  | PRJ/dadev/rtodling/archive | Replay ADAS | [Baseline](#x0046d) |
 [x0048](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0048/)   | S2022 | GEOSadas-5.30.1  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0047RPY) |
-[x0048](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0048/)   | W2021-22 | GEOSadas-5.30.2  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
-[x0049](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0049/)   | S2023 | GEOSadas-5.30.?  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
+[x0048](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0048/)   | W2021-22 | [GEOSadas-5.30.2](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.2)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
+[x0049](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0049/)   | S2023 | [GEOSadas-5.30.3](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.3)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
