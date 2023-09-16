@@ -48,7 +48,7 @@ and adjust the batch queue priority settings, e.g., specifying partition and qos
  GEOSadas-5.29.3         | 16 Nov 2021 |  x0045a         | ---              | --- | 
  GEOSadas-5.29.4         | 5 Apr 2022  |  x0046a         | Also FP          | --- | 
  GEOSadas-5.29.4-p1      | 13 May 2022 |  x0046a         | [additions](#rep1)  | https://github.com/GEOS-ESM/GEOSadas/issues/180
- GEOSadas-5.29.4-p3      | Sep 2022    |  x0046d         | Use for actual GEOS-IT  | scientifically identical to GEOSadas-5.29.5-p2
+ GEOSadas-5.29.4-p3      | Sep 2022    |  x0046d         | Use for actual GEOS-IT  | scientifically identical to [GEOSadas-5.29.5-p2](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.2)
 
 
 
