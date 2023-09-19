@@ -245,4 +245,6 @@ The justification for the top adjustment is to follow recommendation above other
 #### <a name="x0049"></a> x0049
 
 * Main modifications are addition of Planet IQ (RO) and revised surface marine data handling.
+* Running over Summer 2023 (mid-July onward).
+* Baseline for comparison is x0046d.
 * Further details are found under: [release notes](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.3).
