@@ -243,3 +243,6 @@ The justification for the top adjustment is to follow recommendation above other
 * Details of changes can be found in the [release notes](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.2).
 
 #### <a name="x0049"></a> x0049
+
+* Main modifications are addition of Planet IQ (RO) and revised surface marine data handling.
+* Further details are found under: [release notes](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.3).
