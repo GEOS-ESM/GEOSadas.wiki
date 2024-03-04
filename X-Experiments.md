@@ -48,6 +48,7 @@ f5293_fpp | GEOSadas-5_29_4 | 3 Feb 2022 |  [x0046a](#x0046a) |  [see](https://g
 f5294_fp | GEOSadas-5_29_4 | 1 Mar 2022 |  [x0046a](#x0046a) |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM |
 f5295_fpp | GEOSadas-5.29.5-p2 | Mar 2022 |  [x0046d](#x0046d) |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM |
 f5295_fp | GEOSadas-5.29.5-p3 | Feb 2023 |  [x0046d](#x0046d) |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM |
+f5295_fp | GEOSadas-5.29.5-p4 | Mar 2024 |  [x0046e](#x0046e) |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM |
 
 **Note**: 
 Additional information on GEOS Forward Processing (FP) updates and other GEOS Atmospheric Assimilation Products is available by following this [link](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php).
@@ -250,3 +251,7 @@ The justification for the top adjustment is to follow recommendation above other
 * Running over Summer 2023 (mid-July onward).
 * Baseline for comparison is x0046d.
 * Further details are found under: [release notes](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.3).
+
+#### <a name="x0046e"></a> x0046e
+
+* Summer 2023 - Use GEOSadas-5.29.5-p4 - reset of baseline from p3-FP (x0046d) 
