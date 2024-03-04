@@ -254,6 +254,13 @@ The justification for the top adjustment is to follow recommendation above other
 * Baseline for comparison is x0046d.
 * Further details are found under: [release notes](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.3).
 
+### <a name="f5295_fp"></a> Milestone: Upgrade from 5.29.5-p3 to 5.29.5-p4
+
+* Improved handling of ship observations (should see FSOI for ship going in right direction).
+* Enable Planet-IQ (RO)
+* Capable of handling OMPS-LP
+* Capable of handling NOAA-21 (ATMS)
+
 #### <a name="x0046e"></a> x0046e
 
 * Summer 2023 - Use [GEOSadas-5.29.5-p4](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.29.5-p4) - reset of baseline from p3-FP (x0046d) 
