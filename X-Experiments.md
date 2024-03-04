@@ -23,11 +23,13 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0046c](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046c/)   | W2022 | GEOSadas-5.29.4.1  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0046a) |
 [x0046d](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | W2022 | GEOSadas-5.29.4.1  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0046a) |
 [x0046d](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | S2022 | GEOSadas-5.29.5-p1  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0046d) |
-[x0047RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | S2022 | rt-GEOSadas-5.30.0-x0047  | PRJ/dadev/rtodling/archive | Replay ADAS | [Baseline](#x0046d) |
 [x0046d](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | S2023 | GEOSadas-5.29.5-p2  | PRJ/dadev/rtodling/archive | Full ADAS | [Baseline](#x0046d) |
+[x0046e](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046e/)   | S2023 | GEOSadas-5.29.5-p4  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046e) |
+[x0047RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0046d/)   | S2022 | rt-GEOSadas-5.30.0-x0047  | PRJ/dadev/rtodling/archive | Replay ADAS | [Baseline](#x0046d) |
 [x0048](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0048/)   | S2022 | GEOSadas-5.30.1  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0047RPY) |
 [x0048](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0048/)   | W2021-22 | [GEOSadas-5.30.2](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.2)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 [x0049](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0049/)   | S2023 | [GEOSadas-5.30.3](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.3)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
+
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
@@ -254,4 +256,4 @@ The justification for the top adjustment is to follow recommendation above other
 
 #### <a name="x0046e"></a> x0046e
 
-* Summer 2023 - Use GEOSadas-5.29.5-p4 - reset of baseline from p3-FP (x0046d) 
+* Summer 2023 - Use [GEOSadas-5.29.5-p4](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.29.5-p4) - reset of baseline from p3-FP (x0046d) 
