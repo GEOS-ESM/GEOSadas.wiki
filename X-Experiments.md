@@ -265,3 +265,15 @@ The justification for the top adjustment is to follow recommendation above other
 #### <a name="x0046e"></a> x0046e
 
 * Summer 2023 - Use [GEOSadas-5.29.5-p4](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.29.5-p4) - reset of baseline from p3-FP (x0046d) 
+
+#### <a name="x0050RPY"></a> x0050RPY
+
+* Summer 2023 - Combines the following:
+
+* Model: 11.5.2 (with a change to GEOS_mkiau to allow for its handling of cubed background and analysis files)
+* Analysis: 
+   - CRTM-2.4.0 as in the 5.30.x system (notice this points to the CRTM as in M21C - i.e., with proper Cloud Coeff used in All-sky)
+   - brings in changes from 5.29.5-p7
+   - brings in changes x0049 (5.30.3)
+* Adds GridComp for LDAS - but inactive in any of the cases considered in 5.41.0
+* Restart for summer case differs from restarts used in x50R12rt experiment in that the satbias-pc are refreshed for MW. 
