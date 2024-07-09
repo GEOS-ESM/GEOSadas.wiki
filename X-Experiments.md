@@ -29,6 +29,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0048](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0048/)   | S2022 | GEOSadas-5.30.1  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0047RPY) |
 [x0048](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0048/)   | W2021-22 | [GEOSadas-5.30.2](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.2)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 [x0049](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0049/)   | S2023 | [GEOSadas-5.30.3](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.3)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
+[x0050RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0049/)   | S2023 | [GEOSadas-5.41.0](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.0)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 
 
 Notes: 
