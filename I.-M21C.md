@@ -38,8 +38,17 @@ Once the input file has been edited with entries that make sense to a particular
 
 The user will be prompted with about three questions - whose answers should all be y (for yes), and the experiment will be set - be patient, setting up the ensemble requires unfolding a couple of large tar-balls. 
 
-To the final question - submit to SLURM - stick to the (default) no. The reason for this is that you might want to edit the two main job scripts for the DAS: m21c.j and atm_ens.j to fill SLURM specific settings in case you need to, before submitting the job - refer to other parts of the GEOSadas Wiki for more on this.
+To the final question - submit to SLURM - stick to the (default) no. The reason for this is that you might want to edit the two main job scripts for the DAS: m21cA.j and atm_ens.j to fill SLURM specific settings in case you need to, before submitting the job - refer to other parts of the GEOSadas Wiki for more on this; typical edits are addition of specific QOS and specification of TSE (solid disc) location (i.e., redefining FVWORK and ENSWORK in two mains scripts, respectively).
 
-### REPRODUCING M21C:
+### REPRODUCING M21C BEYOND FIRST CYCLE:
 
-Assuming no consistent computing environments, pointing to M21C restarts should be enough to ensure reproducibility of the Deterministic (Central) DAS.
+Assuming consistent in the computing environment between the actual M21C experiment and the user's access, pointing to M21C restarts should be enough to ensure reproducibility the first cycle of the DAS (M21C). 
+
+In case user wants to reproduce more than simply the first 6-hour cycle, the following additional step is necessary: 
+
+1. Create a file named given_rndperts.acq and placed inside FVHOME/run/atmens
+2. This file should have a pointer to the dates of random NMC perturbations used by the ADAS ensemble. For example, in the case of the default setting here - where an experiment is being conducted over the first stream of M21C, this file should have the following content:
+
+/gpfsm/dnb08/projects/p253/archive/e5303_m21c_jan98/atmens/Y%y4/M%m2/e5303_m21c_jan98.rndperts.dates.%y4%m2%d2_%h2z.txt => **EXPID**.rndperts.dates.%y4%m2%d2_%h2.txt  
+
+where **EXPID** is the user experiment name. This will tell the DAS scripts to fetch the random dates file used in M21C and use the same perturbation set for the ensemble at any given cycle as the set used in M21C.
