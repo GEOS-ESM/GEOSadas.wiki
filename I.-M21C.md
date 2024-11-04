@@ -14,13 +14,15 @@ To setup an experiment users should simply edit an m21c input file found under: 
 
 and that's pretty much it. Now don't worry about changing the defaults settings appearing within the square brackets. For example, when changing the group ID the experiment will run under, the lines in the input file above,
 
-Select group: [g2538]
-> g0613
+`Select group: [g2538]`
+
+`> g0613`
 
 need simply change to 
 
-Select group: [g2538]
-> s0123
+`Select group: [g2538]`
+
+`> s0123`
 
 where "s0123' is an arbitrary ID used for illustration here.
 
