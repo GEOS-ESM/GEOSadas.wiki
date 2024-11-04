@@ -36,3 +36,10 @@ Once the input file has been edited with entries that make sense to a particular
 1. source YOURPATH_TO_GEOSADAS_BIN/g5_modules
 2. YOURPATH_TO_GEOSADAS_BIN/runjob -l m21c_j98,input
 
+The user will be prompted with about three questions - whose answers should all be y (for yes), and the experiment will be set - be patient, setting up the ensemble requires unfolding a couple of large tar-balls. 
+
+To the final question - submit to SLURM - stick to the (default) no. The reason for this is that you might want to edit the two main job scripts for the DAS: m21c.j and atm_ens.j to fill SLURM specific settings in case you need to, before submitting the job - refer to other parts of the GEOSadas Wiki for more on this.
+
+### REPRODUCING M21C:
+
+Assuming no consistent computing environments, pointing to M21C restarts should be enough to ensure reproducibility of the Deterministic (Central) DAS.
