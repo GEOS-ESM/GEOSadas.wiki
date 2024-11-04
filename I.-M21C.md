@@ -6,7 +6,7 @@ General users trying to start an experiment that will be performed on top of M21
 
 ### EDIT EXPERIMENT INPUT FILE:
 
-To setup an experiment users should simply edit an m21c input file found under: src/Applications/GEOSdas/testinputs. For example, simply copy the file m21c_j98.input into a directory of your own; as such this input file starts an experiment associated with the first stream of M21C - on 19971230 21Z. User should be concerned about editing things like:
+To setup an experiment users should simply edit an m21c input file found under: src/Applications/GEOSdas_App/testinputs. For example, simply copy the file m21c_j98.input into a directory of your own; as such this input file starts an experiment associated with the first stream of M21C - on 19971230 21Z. User should be concerned about editing things like:
 
 1. Internet plots locations.
 2. FVHOME - the location of the experiment driving scripts and resources.
