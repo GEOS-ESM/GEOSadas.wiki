@@ -49,6 +49,6 @@ In case user wants to reproduce more than simply the first 6-hour cycle, the fol
 1. Create a file named given_rndperts.acq and placed inside FVHOME/run/atmens
 2. This file should have a pointer to the dates of random NMC perturbations used by the ADAS ensemble. For example, in the case of the default setting here - where an experiment is being conducted over the first stream of M21C, this file should have the following content:
 
-/gpfsm/dnb08/projects/p253/archive/e5303_m21c_jan98/atmens/Y%y4/M%m2/e5303_m21c_jan98.rndperts.dates.%y4%m2%d2_%h2z.txt => **EXPID**.rndperts.dates.%y4%m2%d2_%h2.txt  
+/gpfsm/dnb08/projects/p253/archive/e5303_m21c_jan98/atmens/Y%y4/M%m2/e5303_m21c_jan98.rndperts.dates.%y4%m2%d2_%h2z.txt => **EXPID**.rndperts.dates.%y4%m2%d2_%h2z.txt  
 
 where **EXPID** is the user experiment name. This will tell the DAS scripts to fetch the random dates file used in M21C and use the same perturbation set for the ensemble at any given cycle as the set used in M21C.
