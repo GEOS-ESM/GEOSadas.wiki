@@ -63,3 +63,7 @@ By default, the DAS experiments are set to launch forecasts from the 00z analyse
 ### USE OF TSE SOLID STATE DISKS:
 
 For the actual M21C runs, it is recommended that user set the experiment up under a TSE_staging. In development-like exercises, when the deterministic ADAS and the ensemble run serially (not concurrently), the determinist ADAS can be placed in simply the volatile disk TSE, but the ensemble must be placed in a TSE_staging area. It is recommended that users read the main DAS script and the ensemble main driving script for comments around settings of FVWORK and ENSWORK.
+
+### REPLAYING TO MERRA-21C:
+
+Most exercise on top of M21C will can likely be done replaying to the ensemble of backgrounds available in the original M21C experiment. Users should notice the existence of an input file (to be used as input to runjob) that set up an replay experiments. As with any input file for fvsetup users will need to do minor adaptation to suite their needs (userID, FVHOME, etc - see list of items above). This file is in src/Applications/GEOSadas_App/testsuites/m21c_j98RPY.input.
