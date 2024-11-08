@@ -4,6 +4,10 @@ Cloning and building the GEOS ADAS software for M21C is no different than clonin
 
 General users trying to start an experiment that will be performed with M21C serving as the baseline - perhaps to implement a necessary modification to M21C (and a corresponding patch); or to study a science variation of what's implemented in M21C - should be interested in starting by simply cloning M21C source code (tag) and reproducing its results for a given period. This GEOSadas Wiki has a section on "How to reproduce GEOSadas results" but for ease of reference this is laid out again in what follows.
 
+### BUILDING ON MILAN:
+
+For this use the flag -mil when using parallel_build.csh.
+
 ### EDIT EXPERIMENT INPUT FILE:
 
 To setup an experiment users should simply edit an m21c input file found under: src/Applications/GEOSdas_App/testinputs. For example, simply copy the file m21c_j98.input into a directory of your own; as such this input file starts an experiment associated with the first stream of M21C - on 19971230 21Z. User should be concerned about editing things like:
