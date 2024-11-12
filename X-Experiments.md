@@ -30,7 +30,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0048](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0048/)   | W2021-22 | [GEOSadas-5.30.2](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.2)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 [x0049](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0049/)   | S2023 | [GEOSadas-5.30.3](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.3)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 [x0050RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0049/)   | S2023 | [GEOSadas-5.41.0](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.0)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
-
+[x0050](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0050/)   | S2023 | [GEOSadas-5.41.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.1)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
@@ -277,3 +277,14 @@ The justification for the top adjustment is to follow recommendation above other
    - brings in changes x0049 (5.30.3)
 * Adds GridComp for LDAS - but inactive in any of the cases considered in 5.41.0
 * Restart for summer case differs from restarts used in x50R12rt experiment in that the satbias-pc are refreshed for MW. 
+
+#### <a name="x0050"></a> x0050
+
+* Summer 2023 - Combines the following:
+
+* Milan ready: notice Milan is still not as stable as we would hope
+* Model: v11.6.1
+* Analysis Main Features:
+  - Adds OMPS-LP N21 (pointing to m2scream database; also using NPP as in M21C database)
+  - CRTM-2.4.1 as from JCSDA (and GEOS-JEDI)
+  - 
