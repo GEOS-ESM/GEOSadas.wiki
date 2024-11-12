@@ -281,7 +281,7 @@ The justification for the top adjustment is to follow recommendation above other
 
 #### <a name="x0050"></a> x0050
 
-* Summer 2023 - Combines the following:
+* Summer 2023
 
 * Milan ready: notice Milan is still not as stable as we would hope
 * Model: v11.6.1
@@ -291,3 +291,5 @@ The justification for the top adjustment is to follow recommendation above other
   - Bias-correct channel 14 of AMSUA-A and 15 of ATMS; notice restarts have been updated to use results (satbias files) from a 10-day cycle done prior to release
   - Revised vor/div calculation
   - include revisions released to FP: https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.29.5-p6
+
+* Refer to release notes for more details: https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.1
