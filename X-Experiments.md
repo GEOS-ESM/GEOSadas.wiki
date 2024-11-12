@@ -288,3 +288,5 @@ The justification for the top adjustment is to follow recommendation above other
   - Adds OMPS-LP N21 (pointing to m2scream database; also using NPP as in M21C database)
   - CRTM-2.4.1 as from JCSDA (and GEOS-JEDI)
   - Bias-correct channel 14 of AMSUA-A and 15 of ATMS; notice restarts have been updated to use results (satbias files) from a 10-day cycle done prior to release
+  - Revised vor/div calculation
+  - include revisions released to FP: https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.29.5-p6
