@@ -30,7 +30,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0048](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0048/)   | W2021-22 | [GEOSadas-5.30.2](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.2)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 [x0049](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0049/)   | S2023 | [GEOSadas-5.30.3](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.3)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 [x0050RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0049/)   | S2023 | [GEOSadas-5.41.0](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.0)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
-[x0050](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0050/)   | S2023 | [GEOSadas-5.41.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.1)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
+[x0050](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0050/)   | S2023 | [GEOSadas-5.41.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.2)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
@@ -292,4 +292,4 @@ The justification for the top adjustment is to follow recommendation above other
   - Revised vor/div calculation
   - include revisions released to FP: https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.29.5-p6
 
-* Refer to release notes for more details: https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.1
+* Refer to release notes for more details: https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.2
