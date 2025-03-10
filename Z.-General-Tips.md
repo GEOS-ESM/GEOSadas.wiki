@@ -104,9 +104,9 @@ where EXPID and Yyyyy are the ID and year of your experiment <br>
 9. **GMAO Python Tutorial**
 
 git clone https://git.mysmce.com/astg/training/py_materials.git
+````
 
-
-10. **Bypassing assimilation of AOD analysis in GEOS-GCM
+10. **Bypassing assimilation of AOD analysis in GEOS-GCM**
 
 It might be of interest to run experiments when the AOD analysis (GAAS) is performed, but its results are not passed back to GEOS-GCM. The simplest way to do so is to simply edit the and_aod.j.tmpl file in the run/gaas directory of a DAS experiment and add the following lines toward the end of the script:
 
