@@ -110,16 +110,24 @@ git clone https://git.mysmce.com/astg/training/py_materials.git
 
 It might be of interest to run experiments when the AOD analysis (GAAS) is performed, but its results are not passed back to GEOS-GCM. The simplest way to do so is to simply edit the and_aod.j.tmpl file in the run/gaas directory of a DAS experiment and add the following lines toward the end of the script:
 
-cd $FVWORK
-foreach fn ( `ls *aod_*.sfc*nc4`)
-    set sfx  = `echo $fn | cut -d. -f3-`
-    set this  = `echo $fn | cut -d. -f2`
-    set mycaps =  `echo "$this" | tr '[:lower:]' '[:upper:]'`
-    mv $fn $EXPID.$mycaps.$sfx
-    echo "ATTETION **** ATTENTION **** ATTENTION"
-    echo " bypassing AOD analysis "
-end
+  cd $FVWORK
 
-These lines should be added right before the script removes the GAASFAIL file. 
+  foreach fn ( `ls *aod_*.sfc*nc4`)
+
+    set sfx  = `echo $fn | cut -d. -f3-`
+
+    set this  = `echo $fn | cut -d. -f2`
+
+    set mycaps =  `echo "$this" | tr '[:lower:]' '[:upper:]'`
+
+    mv $fn $EXPID.$mycaps.$sfx
+
+    echo "ATTETION **** ATTENTION **** ATTENTION"
+
+    echo " bypassing AOD analysis "
+
+  end
+
+These lines should be added right before the script removes the GAASFAIL file. **CAUTION**: the code above is missing a couple of quote signs that conversion to markdown is not doing correctly. 
 
 Additionally, all references to aod_f, aod_d, aod_a, and aod_k in the mstorage.arc and silo.arc files in the run directory should be capitalized to AOD_F, AOD_D, AOD_A and AND_K ... that is, the aid-related input and output files will be stored in the chem directory in the archive and serve as diagnostics for various purposes.
