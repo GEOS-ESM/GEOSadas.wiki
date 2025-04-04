@@ -31,6 +31,8 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0049](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0049/)   | S2023 | [GEOSadas-5.30.3](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.3)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 [x0050RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0049/)   | S2023 | [GEOSadas-5.41.0](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.0)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 [x0050](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0050/)   | S2023 | [GEOSadas-5.41.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.2)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
+[x0050tb](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0050tb/)   | S2023 | [GEOSadas-5.41.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.2)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
+[x0051](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0051/)   | F2023 | [v5.42.0](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.42.0)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
@@ -285,7 +287,7 @@ The justification for the top adjustment is to follow recommendation above other
 * Summer 2023
 
 * Milan ready: notice Milan is still not as stable as we would hope
-* Model: v11.6.1
+* Model: v11.6.2
 * Analysis Main Features:
   - Adds OMPS-LP N21 (pointing to m2scream database; also using NPP as in M21C database)
   - CRTM-2.4.1 as from JCSDA (and GEOS-JEDI)
@@ -294,3 +296,17 @@ The justification for the top adjustment is to follow recommendation above other
   - include revisions released to FP: https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.29.5-p6
 
 * Refer to release notes for more details: https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.2
+
+#### <a name="x0050tb"></a> x0050tb
+
+* As x0050, but using conversion from antenna to brightness temperatures and 20 vegetation types 
+
+#### <a name="x0051"></a> x0051
+
+* Fall 2023 (Winter 2024)
+
+* Milan ready: notice Milan is still not as stable as we would hope
+* Model: v11.7.0
+* Analysis Main Features:
+  - Addition of ATMS on NOAA-21
+  - As x0050tb: using conversion from antenna to brightness temperatures and 20 vegetation types 
