@@ -32,7 +32,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0050RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0049/)   | S2023 | [GEOSadas-5.41.0](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.0)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 [x0050](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0050/)   | S2023 | [GEOSadas-5.41.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.2)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 [x0050tb](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0050tb/)   | S2023 | [GEOSadas-5.41.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.2)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
-[x0051](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0051/)   | F2023 | [v5.42.0](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.42.0)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
+[x0051](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0051/)   | F2023/W2024 | [v5.42.0](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.42.0)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
