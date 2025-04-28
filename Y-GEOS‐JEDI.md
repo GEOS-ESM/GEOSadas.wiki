@@ -46,9 +46,11 @@ Let's consider the situation when a user submitted the GEOS ADAS job associated 
 
 Assuming the user has something else to try to correct for the failure - and has made the correction where needed - the JEDI part can be re-submitted directly from where the crash landed by running:
 
-A. move the file name _jedi_run_var.j (in FVHOME/run/jedi) to simply jedi_run_var.j 
+A. Get an interactive batch queue large enough to run the JEDI configuration case you have
 
 B. then execute ut_jedi.j at command line, i.e., type ./ut_jedi.j
+
+Notice that each main step of the JEDI run drops a hidden file, .DONE_jedi_something in the fvwork directory. Depending where your fix is you might need to wipe out a .DONE associated with the step in question (in case it exists, or in case you want to job to go over that step again). For example, if the error was something related to the set of the configuration files (or input data files), you need to make sure the hidden file associated with the set step is not in the way, that is, the file of name .DONE_jedi_set.csh.yyyymmddhh needs to be removed.
 
 
 ### Where does the JEDI-related output go?
