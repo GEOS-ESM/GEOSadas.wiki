@@ -85,24 +85,17 @@ Notice that each main step of the JEDI run drops a hidden file, .DONE_jedi_somet
 
 Here is a snapshot of the output available at the end of a JEDI analysis:
 
- j51rt00.ana_jo.log.20231006_00z.txt
-
- j51rt00.jedi_var.log.20231005_21z.txt
-
- j51rt00.jedi_hofx.20231005_21z.tar
-
- j51rt00.jedi_vbc.20231005_21z.tar
-
- j51rt00.jedi_set.log.20231005_21z.txt
-
- j51rt00.jedi_run.log.20231005_21z.txt
-
- j51rt00.jedi_agcmrst.20231005_21z.tar
-
- j51rt00.jedi_ana.20231005_21z.tar
-
- j51rt00.jedi_inc.20231005_21z.tar
-
- j51rt00.jedi_mkiau.log.20231005_21z.txt
-
- j51rt00.jedi_drv.log.20231005_21z.txt
+### List of X-Experiments
+Output file | Description              | 
+:------: | :--------:                  | 
+EXPID.ana_jo.log.20231006_00z.txt | Summary of GSI Jo-related quantities |  
+EXPID.jedi_var.log.20231005_21z.txt | Log out of JEDI variational run |
+EXPID.jedi_hofx.20231005_21z.tar  | Collection of all hofx-ioda files from var run |
+EXPID.jedi_vbc.20231005_21z.tar  | Collection of all varBC files out of var run |
+EXPID.jedi_set.log.20231005_21z.txt | Log file from the setup set of JEDI |
+EXPID.jedi_run.log.20231005_21z.txt | Log file from all procedures around JEDI var run |
+EXPID.jedi_agcmrst.20231005_21z.tar | All agcm_import files derived from JEDI analysis (one file in 3d case; 7 in 4d) |
+EXPID.jedi_ana.20231005_21z.tar | All analysis files output by JEDI var and possibly converted to lat-lon |
+EXPID.jedi_inc.20231005_21z.tar | All increment files output by JEDI var and possibly converted to lat-lon |
+EXPID.jedi_mkiau.log.20231005_21z.txt | Log from procedures controlling generation of agcm_import file(s) |
+EXPID.jedi_drv.log.20231005_21z.txt | Log from driver script controlling all procedure associated with running JEDI in GEOS | 
