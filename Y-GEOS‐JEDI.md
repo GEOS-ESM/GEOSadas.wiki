@@ -50,3 +50,5 @@ A. move the file name _jedi_run_var.j (in FVHOME/run/jedi) to simply jedi_run_va
 
 B. then execute ut_jedi.j at command line, i.e., type ./ut_jedi.j
 
+
+### Where does the JEDI-related output go?
