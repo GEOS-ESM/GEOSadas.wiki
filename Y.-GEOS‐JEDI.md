@@ -1,4 +1,8 @@
-The following provides a set of instructions for running JEDI within the GEOSadas Workflow. Users should be aware that the instructions here will be changing frequently, as minor inconveniences are expected to be uncovered as the general users tries to exercise this capability.
+
+
+<img width="604" alt="Untitled" src="https://github.com/user-attachments/assets/f7cced10-84ec-4e5e-b00c-ee955ac2fdb9" />
+
+What follows provides a set of instructions for running JEDI within the GEOSadas Workflow. Users should be aware that the instructions here will be changing frequently, as minor inconveniences are expected to be uncovered as the general users tries to exercise this capability.
 
 ## General blurb on JEDI-enabled GEOS ADAS
 
