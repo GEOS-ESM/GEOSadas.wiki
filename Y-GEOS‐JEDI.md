@@ -1,6 +1,6 @@
 The following provides a set of instructions for running JEDI within the GEOSadas Workflow. Users should be aware that the instructions here will be changing frequently, as minor inconveniences are expected to be uncovered as the general users tries to exercise this capability.
 
-### General blurb on JEDI-enabled GEOS ADAS
+## General blurb on JEDI-enabled GEOS ADAS
 
 Users should be aware of the following nuances in this initial version of GEOS-JEDI.
 
@@ -19,7 +19,7 @@ Users should be aware of the following nuances in this initial version of GEOS-J
 * write out true value of cost information 
 * Off obs-systems: ATMS-N21, OMPS-NL (N21 & NPP)
  
-### Setting up JEDI to run within a GEOS ADAS experiment workflow
+## Setting up JEDI to run within a GEOS ADAS experiment workflow
 
 The Perl program **setup_aanajedi.pl ** provides the mechanism to setup JEDI within GEOS. This program lives in the bin directory of a GEOS ADAS build. To get things going follow the steps below:
 
@@ -35,7 +35,7 @@ The Perl program **setup_aanajedi.pl ** provides the mechanism to setup JEDI wit
 
 Step (2) above, creates a subdirectory in FVHOME/run named jedi, that is, you can see the controlling and configuration file for GEOS-JEDI under FVHOME/run/jedi.
 
-### Relevant aspects of the GEOS-JEDI configuration
+## Relevant aspects of the GEOS-JEDI configuration
 
 The configuration of JEDI when running within the GEOS ADAS Workflow is controlled in the file **JEDIanaConfig.csh** found under FVHOME/run/jedi. In this, the following are flags to know about; you should not change them unless you know better.
 
@@ -68,7 +68,7 @@ Note: a BOOTSTRAP mechanism is used in the first cycle of a run to set this vari
 Path of IODA SWELL-generated IODA files (see during running _setup_aanajedi.pl_)
 
 
-### Working from a crash
+## Working from a crash
 
 Let's consider the situation when a user submitted the GEOS ADAS job associated with the x51jedi experiment in consideration here. Let's  assume further that the crash happens when GEOS is trying to run the JEDI component. As typical, a morgue directory will result from the crash. GEOS provides the ability for a user to run the JEDI component from the crashed pieces in the morgue. For that, the first thing to do is to move the morgue directory back to its original fvwork.#### name (cat FVHOME/.FVWORK to find out the original FVWORK name).
 
@@ -81,7 +81,7 @@ B. then execute ut_jedi.j at command line, i.e., type ./ut_jedi.j
 Notice that each main step of the JEDI run drops a hidden file, .DONE_jedi_something in the fvwork directory. Depending where your fix is you might need to wipe out a .DONE associated with the step in question (in case it exists, or in case you want to job to go over that step again). For example, if the error was something related to the set of the configuration files (or input data files), you need to make sure the hidden file associated with the set step is not in the way, that is, the file of name .DONE_jedi_set.csh.yyyymmddhh needs to be removed.
 
 
-### Where does the JEDI-related output go?
+## Where does the JEDI-related output go?
 
 Here is a snapshot of the output available at the end of a JEDI analysis:
 
