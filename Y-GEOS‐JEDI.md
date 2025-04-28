@@ -85,7 +85,7 @@ Notice that each main step of the JEDI run drops a hidden file, .DONE_jedi_somet
 
 Here is a snapshot of the output available at the end of a JEDI analysis:
 
-### List of Output files created by running JEDI within GEOS
+_List of Output files created by running JEDI within GEOS_
 Output file | Description              | 
 :------: | :--------:                  | 
 EXPID.ana_jo.log.20231006_00z.txt | Summary of GSI Jo-related quantities |  
