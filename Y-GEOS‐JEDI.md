@@ -85,7 +85,7 @@ Notice that each main step of the JEDI run drops a hidden file, .DONE_jedi_somet
 
 Here is a snapshot of the output available at the end of a JEDI analysis:
 
-### List of X-Experiments
+### List of Output files created by running JEDI within GEOS
 Output file | Description              | 
 :------: | :--------:                  | 
 EXPID.ana_jo.log.20231006_00z.txt | Summary of GSI Jo-related quantities |  
@@ -99,3 +99,5 @@ EXPID.jedi_ana.20231005_21z.tar | All analysis files output by JEDI var and poss
 EXPID.jedi_inc.20231005_21z.tar | All increment files output by JEDI var and possibly converted to lat-lon |
 EXPID.jedi_mkiau.log.20231005_21z.txt | Log from procedures controlling generation of agcm_import file(s) |
 EXPID.jedi_drv.log.20231005_21z.txt | Log from driver script controlling all procedure associated with running JEDI in GEOS | 
+
+The JEDI output is archived in the location where the GEOS ADAS experiment is archived (as chosen by the user), in a subdirectory named jedi, that is, in addition to the typical, ana, chem, diag, etc, obs, and rs directories, there is now a directory of name jedi with subdirectories of its own named: ana  etc  obs  rs.
