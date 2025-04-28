@@ -110,7 +110,7 @@ As we have seem above, the env variable **JEDI_IAU_OVERWRITE** allows the cycle 
 
 The bringing of IAU files into the forecast experiment is controlled by the file _rst4fcst.acq_ found under FVHOME/fcst. If unchanged these will automatically pull IAU files from ARCHIVE/EXPID/rs/Yyyyy/Mmm - that is, the GSI-related ones. To have the forecast use the files related to JEDI all that is necessary is to edit the acq file and adjust the reference to the agcm_import to point to ARCHIVE/EXPID/_jedi_/rs/Yyyyy/Mmm; recall the output of JEDI is saved in the jedi subdirectory of the archived location.
 
-_Tip: the ultimate consistency check (to be done by the user) is to verify that the first prog.eta file created for any forecast is identical to the asm.eta file available for that same date and time._
+_Tip: the ultimate consistency check (to be done by the user) is to verify that the first prog.eta file created for any forecast is identical to the asm.eta file available from the cycle for that same date and time._
 
 ## Running JEDI-FSOI
 
