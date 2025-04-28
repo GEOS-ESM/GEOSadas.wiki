@@ -103,3 +103,5 @@ EXPID.jedi_drv.log.20231005_21z.txt | Log from driver script controlling all pro
 The JEDI output is archived in the location where the GEOS ADAS experiment is archived (as chosen by the user), in a subdirectory named jedi, that is, in addition to the typical, ana, chem, diag, etc, obs, and rs directories, there is now a directory of name jedi with subdirectories of its own named: ana  etc  obs  rs.
 
 ## Running forecasts from JEDI-generated output
+
+## Running JEDI-FSOI
