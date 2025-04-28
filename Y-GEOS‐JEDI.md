@@ -104,4 +104,8 @@ The JEDI output is archived in the location where the GEOS ADAS experiment is ar
 
 ## Running forecasts from JEDI-generated output
 
+By default the cycles with provide the model with IAU input files (agcm_import) generated from GSI output, and similarly provide the same IAU files to the forecast runs (controlled in the FVHOME/fcst).
+
+As we have seem above, the env variable **JEDI_IAU_OVERWRITE** allows the cycle to use the IAU files created from the JEDI analysis output; in this case, for consistency, the user should want to run forecasts from the same IAU files. This, however, must be set by hand - for now. The bringing of IAU files into the forecast experiment is controlled by the file _rst4fcst.acq_ found under FVHOME/fcst. If unchanged these will automatically pull IAU files from ARCHIVE/EXPID/rs/Yyyyy/Mmm. To have the forecast use the files from JEDI all that is necessary is to edit this acq file and adjust the reference to the agcm_import file to point to ARCHIVE/EXPID/jedi/rs/Yyyyy/Mmm; recall the output of JEDI is saved in the jedi subdirectory of the archived location.
+
 ## Running JEDI-FSOI
