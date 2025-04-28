@@ -60,13 +60,21 @@ Here is a snapshot of the output that is available at the end of a JEDI analysis
  j51rt00.ana_jo.log.20231006_00z.txt
 
  j51rt00.jedi_var.log.20231005_21z.txt
+
  j51rt00.jedi_hofx.20231005_21z.tar
+
  j51rt00.jedi_vbc.20231005_21z.tar
+
  j51rt00.jedi_set.log.20231005_21z.txt
+
  j51rt00.jedi_run.log.20231005_21z.txt
 
  j51rt00.jedi_agcmrst.20231005_21z.tar
+
  j51rt00.jedi_ana.20231005_21z.tar
+
  j51rt00.jedi_inc.20231005_21z.tar
+
  j51rt00.jedi_mkiau.log.20231005_21z.txt
+
  j51rt00.jedi_drv.log.20231005_21z.txt
