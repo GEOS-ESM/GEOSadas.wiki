@@ -55,7 +55,7 @@ Notice that each main step of the JEDI run drops a hidden file, .DONE_jedi_somet
 
 ### Where does the JEDI-related output go?
 
-Here is a snapshot of the output that is available at the end of a JEDI analysis:
+Here is a snapshot of the output available at the end of a JEDI analysis:
 
  j51rt00.ana_jo.log.20231006_00z.txt
 
