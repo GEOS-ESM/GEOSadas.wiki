@@ -1,6 +1,6 @@
 The intent of this Wiki is to provide users with a basic understanding of how JEDI has been brought into the GEOS ADAS Workflow  and for how testing experiments can now be ran using this infrastructure. The presentation here is implements Phase I in the GEOS ADAS transition from GSI to JEDI. In this initial phase, GSI and JEDI run together in the same cycle to allow and facilitate a scientifically robust comparison of the two variational analysis systems. 
 
-In GEOS ADAS Workflow, a simply driver script controls how JEDI is invoked and how its results can be used to replace GSI results and drive the underlying GEOS model integration. A depiction of the driver script controlling only the JEDI analysis within GEOS ADAS is show in the figure below.
+In GEOS ADAS Workflow, a simple driver script controls how JEDI is invoked and how its results can be used to replace GSI results and drive the underlying GEOS model integration. A depiction of the driver script controlling only the JEDI analysis within GEOS ADAS is show in the figure below.
 
 <img width="604" alt="Untitled" src="https://github.com/user-attachments/assets/f7cced10-84ec-4e5e-b00c-ee955ac2fdb9" />
 
