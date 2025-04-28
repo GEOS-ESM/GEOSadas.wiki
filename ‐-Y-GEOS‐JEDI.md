@@ -1,0 +1,1 @@
+The following provides a set of instructions for running JEDI within the GEOSadas Workflow. Users should be aware that the instructions here will be changing frequently, as minor inconveniences are expected to be uncovered as the general users tries to exercise this capability.
