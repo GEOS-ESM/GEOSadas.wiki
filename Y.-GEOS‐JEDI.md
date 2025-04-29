@@ -17,7 +17,7 @@ Users should be aware of the following nuances in this initial version of GEOS-J
 
 2. This initial release includes JEDI settings for only 3D-VAR and 3D-FGAT (default); the GSI settings are as usual, 3D-FGAT.
 
-3. An experiment input file, **x50jedi.input** (handled by runjob), sets up a rather simplified configuration of GSI to have as much consistency as possible between the two analyses set to run concurrently.  Specifically, the following is revised in the GSI configuration:
+3. An experiment input file, **j3dfgat.input** (handled by runjob), sets up a rather simplified configuration of GSI to have as much consistency as possible between the two analyses set to run concurrently.  Specifically, the following is revised in the GSI configuration:
 
 * Single outer-loop
 * NetCDF-diags on
@@ -35,18 +35,18 @@ Users should be aware of the following nuances in this initial version of GEOS-J
 
 The Perl program **setup_aanajedi.pl ** provides the mechanism to setup JEDI within GEOS. This program lives in the bin directory of a GEOS ADAS build. To get things going follow the steps below:
 
-1. Use **runjob -l x50jedi.input** to setup a regular ADAS experiment (with the GSI opts revised as laid out above).
+1. To setup a GEOS-JEDI experiment define the two env variables below:
+   
+   1a) setenv GEOSJEDI 1
 
-2. cd to GEOSadas/src/Applications/GEOSdas_App/jedi, look at: **cmd_jediset.test** and do:
-   * Edit this file
-   * Adjust the location of the JEDI build, if necessary
-   * Adjust the archiving location for your run (should be whatever you set for env var ARCHIVE) 
-   * Adjust the location of the input IODA files (see below)
+   1b) setenv OFFLINE_IODA_DIR /path_to_swell_generated_ioda_files_upto_run/
+   
+2. Then use **runjob -l x50jedi.input** to setup the ADAS experiment.
 
-**NOTE**: this step will be changed soon - this will be handled by the setup of GEOS-ADAS (users won't have to worry about this).
+The difference in the settings of this ADAS experiment is that now, the setup creates a subdirectory in FVHOME/run named jedi, which has some controls and configurations associated with running JEDI in GEOS. The presence of this jedi directory in the experiment home, triggers JEDI --- if you move this directory out of the way, the ADAS will run normally, without knowing of the existence of JEDI.
 
-Step (2) above, creates a subdirectory in FVHOME/run named jedi, that is, you can see the controlling and configuration file for GEOS-JEDI under FVHOME/run/jedi.
-
+Note that GEOS-JEDI runs in batch segments that cover only 6-hours of DA (just GEOS's hybrid 4DEnVar runs).
+ 
 ## Relevant aspects of the GEOS-JEDI configuration
 
 The configuration of JEDI when running within the GEOS ADAS Workflow is controlled in the file **JEDIanaConfig.csh** found under FVHOME/run/jedi. In this, the following are flags to know about; you should not change them unless you know better.
