@@ -39,7 +39,7 @@ The Perl program **setup_aanajedi.pl ** provides the mechanism to setup JEDI wit
    
    1a) **setenv GEOSJEDI 1**
 
-   1b) **setenv OFFLINE_IODA_DIR /path_to_swell_generated_ioda_files_upto_run/**
+   1b) **setenv OFFLINE_IODA_DIR /path_to_user/swell-convert_ncdiags/run/**
    
 2. Then use **runjob -l x50jedi.input** to setup the ADAS experiment.
 
