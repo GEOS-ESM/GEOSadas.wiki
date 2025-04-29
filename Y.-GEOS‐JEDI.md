@@ -37,15 +37,17 @@ The Perl program **setup_aanajedi.pl ** provides the mechanism to setup JEDI wit
 
 1. To setup a GEOS-JEDI experiment define the two env variables below:
    
-   1a) setenv GEOSJEDI 1
+   1a) **setenv GEOSJEDI 1**
 
-   1b) setenv OFFLINE_IODA_DIR /path_to_swell_generated_ioda_files_upto_run/
+   1b) **setenv OFFLINE_IODA_DIR /path_to_swell_generated_ioda_files_upto_run/**
    
 2. Then use **runjob -l x50jedi.input** to setup the ADAS experiment.
 
 The difference in the settings of this ADAS experiment is that now, the setup creates a subdirectory in FVHOME/run named jedi, which has some controls and configurations associated with running JEDI in GEOS. The presence of this jedi directory in the experiment home, triggers JEDI --- if you move this directory out of the way, the ADAS will run normally, without knowing of the existence of JEDI.
 
 Note that GEOS-JEDI runs in batch segments that cover only 6-hours of DA (just GEOS's hybrid 4DEnVar runs).
+
+Note also that by construction, for now, JEDI does not run in the very first cycle of the ADAS experiment; JEDI only runs from the second cycle onwards.
  
 ## Relevant aspects of the GEOS-JEDI configuration
 
