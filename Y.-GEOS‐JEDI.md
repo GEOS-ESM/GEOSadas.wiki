@@ -1,11 +1,13 @@
-The intent of this Wiki is to provide users with a basic understanding of how JEDI has been brought into the GEOS ADAS Workflow  and for how testing experiments can now be ran using this infrastructure. The presentation here is implements Phase I in the GEOS ADAS transition from GSI to JEDI. In this initial phase, GSI and JEDI run together in the same cycle to allow and facilitate a scientifically robust comparison of the two variational analysis systems. 
+The intent of this Wiki is to provide users with a basic understanding of how JEDI has been brought into the GEOS ADAS Workflow  and to allow for testing JEDI in the context of GEOS ADAS. The presentation here implements Phase I in the GEOS ADAS transition from GSI to JEDI. In this initial phase, the enhanced GEOS ADAS Workflow intentionally runs both GSI and JEDI in the same cycle to allow and facilitate a scientifically robust comparison of the two variational analysis systems. 
 
-In GEOS ADAS Workflow, a simple driver script controls how JEDI is invoked and how its results can be used to replace GSI results and drive the underlying GEOS model integration. A depiction of the driver script controlling only the JEDI analysis within GEOS ADAS is show in the figure below.
+In GEOS ADAS Workflow, a simple driver script now controls how JEDI is invoked and how its results can be used to replace GSI results and drive the underlying GEOS model integration. A depiction of the driver script controlling only the JEDI analysis within GEOS ADAS is shown in the figure below.
 
 <img width="604" alt="Untitled" src="https://github.com/user-attachments/assets/23eb9c79-9e2d-471c-a34a-d236e96d6470" />
 
 
-What follows provides a set of instructions for running JEDI within the GEOSadas Workflow. Users should be aware that the instructions here will be changing frequently, as minor inconveniences are expected to be uncovered as the general users tries to exercise this capability.
+What follows provides a set of instructions for running JEDI within the GEOSadas. Users should be aware that the instructions here will be changing frequently, as minor inconveniences are expected to be uncovered the more people exercise the GEOS-JEDI capability. 
+
+It is also important to remark from the outset that the ultimate goal is to have SWELL drive the GEOS ADAS cycle. Although this is a future Phase in the pass of transitioning from GSI to JEDI, changes made to any JEDI-related configurations in GEOS-JEDI must be brought into SWELL. Users are expected to be responsible for carrying out integrations in SWELL or providing all needed information for that to take place.
 
 ## General blurb on JEDI-enabled GEOS ADAS
 
@@ -142,4 +144,4 @@ B. If cycling the ADAS with JEDI analyses, remember to edit the file FVHOME/fcst
 
 - Many people have contributed to making GEOS-JEDI a potentially viable alternative to GEOS-GSI; this is relevant when it comes to properly crediting those who worked to make it so.
 
-- Consult with senior GMAO staff if you are considering submitting work your have done using the GEOS-JEDI framework here to a peer reviewed publication.
+- Consult with senior GMAO staff if you are considering submitting work you have done using the GEOS-JEDI framework here to a peer reviewed publication.
