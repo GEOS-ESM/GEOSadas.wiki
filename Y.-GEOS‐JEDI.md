@@ -136,7 +136,7 @@ Coming soon ...
 
 This is a summary of a couple of things that should be adjusted by hand before the user starts cycling with GEOS-JEDI. These changes will make the run consistent in various ways.
 
-A. Edit the AGCM.rc.tmpl (and corresponding BOOTSTRAP files) in FVHOME/run and FVHOME/fcst and set ANALYZE_TS: 0. This is to be consistent with the turning off of the NST analysis in GSI (and the fact that variational JEDI does not yet have an NST analysis component.
+A. Edit the AGCM.rc.tmpl (and corresponding BOOTSTRAP files) in FVHOME/run and FVHOME/fcst and set ANALYZE_TS: 0. This is to be consistent with the turning off of the NST analysis in GSI (and the fact that variational JEDI does not yet have an NST analysis component. Notice however, this really truly is not a necessary change: when NST not on, the increment of skin temperature over the ocean is zero, and the model state never changes as a consequence, regardless where the model uses the delta-Tskin coming from the analysis or not.
 
 B. If cycling the ADAS with JEDI analyses, remember to edit the file FVHOME/fcst/rst4fcst.acq and adjust the location of the agcm_import tar ball to point to where the JEDI ones are stored.
 
