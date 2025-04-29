@@ -121,6 +121,8 @@ The bringing of IAU files into the forecast experiment is controlled by the file
 
 _Tip: the ultimate consistency check (to be done by the user) is to verify that the first prog.eta file created for any forecast is identical to the asm.eta file available from the cycle for that same date and time._
 
+## Running stand-alone JEDI analysis
+
 ## Running JEDI-FSOI
 
 Coming soon ...
