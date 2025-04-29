@@ -28,7 +28,7 @@ Users should be aware of the following nuances in this initial version of GEOS-J
 * Q option 1 for moisture variable
 * 100 inner iterations; 100 orthogonalized vectors
 * write out true value of cost information 
-* Off obs-systems: ATMS-N21, OMPS-NL (N21 & NPP)
+* Off obs-systems: ATMS-N21, OMPS-NL (N21 & NPP), TCVitals
 * No Ta2Tb conversion
  
 ## Setting up JEDI to run within a GEOS ADAS experiment workflow
