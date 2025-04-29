@@ -27,6 +27,7 @@ Users should be aware of the following nuances in this initial version of GEOS-J
 * 100 inner iterations; 100 orthogonalized vectors
 * write out true value of cost information 
 * Off obs-systems: ATMS-N21, OMPS-NL (N21 & NPP)
+* No Ta2Tb conversion
  
 ## Setting up JEDI to run within a GEOS ADAS experiment workflow
 
@@ -134,3 +135,9 @@ This is a summary of a couple of things that should be adjusted by hand before t
 A. Edit the AGCM.rc.tmpl (and corresponding BOOTSTRAP files) in FVHOME/run and FVHOME/fcst and set ANALYZE_TS: 0. This is to be consistent with the turning off of the NST analysis in GSI (and the fact that variational JEDI does not yet have an NST analysis component.
 
 B. If cycling the ADAS with JEDI analyses, remember to edit the file FVHOME/fcst/rst4fcst.acq and adjust the location of the agcm_import tar ball to point to where the JEDI ones are stored.
+
+## Be considerate
+
+- Remember you are using a yet-not validated version of GEOS-JEDI ADAS.
+
+- Many people have contributed to making GEOS-JEDI a potentially viable alternative to GEOS-GSI; this is relevant when it comes to properly crediting those who worked to make it so.
