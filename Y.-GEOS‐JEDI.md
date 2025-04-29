@@ -26,8 +26,8 @@ Users should be aware of the following nuances in this initial version of GEOS-J
 * No NST analysis
 * No flow dependence in B
 * Q option 1 for moisture variable
-* 100 inner iterations; 100 orthogonalized vectors
-* write out true value of cost information 
+* 100 inner iterations; 100 orthogonalization steps
+* write out true value of cost to log file 
 * Off obs-systems: ATMS-N21, OMPS-NL (N21 & NPP), TCVitals
 * No Ta2Tb conversion
  
