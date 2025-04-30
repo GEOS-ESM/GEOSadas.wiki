@@ -87,6 +87,8 @@ This is a pointer to the JEDI build (version) the release of GEOS-JEDI has been 
 
 **What else is found in FVHOME/run/jedi?**  Aside from the configuration file just discussed, the next most important thing found in this is the actual yaml file that drives the variational procedure, namely, _FVHOME/run/jedi/Config/geosvar.yaml_. This file is basically a conveniently templated form of the yaml file produced buy SWELL when setting up a particular variational configuration. Users might find it necessary, when testing a modification or new feature, to edit this file and changed it as needed. But please remember, after your testing is completed, it is expected that you work these changes not only in the GEOSadas fixture (its original location in the source code), but also to bring the corresponding change into SWELL.
 
+**Everything else in FVHOME/run/jedi** can typically be ignored by users.
+
 ## Working from a crash
 
 Let's consider the situation when a user submitted the GEOS ADAS job associated with the x51jedi experiment in consideration here. Let's  assume further that the crash happens when GEOS is trying to run the JEDI component. As typical, a morgue directory will result from the crash. GEOS provides the ability for a user to run the JEDI component from the crashed pieces in the morgue. For that, the first thing to do is to move the morgue directory back to its original fvwork.#### name (cat FVHOME/.FVWORK to find out the original FVWORK name).
