@@ -167,6 +167,8 @@ In case of wanting to forecast from the JEDI-related IAU files you need to:
 
 _Tip: the ultimate consistency check (to be done by the user) is to verify that the first prog.eta file created for any forecast is identical to the asm.eta file available from the cycle for that same date and time._
 
+Note: the steps above are not necessary for running forecasts when GSI is not running (see **Bypassing GSI** below).
+
 ## Running stand-alone JEDI analysis within GEOS-JEDI Workflow
 
 Description coming soon ...
