@@ -163,11 +163,11 @@ B. If cycling the ADAS with JEDI analyses, remember to edit the file FVHOME/fcst
 
 ## Be considerate
 
-- Remember you are using a yet-not validated version of GEOS-JEDI ADAS.
+- Remember you are using a not-yet validated version of GEOS-JEDI ADAS.
 
 - Many people have contributed to making GEOS-JEDI a potentially viable alternative to GEOS-GSI; this is relevant when it comes to properly crediting those who worked to make it so.
 
-- Consult with senior GMAO staff if you are considering submitting work you have done using the GEOS-JEDI framework here to a peer reviewed publication.
+- Consult with senior GMAO staff if you are considering submitting to a peer reviewed publication work you have done using the GEOS-JEDI framework. 
 
 ## Releases
 
