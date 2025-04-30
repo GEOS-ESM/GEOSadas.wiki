@@ -152,6 +152,6 @@ B. If cycling the ADAS with JEDI analyses, remember to edit the file FVHOME/fcst
 ## Releases
 
 _List of JEDI-enabled GEOS ADAS Versions_
-Dev Phase | Tag | To know ...              | 
-:------: |  :------: | :--------:                  | 
-I | TAG | Initial release; requires SWELL-generated IODA obs done prior to ADAS run.  |  
+Dev Phase | Tag | JEDI Pin | To know ...              | 
+:------: |  :------: | :------: | :--------:                  | 
+I | TAG | 0206202 | Initial release; requires SWELL-generated IODA obs done prior to ADAS run.  |  
