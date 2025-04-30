@@ -37,9 +37,9 @@ The Perl program **setup_aanajedi.pl ** provides the mechanism to setup JEDI wit
 
 1. To setup a GEOS-JEDI experiment define the two env variables below:
    
-   1a) **setenv GEOSJEDI 1**
+   **setenv GEOSJEDI 1**
 
-   1b) **setenv OFFLINE_IODA_DIR /path_to_user/swell-convert_ncdiags/run/**
+   Note: 
    
 2. Then use **runjob -l x50jedi.input** to setup the ADAS experiment.
 
@@ -54,6 +54,14 @@ Note also that by construction, for now, JEDI does not run in the very first cyc
 When running within the GEOS ADAS Workflow, the configuration of JEDI is controlled in the file **JEDIanaConfig.csh** found under FVHOME/run/jedi. In this, the following are flags to know about; you should not change them unless you know better.
 
 There are only a few env variables the typical user should be concerned with when running GEOS-JEDI:
+
+**OFFLINE_IODA_DIR**
+ 
+ This sets the path to convert_ncdiags, SWELL-geneated, IODA files.
+
+    present default: /discover/nobackup/projects/gmao/dadev/rtodling/archive/541/Milan/x0050/ioda/
+
+  The default covers a short period of x0050, from roughly start of October 2023 to the middle of the month. See below for generating data for other periods.
 
 **JEDI_FEEDBACK_VARBC** 
 
