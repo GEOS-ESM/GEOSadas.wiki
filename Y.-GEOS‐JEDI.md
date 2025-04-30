@@ -163,6 +163,8 @@ In case of wanting to forecast from the JEDI-related IAU files you need to:
 
 /discover/nobackup/projects/gmao/dadev/rtodling/archive/JEDI/x51//j3dfgat/**jedi**/rs/Y%y4/M%m2/j3dfgat.agcm_import_rst.%y4%m2%d2_%h2%n2z.nc4
 
+3. You can then follow the usual instructions to launch [forecasts in GEOS ADAS](https://github.com/GEOS-ESM/GEOSadas/wiki/B.-Running-Forecasts-within-ADAS).
+
 _Tip: the ultimate consistency check (to be done by the user) is to verify that the first prog.eta file created for any forecast is identical to the asm.eta file available from the cycle for that same date and time._
 
 ## Running stand-alone JEDI analysis within GEOS-JEDI Workflow
