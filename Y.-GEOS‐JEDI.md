@@ -101,6 +101,8 @@ In all likelihood you will be interested in running GEOS-JEDI for a period we ha
 
 4. Use the **OFFLINE_IODA_DIR** env var in GEOS-JEDI to point to your database of IODA files.
 
+An upcoming follow up release will have the option to get IODA files generated directly from the GSI ncdiag output; in store is also getting settings for JEDI to run directly from the bufr files used as inputs to GSI (though this will take a little more doing).
+
 ## Working from a crash
 
 Let's consider the situation when a user submitted the GEOS ADAS job associated with the x51jedi experiment in consideration here. Let's  assume further that the crash happens when GEOS is trying to run the JEDI component. As typical, a morgue directory will result from the crash. GEOS provides the ability for a user to run the JEDI component from the crashed pieces in the morgue. For that, the first thing to do is to move the morgue directory back to its original fvwork.#### name (cat FVHOME/.FVWORK to find out the original FVWORK name).
