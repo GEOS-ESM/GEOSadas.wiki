@@ -89,6 +89,18 @@ This is a pointer to the JEDI build (version) the release of GEOS-JEDI has been 
 
 **Everything else in FVHOME/run/jedi** can typically be ignored by users. They are mainly job (batch) control files responsible for the acquisition of various components needed to run JEDI, e.g., background files, ioda files, varBC files, and a couple other related to the setting of an ensemble-base ADAS, but not yet ported to FVHOME (these will come later when hyb4denvar becomes available -- presently under testing). 
 
+## Can't find IODA input files for your period of interest?
+
+In all likelihood you will be interested in running GEOS-JEDI for a period we have no IODA observations readily available. The instructions here provide brief guidance for how you can go about getting the data you need. For this you will need to start from the output of GSI for an existing GEOS ADAS (x-)experiment). Only experiments ran with v5.42.0 onwards will have all necessary entries in the ncdiag files and corresponding varBC files -- in other words, at the time of the first release of GEOS-JEDI, only x0051 holds all that is needed. Unfortunately, only late in Dec 2023 has x0051 started storing ncdiag output. All this means that typically, you will want to do the following to generate suitable IODA files:
+
+1. Setup a regular (3D-Var) experiment with GEOS ADAS (no JEDI); use v5.42.3 or higher.
+
+2. Use the [standalone procedure ](https://github.com/GEOS-ESM/GEOSadas/wiki/C.-Running-Standalone-Analyses) to run GSI without needing to cycle; set gsi.rc.tmpl to write out ncdiag files (no need to have geovals written out). Run the standalone for as many cycles as desired. 
+
+3. Set up a SWELL **convert_ncdiags** suite. Edit the corresponding experiment.yaml as to point to the location of your ncdiag and varBC files. Run it for as many cycles as you have ncdiags for.
+
+4. Use the **OFFLINE_IODA_DIR** env var in GEOS-JEDI to point to your database of IODA files.
+
 ## Working from a crash
 
 Let's consider the situation when a user submitted the GEOS ADAS job associated with the x51jedi experiment in consideration here. Let's  assume further that the crash happens when GEOS is trying to run the JEDI component. As typical, a morgue directory will result from the crash. GEOS provides the ability for a user to run the JEDI component from the crashed pieces in the morgue. For that, the first thing to do is to move the morgue directory back to its original fvwork.#### name (cat FVHOME/.FVWORK to find out the original FVWORK name).
