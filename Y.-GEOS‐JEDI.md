@@ -173,6 +173,8 @@ Description coming soon ...
 
 ## Running GEOS-JEDI FSOI
 
+Description coming soon ...
+
 ## Bypassing GSI
 
 It might be desirable to run GEOS-JEDI without having to run GSI. Although users are largely discouraged at this stage to run this way since GEOS-JEDI is not yet fully vetted, it might be desirable in some cases.
@@ -182,8 +184,6 @@ The only thing you should need to do is edit: FVHOME/run/FVDAS_Run_Config and ad
   setenv SKIPANA 1
 
 WARNING: This can only be done, after the first cycle of a run that uses GSI.
-
-Description coming soon ...
 
 ## Checklist of changes to be made by hand before running GEOS-JEDI
 
