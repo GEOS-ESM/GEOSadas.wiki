@@ -87,7 +87,7 @@ This is a pointer to the JEDI build (version) the release of GEOS-JEDI has been 
 
 **What else is found in FVHOME/run/jedi?**  Aside from the configuration file just discussed, the next most important thing found in this is the actual yaml file that drives the variational procedure, namely, _FVHOME/run/jedi/Config/geosvar.yaml_. This file is basically a conveniently templated form of the yaml file produced buy SWELL when setting up a particular variational configuration. Users might find it necessary, when testing a modification or new feature, to edit this file and changed it as needed. But please remember, after your testing is completed, it is expected that you work these changes not only in the GEOSadas fixture (its original location in the source code), but also to bring the corresponding change into SWELL.
 
-**Everything else in FVHOME/run/jedi** can typically be ignored by users.
+**Everything else in FVHOME/run/jedi** can typically be ignored by users. They are mainly job (batch) control files responsible for the acquisition of various components needed to run JEDI, e.g., background files, ioda files, varBC files, and a couple other related to the setting of an ensemble-base ADAS, but not yet ported to FVHOME (these will come later when hyb4denvar becomes available -- presently under testing). 
 
 ## Working from a crash
 
