@@ -93,7 +93,7 @@ This is a pointer to the JEDI build (version) the release of GEOS-JEDI has been 
 
 In all likelihood you will be interested in running GEOS-JEDI for a period we have no IODA observations readily available. The instructions here provide brief guidance for how you can go about getting the data you need. For this you will need to start from the output of GSI for an existing GEOS ADAS (x-)experiment). Only experiments ran with v5.42.0 onwards will have all necessary entries in the ncdiag files and corresponding varBC files -- in other words, at the time of the first release of GEOS-JEDI, only x0051 holds all that is needed. Unfortunately, only late in Dec 2023 has x0051 started storing ncdiag output. All this means that typically, you will want to do the following to generate suitable IODA files:
 
-1. Setup a regular (3D-Var) experiment with GEOS ADAS (no JEDI); use v5.42.3 or higher.
+1. Setup a regular (3D-Var) experiment with GEOS ADAS (no JEDI); use GEOSadas [v5.42.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.42.1) or higher.
 
 2. Use the [standalone procedure ](https://github.com/GEOS-ESM/GEOSadas/wiki/C.-Running-Standalone-Analyses) to run GSI without needing to cycle; set gsi.rc.tmpl to write out ncdiag files (no need to have geovals written out). Run the standalone for as many cycles as desired. 
 
