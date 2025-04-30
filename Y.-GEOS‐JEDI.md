@@ -7,7 +7,7 @@ In GEOS ADAS Workflow, a simple driver script now controls how JEDI is invoked a
 
 What follows provides a set of instructions for running JEDI within the GEOSadas. Users should be aware that the instructions here will be changing frequently, as minor inconveniences are expected to be uncovered the more people exercise the GEOS-JEDI capability. 
 
-It is also important to remark from the outset that the ultimate goal is to have SWELL drive the GEOS ADAS cycle. Although this is a future Phase in the pass of transitioning from GSI to JEDI, changes made to any JEDI-related configurations in GEOS-JEDI must be brought into SWELL. Users are expected to be responsible for carrying out integrations in SWELL or providing all needed information for that to take place.
+It is also important to remark from the outset that the ultimate goal is to have SWELL drive the GEOS ADAS cycle. Although this is a future Phase in the path of transitioning from GSI to JEDI. Changes made to any JEDI-related configurations in GEOS-JEDI must be brought into SWELL. Users are expected to be responsible for carrying out integrations in SWELL or providing all needed information for that to take place.
 
 ## General blurb on JEDI-enabled GEOS ADAS
 
@@ -81,6 +81,7 @@ Note: a BOOTSTRAP mechanism is used in the first cycle of a run to set this vari
 
 Path of IODA SWELL-generated IODA files (see during running _setup_aanajedi.pl_)
 
+What else is found in FVHOME/run/jedi?  Aside from the configuration file just discussed, the next most important thing found in this is the actual yaml file that drives the variational procedure, namely, _FVHOME/run/jedi/Config/geosvar.yaml_. This file is basically a conveniently templated form of the yaml file produced buy SWELL when setting up a particular variational configuration. Users might find it necessary, when testing a modification or new feature, to edit this file and changed it as needed. But please remember, after your testing is completed, it is expected that you work these changes not only in the GEOSadas fixture (its original location in the source code), but also to bring the corresponding change into SWELL.
 
 ## Working from a crash
 
