@@ -7,7 +7,7 @@ In GEOS ADAS Workflow, a simple driver script now controls how JEDI is invoked a
 
 What follows provides a set of instructions for running JEDI within the GEOSadas. Users should be aware that the instructions here will be changing frequently, as minor inconveniences are expected to be uncovered the more people exercise the GEOS-JEDI capability. 
 
-It is also important to remark from the outset that the ultimate goal is to have SWELL drive the GEOS ADAS cycle. Although this is a future Phase in the path of transitioning from GSI to JEDI. Changes made to any JEDI-related configurations in GEOS-JEDI must be brought into SWELL. Users are expected to be responsible for carrying out integrations in SWELL or providing all needed information for that to take place.
+It is also important to remark from the outset that the ultimate goal is to have [SWELL](https://github.com/GEOS-ESM/swell) drive the GEOS ADAS cycle. Although this is a future Phase in the path of transitioning from GSI to JEDI. Changes made to any JEDI-related configurations in GEOS-JEDI must be brought into SWELL. Users are expected to be responsible for carrying out integrations in SWELL or providing all needed information for that to take place.
 
 ## General blurb on JEDI-enabled GEOS ADAS
 
