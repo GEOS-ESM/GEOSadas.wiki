@@ -183,7 +183,7 @@ It might be desirable to run GEOS-JEDI without having to run GSI. Although users
 
 The only thing you should need to do is edit: FVHOME/run/FVDAS_Run_Config and add the following setting at the bottom of the file:
 
-  setenv SKIPANA 1
+  setenv SKIPGSI 1
 
 WARNING: This can only be done, after the first cycle of a run that uses GSI.
 
