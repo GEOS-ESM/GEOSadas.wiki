@@ -151,7 +151,17 @@ By default the cycles provide the model with IAU input files (agcm_import) gener
 
 As we have seem above, the env variable **JEDI_IAU_OVERWRITE** allows the cycle to use the IAU files created from the JEDI analysis, bypassing the GSI ones; in this case, for consistency, the user should want to run forecasts from the same JEDI-related IAU files. This, however, _must be set by hand_ - for now. 
 
-The bringing of IAU files into the forecast experiment is controlled by the file _rst4fcst.acq_ found under FVHOME/fcst. If unchanged these will automatically pull IAU files from ARCHIVE/EXPID/rs/Yyyyy/Mmm - that is, the GSI-related ones. To have the forecast use the files related to JEDI all that is necessary is to edit the acq file and adjust the reference to the agcm_import to point to ARCHIVE/EXPID/_jedi_/rs/Yyyyy/Mmm; recall the output of JEDI is saved in the jedi subdirectory of the archived location.
+The bringing of IAU files into the forecast experiment is controlled by the file _rst4fcst.acq_ found under FVHOME/fcst. Specifically, a line such as the one below controls the fetching of IAU into the forecast env: 
+
+/discover/nobackup/projects/gmao/dadev/rtodling/archive/JEDI/x51//j3dfgat/rs/Y%y4/M%m2/j3dfgat.agcm_import_rst.%y4%m2%d2_%h2%n2z.nc4
+
+In case of wanting to forecast from the JEDI-related IAU files you need to:
+
+1. Unravel the tar balls _jedi_agcmrst_ stored in the archive under EXPID/jedi/rs/Yyyyy/Mmm - so the agcm_import files will sit lose in this archive directory.
+
+2. And edit the rst4fcst.acq file and insert the jedi name within the path in the line for agcm_import_rst, such as:
+
+/discover/nobackup/projects/gmao/dadev/rtodling/archive/JEDI/x51//j3dfgat/**jedi**/rs/Y%y4/M%m2/j3dfgat.agcm_import_rst.%y4%m2%d2_%h2%n2z.nc4
 
 _Tip: the ultimate consistency check (to be done by the user) is to verify that the first prog.eta file created for any forecast is identical to the asm.eta file available from the cycle for that same date and time._
 
