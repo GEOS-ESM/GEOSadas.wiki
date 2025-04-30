@@ -135,9 +135,11 @@ _Tip: the ultimate consistency check (to be done by the user) is to verify that 
 
 ## Running stand-alone JEDI analysis
 
+Description coming soon ...
+
 ## Running JEDI-FSOI
 
-Coming soon ...
+Description coming soon ...
 
 ## Checklist of changes to be made by hand before running GEOS-JEDI
 
