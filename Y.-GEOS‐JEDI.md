@@ -181,7 +181,7 @@ It might be desirable to run GEOS-JEDI without having to run GSI. Although users
 
 The only thing to be done to bypass GSI is to set an env variable before running runjob over the input file, as such:
 
-setenv BYBASSGSI 1
+setenv SKIPGSI 1
 
 WARNING: In practice, GSI is only turn off after a very first cycle with the DAS. An initial cycle with GSI is still need for generating JEDI background input data - users with much intimacy with how GEOS-JEDI Workflow works should be able to go around this set if really needed. 
 
