@@ -179,13 +179,13 @@ Description coming soon ...
 
 ## Bypassing GSI
 
-It might be desirable to run GEOS-JEDI without having to run GSI. Although users are largely discouraged at this stage to run this way since GEOS-JEDI is not yet fully vetted, it might be desirable in some cases.
+It might be desirable to run GEOS-JEDI without having to run GSI. Although users are largely discouraged at this stage to run this way since GEOS-JEDI is not yet fully vetted, this option is available for it is forward looking and along the lines of ridding GEOS of its dependence on GSI sometime soon.
 
-The only thing you should need to do is edit: FVHOME/run/FVDAS_Run_Config and add the following setting at the bottom of the file:
+The only thing to be done to bypass GSI is to set an env variable before running runjob over the input file, as such:
 
-  setenv SKIPGSI 1
+setenv BYBASSGSI 1
 
-WARNING: This can only be done, after the first cycle of a run that uses GSI.
+WARNING: In practice, GSI is only turn off after a very first cycle with the DAS. An initial cycle with GSI is still need for generating JEDI background input data - users with much intimacy with how GEOS-JEDI Workflow works should be able to go around this set if really needed. 
 
 ## Checklist of changes to be made by hand before running GEOS-JEDI
 
