@@ -193,6 +193,20 @@ A. Edit the AGCM.rc.tmpl (and corresponding BOOTSTRAP files) in FVHOME/run and F
 
 B. If cycling the ADAS with JEDI analyses, remember to edit the file FVHOME/fcst/rst4fcst.acq and adjust the location of the agcm_import tar ball to point to where the JEDI ones are stored.
 
+C. Remember, before setting up your experiment using _runjob_ you should at a minimum do:
+
+   setenv GEOSJEDI 1
+
+   setenv ARCHIVE /some_location_of_your_own/
+
+   if providing your own IODA location you can also set:
+
+   setenv OFFLINE_IODA_DIR /my_ioda_location/
+
+   if bypassing GSI
+
+   setenv SKIPGSI 1
+
 ## Be considerate
 
 - Remember you are using a not-yet validated version of GEOS-JEDI ADAS.
