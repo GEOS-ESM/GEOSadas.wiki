@@ -38,8 +38,6 @@ The Perl program **setup_aanajedi.pl ** provides the mechanism to setup JEDI wit
 1. To setup a GEOS-JEDI experiment define the two env variables below:
    
    **setenv GEOSJEDI 1**
-
-   Note: 
    
 2. Then use **runjob -l x50jedi.input** to setup the ADAS experiment.
 
