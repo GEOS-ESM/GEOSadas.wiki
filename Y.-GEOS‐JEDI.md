@@ -220,4 +220,4 @@ C. Remember, before setting up your experiment using _runjob_ you should at a mi
 _List of JEDI-enabled GEOS ADAS Versions_
 Dev Phase | Release | JEDI Pin | To know ...              | 
 :------: |  :------: | :------: | :--------:                  | 
-I | TAG | 02062025 | Initial release; requires SWELL-generated IODA obs done prior to ADAS run.  |  
+I | v5.42.2 | 02062025 | Initial release; requires SWELL-generated IODA obs done prior to ADAS run.  |  
