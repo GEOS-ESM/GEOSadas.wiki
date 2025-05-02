@@ -39,7 +39,7 @@ The Perl program **setup_aanajedi.pl ** provides the mechanism to setup JEDI wit
    
    **setenv GEOSJEDI 1**
    
-2. Then use **runjob -l x50jedi.input** to setup the ADAS experiment.
+2. Then use **runjob -l j3dfgat.input** to setup the ADAS experiment.
 
 The difference in the settings of this ADAS experiment is that now, the setup creates a subdirectory in FVHOME/run named jedi, which has some controls and configurations associated with running JEDI in GEOS. The presence of this jedi directory in the experiment home, triggers JEDI --- if you move this directory out of the way, the ADAS will run normally, without knowing of the existence of JEDI.
 
