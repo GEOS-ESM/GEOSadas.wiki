@@ -201,7 +201,7 @@ C. Remember, before setting up your experiment using _runjob_ you should at a mi
 
    _if providing your own_ IODA location you can also set:
 
-   **setenv OFFLINE_IODA_DIR /my_ioda_location/**
+   **setenv OFFLINE_IODA_DIR /your_own_ioda_location/**
 
    _if bypassing_ GSI
 
