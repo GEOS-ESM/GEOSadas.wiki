@@ -183,6 +183,8 @@ The only thing to be done to bypass GSI is to set an env variable before running
 
 setenv SKIPGSI 1
 
+Note: When this flag is set to one, the env variable **JEDI_IAU_OVERWRITE** is also automatically set to one, i.e., the JEDI analysis is used to create the IAU terms to force the model.
+
 WARNING: In practice, GSI is only turn off after a very first cycle with the DAS. An initial cycle with GSI is still need for generating JEDI background input data - users with much intimacy with how GEOS-JEDI Workflow works should be able to go around this set if really needed. 
 
 ## Checklist of changes to be made by hand before running GEOS-JEDI
