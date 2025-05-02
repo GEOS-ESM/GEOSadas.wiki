@@ -220,4 +220,4 @@ C. Remember, before setting up your experiment using _runjob_ you should at a mi
 _List of JEDI-enabled GEOS ADAS Versions_
 Dev Phase | Release | JEDI Pin | Brief Summary | Known Issues |
 :------: |  :------: | :------: | :--------  | :--------  |
-I | v5.42.2 | 02062025 | Initial release; requires SWELL-generated IODA obs done prior to ADAS run.  |  **(i)** JEDI analysis is found to have super convergences at times (likely an adjoint failure issue); **(ii)** JEDI does not yet cycle aircraft varBC variances; **(iii)** running without GSI (a basis for comparison) is highly discouraged at this stage. | 
+I | v5.42.2 | 02062025 | Initial release; requires SWELL-generated IODA obs done prior to ADAS run.  |  **(i)** JEDI analysis is found to have super convergence at times (likely an adjoint failure issue, to be investigated); **(ii)** JEDI does not yet cycle aircraft varBC variances; **(iii)** running without GSI (a basis for comparison) is highly discouraged at this stage. | 
