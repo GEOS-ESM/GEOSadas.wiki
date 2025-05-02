@@ -195,17 +195,17 @@ B. If cycling the ADAS with JEDI analyses, remember to edit the file FVHOME/fcst
 
 C. Remember, before setting up your experiment using _runjob_ you should at a minimum do:
 
-   setenv GEOSJEDI 1
+   **setenv GEOSJEDI 1**
 
-   setenv ARCHIVE /some_location_of_your_own/
+   **setenv ARCHIVE /some_location_of_your_own/**
 
-   if providing your own IODA location you can also set:
+   _if providing your own_ IODA location you can also set:
 
-   setenv OFFLINE_IODA_DIR /my_ioda_location/
+   **setenv OFFLINE_IODA_DIR /my_ioda_location/**
 
-   if bypassing GSI
+   _if bypassing_ GSI
 
-   setenv SKIPGSI 1
+   **setenv SKIPGSI 1**
 
 ## Be considerate
 
