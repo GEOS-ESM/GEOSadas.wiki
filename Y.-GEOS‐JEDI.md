@@ -181,7 +181,7 @@ The second release of GEOS-JEDI makes available a number of flavors of variation
 
  - hybrid cubed-based 4DEn-Var (hyb4dcenvar):  This is similar to the hyb3dcenvar, but a 4D procedures with hourly background, ensemble members, and corresponding results.
 
-As pointed out above, for the time being, the default GEOS-JEDI sets up a 3D-FGAT procedure. Advanced users can try some of the other procedures above by simply setting the following env variable before setting up the experiment, e.g.: sentenv JEDI_ATMVAR_SCHEME hyb4denvar
+As pointed out above, for the time being, the default GEOS-JEDI sets up a 3D-FGAT procedure. Advanced users can try some of the other procedures above by simply setting the following env variable before setting up the experiment, e.g.: sentenv **JEDI_ATMVAR_SCHEME** hyb4denvar
 
  
 ## Running stand-alone JEDI analysis within GEOS-JEDI Workflow
