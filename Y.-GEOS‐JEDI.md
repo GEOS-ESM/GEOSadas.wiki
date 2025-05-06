@@ -183,6 +183,7 @@ The second release of GEOS-JEDI makes available a number of flavors of variation
 
 As pointed out above, for the time being, the default GEOS-JEDI sets up a 3D-FGAT procedure. Advanced users can try some of the other procedures above by simply setting the following env variable before setting up the experiment, e.g.: sentenv **JEDI_ATMVAR_SCHEME** hyb4denvar
 
+Warning: Users should be aware that these schemes are all under intense testing; be particularly cautious about the BUMP-based schemes since not true attempt has been made to come up with adequate localization scales, and weighting between climatological and ensemble terms. 
  
 ## Running stand-alone JEDI analysis within GEOS-JEDI Workflow
 
