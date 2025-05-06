@@ -167,6 +167,23 @@ _Tip: the ultimate consistency check (to be done by the user) is to verify that 
 
 Note: the steps above are not necessary for running forecasts when GSI is not running (see **Bypassing GSI** below).
 
+## Available flavors of variational analysis
+
+The second release of GEOS-JEDI makes available a number of flavors of variational analysis:
+
+ - 3D-Var (3dvar): traditional 3D scheme requiring only a single snapshot of the background, and producing an analysis in the center time of the variational window.
+ 
+ - 3D-FGAT (3dfgat): more commonly employer variational settings requiring a high-frequency background to run the 3D analysis; as in a 3D scheme, results are written out in the middle of the variational window; the default settings require 3-hourly backgrounds just like in the GEOS-GSI traditional 3D-Var settings.
+
+ - Hybrid 4DEn-Var (hyb4denvar): Similar to the current GEOS default settings: hourly (lat-lon) ensemble makes up part of the hybrid background error covariance in an ensemble-based 4D scheme that produces updates (increments) hourly within the variational window. The settings in this option use GSIBEC to handle the whole hybrid background error covariance, thus being "identical" to how GSI works in GEOS.
+
+ - Hybrid cubed-based 3DEn-Var (hyb3dcenvar): This is a hybrid ensemble-variational procedure that relies on GSIBEC for the climatological term and on BUMP for the ensemble term. As such, the ensemble is required to be on the cubed grid. As in a 3D procedure, results are written out only in the middle of the window.
+
+ - hybrid cubed-based 4DEn-Var (hyb4dcenvar):  This is similar to the hyb3dcenvar, but a 4D procedures with hourly background, ensemble members, and corresponding results.
+
+As pointed out above, for the time being, the default GEOS-JEDI sets up a 3D-FGAT procedure. Advanced users can try some of the other procedures above by simply setting the following env variable before setting up the experiment, e.g.: sentenv JEDI_ATMVAR_SCHEME hyb4denvar
+
+ 
 ## Running stand-alone JEDI analysis within GEOS-JEDI Workflow
 
 Description coming soon ...
