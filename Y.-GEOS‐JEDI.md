@@ -15,7 +15,7 @@ Users should be aware of the following nuances in this initial version of GEOS-J
 
 1. This version is provided simply for testing purposes; this is a not a final configuration suitable to near-real-time applications such as GEOS-FP, GEOS-IT and reanalysis. However, the configuration provided here is expected to evolve rapidly and eventually support applications such as GEOS-FP and GEOS-IT to run --- no reanalysis configuration is planned for GEOS-JEDI.
 
-2. This initial release includes JEDI settings for only 3D-VAR and 3D-FGAT (default); the GSI settings are as usual, 3D-FGAT.
+2. A second release (see table below) adds on to the initial JEDI settings for 3D-VAR and 3D-FGAT (default), including hybrid 3D and 4D configurations (see below).
 
 3. An experiment input file, **j3dfgat.input** (handled by runjob), sets up a rather simplified configuration of GSI to have as much consistency as possible between the two analyses set to run concurrently.  Specifically, the following is revised in the GSI configuration:
 
