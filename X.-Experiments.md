@@ -308,7 +308,7 @@ The justification for the top adjustment is to follow recommendation above other
 * Fall 2023 (Winter 2024)
 
 * Milan ready: notice Milan is still not as stable as we would hope
-* Model: v11.7.0
+* Model: [v11.7.0](https://github.com/GEOS-ESM/GEOSgcm/releases/tag/v11.7.0)
 * Analysis Main Features:
   - Addition of ATMS on NOAA-21
   - As x0050tb: using conversion from antenna to brightness temperatures and 20 vegetation types 
