@@ -57,7 +57,7 @@ f5295_fp | GEOSadas-5.29.5-p4 | Mar 2024 |  [x0046e](#x0046e) |  [see](https://g
 f5295_fp | [GEOSadas-5.29.5-p6 ](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.29.5-p6)| May 2024 |  [x0046e](#x0046e) |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM |
 f5413_fpp | [GEOSadas-5.41.3 ](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.3)| Dec 2024 |  [x0050](#x0040) |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM |
 
-**Note**: 
+**Notes**: 
 1. Additional information on GEOS Forward Processing (FP) updates and other GEOS Atmospheric Assimilation Products is available by following this [link](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php).
 
 2. Release 5.29.5x for the ADAS uses GEOSgcm science from v10.9.3
