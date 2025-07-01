@@ -60,7 +60,7 @@ f5413_fpp | [GEOSadas-5.41.3 ](https://github.com/GEOS-ESM/GEOSadas/releases/tag
 **Notes**: 
 1. Additional information on GEOS Forward Processing (FP) updates and other GEOS Atmospheric Assimilation Products is available by following this [link](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php).
 
-2. Release 5.29.5x for the ADAS uses GEOSgcm science from v10.19.3
+2. Release 5.29.5x for the ADAS uses GEOSgcm science from [v10.19.3](https://github.com/GEOS-ESM/GEOSgcm/releases/tag/v10.19.3)
 
 ### Blurb on Experiments
 
