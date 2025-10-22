@@ -12,11 +12,21 @@ The easiest why to set up an ADAS experiment is to use an existing experiment te
 * geos_it.input - sets up GEOS-IT 
 * prePP.input - full resolution, FP-like, Hybrid 4DEnVar
 
-The user should copy a template of interest, make minor editing to adjust userID and location of experiment home (referred to as FVHOME), and then use the program runjob to process the template, e.g.,
+The user should copy a template of interest, make minor editing to adjust userID and location of experiment home (referred to as FVHOME), and then use the program `runjob` to process the template, e.g.,
 
-`FULLPATH/GEOSadas/install/bin/runjob -l path_of_user_adjusted_template_.input`
+`FULLPATH/GEOSadas/install/bin/runjob -l /full/path/to/user_adjusted_template_.input`
 
 where FULLPATH is the remainder of the path to the GEOSadas bin directory.
+
+## SavedInputs
+
+The `runjob` script can also be used with a "SavedInputs" directory. `runjob` will first look for an environment variable named SAVEDINPUTS that points to a directory, if not, at NCCS it defaults to `/discover/nobackup/$USER/SavedInputs`. A user can then copy an experiment template into that directory, make the necessary adjustments, and then run `runjob` without the -l option and without the `.input` suffix. So for, say, `x0050_summer.input`:
+
+```
+FULLPATH/GEOSadas/install/bin/runjob x0050_summer
+```
+
+will work.
 
 The existing experiment templates can be adjusted for setting experiments for a time period other than those set in the template, and the observing system can also easily be edited to accommodate users need.
 
