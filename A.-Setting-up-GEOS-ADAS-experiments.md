@@ -20,7 +20,7 @@ where FULLPATH is the remainder of the path to the GEOSadas bin directory.
 
 ## SavedInputs
 
-The `runjob` script can also be used with a "SavedInputs" directory. `runjob` will first look for an environment variable named SAVEDINPUTS that points to a directory, if not, at NCCS it defaults to `/discover/nobackup/$USER/SavedInputs`. A user can then copy an experiment template into that directory, make the necessary adjustments, and then run `runjob` without the -l option and without the `.input` suffix. So for, say, `x0050_summer.input`:
+The `runjob` script can also be used with a "SavedInputs" directory. `runjob` will first look for an environment variable named `SAVEDINPUTS` that points to a directory, if not, at NCCS it defaults to `/discover/nobackup/$USER/SavedInputs`. A user can then copy an experiment template into that directory, make the necessary adjustments, and then run `runjob` without the -l option and without the `.input` suffix. So for, say, `x0050_summer.input`:
 
 ```
 FULLPATH/GEOSadas/install/bin/runjob x0050_summer
