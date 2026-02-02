@@ -33,6 +33,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0050](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0050/)   | S2023 | [GEOSadas-5.41.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.2)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 [x0050tb](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0050tb/)   | S2023 | [GEOSadas-5.41.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.2)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 [x0051](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0051/)   | F2023/W2024 | [GEOSadas-5.42.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.42.1)  | PRJ/dadev/rtodling/archive/542 | Full ADAS | [Baseline](#x0046d) |
+[x0053RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0053RPY/)   | W2026 | [GEOSadas-5.43.0](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.43.0)  | PRJ/dadev/rtodling/archive/543 | Full ADAS | [Baseline](#x0046d) |
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
@@ -57,7 +58,7 @@ f5295_fp | GEOSadas-5.29.5-p4 | Mar 2024 |  [x0046e](#x0046e) |  [see](https://g
 f5295_fp | [GEOSadas-5.29.5-p6 ](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.29.5-p6)| May 2024 |  [x0046e](#x0046e) |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM |
 f5413_fpp | [GEOSadas-5.41.3 ](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.3)| Dec 2024 |  [x0050](#x0040) |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM |
 f5421_fpp | [v5.42.8 ](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.3)| May 2025 |  [x0051](#x0046d) |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM |
-f542?_fp | [v5.42.12 ](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.42.12)| Jan 2026 |  [none](#x0046d) |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM |
+f5430_fp | [v5.43.0 ](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.43.0)| Feb 2026 |  [none](#x0046d) |  [see](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php#), TM |
 
 **Notes**: 
 1. Additional information on GEOS Forward Processing (FP) updates and other GEOS Atmospheric Assimilation Products is available by following this [link](https://gmao.gsfc.nasa.gov/GMAO_products/NRT_products.php).
@@ -314,3 +315,10 @@ The justification for the top adjustment is to follow recommendation above other
 * Analysis Main Features:
   - Addition of ATMS on NOAA-21
   - As x0050tb: using conversion from antenna to brightness temperatures and 20 vegetation types 
+
+#### <a name="x0053RPY"></a> x0053RPY
+
+* Winter 2026
+* Ensemble replay to f5421_fpp covering Dec-Jan 2026
+* This is to serve as baseline for experiments including other update soon to be aimed at an upgrade of f5430_fp
+
