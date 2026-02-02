@@ -316,6 +316,13 @@ The justification for the top adjustment is to follow recommendation above other
   - Addition of ATMS on NOAA-21
   - As x0050tb: using conversion from antenna to brightness temperatures and 20 vegetation types 
 
+
+
+Milestone: Upgrade from 5.27.1 to 5.29.4
+### <a name="f5430_fp"></a> Milestone: Upgrade from 5.29.5 to 5.43.0
+
+See summary of changes [here](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.43.0) 
+
 #### <a name="x0053RPY"></a> x0053RPY
 
 * Winter 2026
