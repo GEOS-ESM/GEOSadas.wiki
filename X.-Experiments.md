@@ -33,7 +33,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0050](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0050/)   | S2023 | [GEOSadas-5.41.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.2)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 [x0050tb](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0050tb/)   | S2023 | [GEOSadas-5.41.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.2)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 [x0051](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0051/)   | F2023/W2024 | [GEOSadas-5.42.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.42.1)  | PRJ/dadev/rtodling/archive/542 | Full ADAS | [Baseline](#x0046d) |
-[x0053RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0053RPY/)   | W2026 | [GEOSadas-5.43.0](https://github.com/GEOS-ESM/GEOSadas/releases/tag/untagged-bbf56bc61c2970b61d75)  | PRJ/dadev/rtodling/archive/543 | Full ADAS | [Baseline](#x0046d) |
+[x0053RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0053RPY/)   | W2026 | [v5.43.0](https://github.com/GEOS-ESM/GEOSadas/releases/tag/untagged-bbf56bc61c2970b61d75)  | PRJ/dadev/rtodling/archive/543 | Full ADAS | [Baseline](#x0046d) |
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
