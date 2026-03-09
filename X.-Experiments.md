@@ -318,7 +318,7 @@ The justification for the top adjustment is to follow recommendation above other
 
 
 
-Milestone: Upgrade from 5.27.1 to 5.29.4
+Milestone: Upgrade from 5.29.5 to 5.43.0
 ### <a name="f5430_fp"></a> Milestone: Upgrade from 5.29.5 to 5.43.0
 
 See summary of changes [here](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.43.0) 
@@ -328,4 +328,5 @@ See summary of changes [here](https://github.com/GEOS-ESM/GEOSadas/releases/tag/
 * Winter 2026
 * Ensemble replay to f5421_fpp covering Dec-Jan 2026
 * This is to serve as baseline for experiments including other update soon to be aimed at an upgrade of f5430_fp
+* Notice that up to the end of Jan 2026 this run replays to the ensemble of f5421_fpp; from February onward it replays to the ensemble of f5430_fp
 
