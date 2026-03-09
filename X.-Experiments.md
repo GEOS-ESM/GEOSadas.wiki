@@ -318,7 +318,6 @@ The justification for the top adjustment is to follow recommendation above other
 
 
 
-Milestone: Upgrade from 5.29.5 to 5.43.0
 ### <a name="f5430_fp"></a> Milestone: Upgrade from 5.29.5 to 5.43.0
 
 See summary of changes [here](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.43.0) 
