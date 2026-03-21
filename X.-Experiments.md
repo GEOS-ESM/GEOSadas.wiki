@@ -336,5 +336,5 @@ See summary of changes [here](https://github.com/GEOS-ESM/GEOSadas/releases/tag/
 * Dec-Jan are aimed at testing new analysis features:
   - Revised Sat-Wind QC
   - Revised IR QC and use of CrIS-FSR-N21
-  - assimilation of ABI
-* This runs uses MODIS observations and QFED emissions up to the end of January. From February onwards the run switches to assimilation VIIRS observations in the AOD analysis and use of VIIRS-based QFED emissions.
+  - Assimilation of ABI
+* This runs uses MODIS observations and QFED emissions up to the end of January. From February onwards the run switches to assimilating VIIRS observations in the AOD analysis and using VIIRS-based QFED emissions.
