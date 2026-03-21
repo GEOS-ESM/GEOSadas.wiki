@@ -34,6 +34,7 @@ Exp Name | Period                      | Tag/Version         | Storage |  Strate
 [x0050tb](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0050tb/)   | S2023 | [GEOSadas-5.41.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.41.2)  | PRJ/dadev/dao_it/archive | Full ADAS | [Baseline](#x0046d) |
 [x0051](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0051/)   | F2023/W2024 | [GEOSadas-5.42.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.42.1)  | PRJ/dadev/rtodling/archive/542 | Full ADAS | [Baseline](#x0046d) |
 [x0053RPY](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0053RPY/)   | W2026 | [v5.43.0](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.43.0)  | PRJ/dadev/rtodling/archive/543 | Replay to f5421_fppf/5430_fp | [Baseline](#x0053RPY) |
+[x0054](https://gmao.gsfc.nasa.gov/intranet/research/modeling/agcm/geos5/x0054/)   | W2026 | [v5.44.4](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.44.4)  | PRJ/dadev/rtodling/archive/544 | Full ADAS| [Baseline](#x0053RPY) |
 
 Notes: 
 * PRJ stands for /discover/nobackup/projects/gmao <br>
@@ -329,3 +330,11 @@ See summary of changes [here](https://github.com/GEOS-ESM/GEOSadas/releases/tag/
 * This is to serve as baseline for experiments including other update soon to be aimed at an upgrade of f5430_fp
 * Notice that up to the end of Jan 2026 this run replays to the ensemble of f5421_fpp; from February onward it replays to the ensemble of f5430_fp
 
+#### <a name="x0054"></a> x0054
+
+* Winter 2026
+* Dec-Jan are aimed at testing new analysis features:
+  - Revised Sat-Wind QC
+  - Revised IR QC and use of CrIS-FSR-N21
+  - assimilation of ABI
+* This runs uses MODIS observations and QFED emissions up to the end of January. From February onwards the run switches to assimilation VIIRS observations in the AOD analysis and use of VIIRS-based QFED emissions.
