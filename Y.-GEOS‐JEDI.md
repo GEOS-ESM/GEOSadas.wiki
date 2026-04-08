@@ -241,7 +241,7 @@ C. Remember, before setting up your experiment using _runjob_ you should at a mi
 
 ## Summary of Relevant Env Variables
 
-_List of JEDI-enabled GEOS ADAS Versions_
+_List of Relavant Environment Variables_
 Env Var | Min Ver | Type | Brief Summary 
 :------: |  :------: | :------: | :------ 
 GEOSJEDI | v5.42.3   | 0 / 1 | Setups up JEDI analysis under GEOSadas Workflow
