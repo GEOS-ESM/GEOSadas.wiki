@@ -239,6 +239,15 @@ C. Remember, before setting up your experiment using _runjob_ you should at a mi
 
 - Consult with senior GMAO staff if you are considering submitting to a peer reviewed publication work you have done using the GEOS-JEDI framework. 
 
+## Summary of Relevant Env Variables
+
+_List of JEDI-enabled GEOS ADAS Versions_
+Env Var | Min Ver | Brief Summary 
+:------: |  :------: | :------: 
+GEOSJEDI | v5.42.3   | Setups up JEDI analysis under GEOSadas Workflow
+SKIPGSI  | v5.42.3   | Bypasses GSI (only first cycle runs GSI for minimal requirements (see above)
+OFFLINE_IODA_DIR | v5.42.3 | Allows user to overwrite default location of IODA input data
+
 ## Releases
 
 _List of JEDI-enabled GEOS ADAS Versions_
