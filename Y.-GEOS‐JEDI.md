@@ -242,11 +242,14 @@ C. Remember, before setting up your experiment using _runjob_ you should at a mi
 ## Summary of Relevant Env Variables
 
 _List of JEDI-enabled GEOS ADAS Versions_
-Env Var | Min Ver | Brief Summary 
-:------: |  :------: | :------: 
-GEOSJEDI | v5.42.3   | Setups up JEDI analysis under GEOSadas Workflow
-SKIPGSI  | v5.42.3   | Bypasses GSI (only first cycle runs GSI for minimal requirements (see above)
-OFFLINE_IODA_DIR | v5.42.3 | Allows user to overwrite default location of IODA input data
+Env Var | Min Ver | Type | Brief Summary 
+:------: |  :------: | :------: | :------ 
+GEOSJEDI | v5.42.3   | 0 / 1 | Setups up JEDI analysis under GEOSadas Workflow
+SKIPGSI  | v5.42.3   | 0 / 1 | Bypasses GSI (only first cycle runs GSI for minimal requirements (see above)
+OFFLINE_IODA_DIR | v5.42.3 | dir name | Allows user to overwrite default location of IODA input data
+JEDI_FEEDBACK_VARBC | v5.42.3 | 0 / 1 | Allows for passing JEDI increment to GCM (as opposed to GSI's increment)
+JEDI_ROOT | v5.42.3 | dir name | Location of JEDI Root directory
+JEDI_FEEDBACK_VARBC | v5.42.3 | 0 / 1 | Cycle JEDI's own varBC or not
 
 ## Releases
 
