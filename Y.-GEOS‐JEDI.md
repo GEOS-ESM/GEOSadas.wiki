@@ -246,7 +246,7 @@ Env Var | Min Ver | Type | Brief Summary
 :------: |  :------: | :------: | :------ 
 GEOSJEDI | v5.42.3   | 0 / 1 | Setups up JEDI analysis under GEOSadas Workflow
 SKIPGSI  | v5.42.3   | 0 / 1 | Bypasses GSI (only first cycle runs GSI for minimal requirements (see above)
-ARCHIVE  | jurassic  | dir name | Location of where output is to reside "permanently" 
+ARCHIVE  | ancient   | dir name | Location of where output is to reside "permanently" 
 
 _Environment Variables at Runtime (JEDIanaConfig)_
 Env Var | Min Ver | Type | Brief Summary 
