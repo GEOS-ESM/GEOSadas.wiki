@@ -241,11 +241,16 @@ C. Remember, before setting up your experiment using _runjob_ you should at a mi
 
 ## Summary of Relevant Env Variables
 
-_List of Relavant Environment Variables_
+_Environment Variables Handling Setup (before runjob)_
 Env Var | Min Ver | Type | Brief Summary 
 :------: |  :------: | :------: | :------ 
 GEOSJEDI | v5.42.3   | 0 / 1 | Setups up JEDI analysis under GEOSadas Workflow
 SKIPGSI  | v5.42.3   | 0 / 1 | Bypasses GSI (only first cycle runs GSI for minimal requirements (see above)
+ARCHIVE  | jurassic  | dir name | Location of where output is to reside "permanently" 
+
+_Environment Variables at Runtime (JEDIanaConfig)_
+Env Var | Min Ver | Type | Brief Summary 
+:------: |  :------: | :------: | :------ 
 OFFLINE_IODA_DIR | v5.42.3 | dir name | Allows user to overwrite default location of IODA input data
 JEDI_FEEDBACK_VARBC | v5.42.3 | 0 / 1 | Allows for passing JEDI increment to GCM (as opposed to GSI's increment)
 JEDI_ROOT | v5.42.3 | dir name | Location of JEDI Root directory
