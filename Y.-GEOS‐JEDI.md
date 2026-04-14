@@ -247,6 +247,7 @@ Env Var | Min Ver | Type | Brief Summary
 GEOSJEDI | v5.42.3   | 0 / 1 | Setups up JEDI analysis under GEOSadas Workflow
 SKIPGSI  | v5.42.3   | 0 / 1 | Bypasses GSI (only first cycle runs GSI for minimal requirements (see above)
 ARCHIVE  | v5.29.5   | dir name | Location of where output is to reside "permanently" 
+JEDI_ATMVAR_SCHEME | v5.44.2 | hyb3dcenvar | Allows for more exotic Var configuration, e.g., using BUMP for hybrid Var schemes, as opposed to GSIBEC
 
 _Environment Variables at Runtime (JEDIanaConfig)_
 Env Var | Min Ver | Type | Brief Summary 
@@ -255,7 +256,7 @@ OFFLINE_IODA_DIR | v5.42.3 | dir name | Allows user to overwrite default locatio
 JEDI_FEEDBACK_VARBC | v5.42.3 | 0 / 1 | Allows for passing JEDI increment to GCM (as opposed to GSI's increment)
 JEDI_ROOT | v5.42.3 | dir name | Location of JEDI Root directory
 JEDI_FEEDBACK_VARBC | v5.42.3 | 0 / 1 | Cycle JEDI's own varBC or not
-JEDI_ATMVAR_SCHEME | v5.44.2 | hyb3dcenvar | Allows for for exotic Var configuration, e.g., using BUMP for hybrid Var schemes, as opposed to GSIBEC
+
 
 ## Releases
 
