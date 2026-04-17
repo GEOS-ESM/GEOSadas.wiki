@@ -329,6 +329,7 @@ See summary of changes [here](https://github.com/GEOS-ESM/GEOSadas/releases/tag/
 * Ensemble replay to f5421_fpp covering Dec-Jan 2026
 * This is to serve as baseline for experiments including other update soon to be aimed at an upgrade of f5430_fp
 * Notice that up to the end of Jan 2026 this run replays to the ensemble of f5421_fpp; from February onward it replays to the ensemble of f5430_fp
+* CAUTION: this exp run pointing to the original v5.43.0 GEOS-FP (f5430_fp) build. Since FP changes its ops-database depending one the situation with different satellites and instruments, later patches to 5.43 will are not guaranteed to reproduce this experiment. Use the original tag for reproducibility.
 
 #### <a name="x0054"></a> x0054
 
