@@ -247,7 +247,7 @@ Env Var | Min Ver | Type | Brief Summary
 GEOSJEDI | v5.42.3   | 0 / 1 | Setups up JEDI analysis under GEOSadas Workflow
 SKIPGSI  | v5.42.3   | 0 / 1 | Bypasses GSI (only first cycle runs GSI for minimal requirements (see above)
 ARCHIVE  | v5.29.5   | dir name | Location of where output is to reside "permanently" 
-JEDI_ATMVAR_SCHEME | v5.44.2 | hyb3dcenvar | Allows for more exotic Var configurations, e.g., using BUMP for handling ensemble component of hybrid schemes (as opposed to GSIBEC)
+JEDI_ATMVAR_SCHEME | v5.44.2 | hyb3dcenvar, hyb4dcenvar, hyb4dcenv_seq| Allows for more exotic Var configurations, e.g., using BUMP for handling ensemble component of hybrid schemes (as opposed to GSIBEC)
 
 _Environment Variables at Runtime (JEDIanaConfig)_
 Env Var | Min Ver | Type | Brief Summary 
