@@ -247,7 +247,7 @@ Env Var | Min Ver | Type | Brief Summary
 GEOSJEDI | v5.42.3   | 0 / 1 | Setups up JEDI analysis under GEOSadas Workflow
 SKIPGSI  | v5.42.3   | 0 / 1 | Bypasses GSI (only first cycle runs GSI for minimal requirements (see above)
 ARCHIVE  | v5.29.5   | dir name | Location of where output is to reside "permanently" 
-JEDI_ATMVAR_SCHEME | v5.44.2 | hyb3dcenvar, hyb4dcenvar, hyb4dcenv_seq| Allows for more exotic Var configurations, e.g., using BUMP for handling ensemble component of hybrid schemes (as opposed to GSIBEC)
+JEDI_ATMVAR_SCHEME | v5.43.1 | hyb3dcenvar, hyb4dcenvar, hyb4dcenv_seq| Allows for more exotic Var configurations, e.g., using BUMP for handling ensemble component of hybrid schemes (as opposed to GSIBEC)
 GEOSJEDI_QOS | v5,42.3 | word | Sets SLURM QOS (otherwise default to compute)
 GEOSJEDI_PARTITION | v5,42.3 | word | Sets SLURM partition (otherwise default to compute)
 
@@ -268,3 +268,4 @@ Dev Phase | Release | JEDI Pin | Brief Summary | Known Issues |
 I | [v5.42.3](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.42.3) | 02062025 | Initial release; requires SWELL-generated IODA obs done prior to ADAS run.  |  **(i)** JEDI analysis is found to have super convergence at times (likely an adjoint failure issue, to be investigated); **(ii)** JEDI does not yet cycle aircraft varBC variances; **(iii)** running without GSI (a basis for comparison) is highly discouraged at this stage. | 
 I | [v5.42.4](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.42.4) | 02062025 | Introduces hybrid 4dEnVar and a couple other hybrid  options. | Users must use caution when employing alternative schemes. An oversight: mkiau.rc.env is wire to 360; please adjust by hand in your run/jedi/Config directory if running model at different resolution- will be fixed in upcoming upgrade.| 
 I | [v5.42.11](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.42.11) | 06182025 | JEDI I/O var name handling; 3d-pressure now an analysis variable (fixes use of RO); dual-resolution hybrid B error.| 
+I | [v5.43.1](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.43.1) | 01152026 | Revised and updated knobs to JEDI, also introduced a number of optional Variational procedures (use with caution - not yet validated).| 
