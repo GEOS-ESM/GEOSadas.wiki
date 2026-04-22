@@ -263,9 +263,9 @@ JEDI_FEEDBACK_VARBC | v5.42.3 | 0 / 1 | Cycle JEDI's own varBC or not
 ## Releases
 
 _List of JEDI-enabled GEOS ADAS Versions_
-Dev Phase | Release | JEDI Pin | Brief Summary | Known Issues |
+Dev Phase | Release | JEDI Pin | Brief Summary | Be aware |
 :------: |  :------: | :------: | :--------  | :--------  |
 I | [v5.42.3](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.42.3) | 02062025 | Initial release; requires SWELL-generated IODA obs done prior to ADAS run.  |  **(i)** JEDI analysis is found to have super convergence at times (likely an adjoint failure issue, to be investigated); **(ii)** JEDI does not yet cycle aircraft varBC variances; **(iii)** running without GSI (a basis for comparison) is highly discouraged at this stage. | 
 I | [v5.42.4](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.42.4) | 02062025 | Introduces hybrid 4dEnVar and a couple other hybrid  options. | Users must use caution when employing alternative schemes. An oversight: mkiau.rc.env is wire to 360; please adjust by hand in your run/jedi/Config directory if running model at different resolution- will be fixed in upcoming upgrade.| 
 I | [v5.42.11](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.42.11) | 06182025 | JEDI I/O var name handling; 3d-pressure now an analysis variable (fixes use of RO); dual-resolution hybrid B error.| 
-I | [v5.43.2](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.43.1) | 01152026 | Revised and updated knobs to JEDI, also introduced a number of optional Variational procedures (use with caution - not yet validated).| hybrid 4DEnVar using BUMP as opposed to GSIBEC still has some issues to be resolved when running in a parallel time windows; issues also specifying proper beta multiplicative factors.
+I | [v5.43.2](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.43.1) | 01152026 | Revised and updated knobs to JEDI, also introduced a number of optional Variational procedures (use with caution - not yet validated).| hybrid 4DEnVar using BUMP as opposed to GSIBEC still has some issues to be resolved when running in a parallel time windows; issues also specifying proper beta multiplicative factors. If you are running the default case, you will need to edit the geoval.yaml file in the run/jedi/Config and pull out the avhrr3_metop-c part of the yaml.
