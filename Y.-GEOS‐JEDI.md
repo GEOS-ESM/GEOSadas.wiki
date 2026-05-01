@@ -109,6 +109,16 @@ In all likelihood you will be interested in running GEOS-JEDI for a period we ha
 
 An upcoming follow up release will have the option to get IODA files generated directly from the GSI ncdiag output; in store is also getting settings for JEDI to run directly from the bufr files used as inputs to GSI (though this will take a little more doing).
 
+## GEOS-JEDI handling of observation yamls 
+
+Version v.5.43.4 introduced a revision for how the jedi-obs are handled and how the final yaml gets created. In this the following is to be noticed:
+
+* only observation available at the given cycle get to appear in the final yaml
+
+* a directory Config/obs gets installed in FVHOME/run/jedi with the peanut obs yaml split similarly to how SWELL handles them, but GEOS-JEDI is more in not requiiring the user to know in advance what observation type are available. 
+
+* by simply moving away obs system not desired, i.e., yaml files the user can easily bypass a given obs-system; by the same token new obs systems can be added by simply placing the corresponding yaml in the obs directory; individual cases can be exluded from a cycle by simple placing a file - which can be an emplty file - named something like: exclude.obsty.yyyymmdd_hhz, as in for example, exluded.amsua_metop-c.17760704_12z
+
 ## Working from a crash
 
 Let's consider the situation when a user submitted the GEOS ADAS job associated with the x51jedi experiment in consideration here. Let's  assume further that the crash happens when GEOS is trying to run the JEDI component. As typical, a morgue directory will result from the crash. GEOS provides the ability for a user to run the JEDI component from the crashed pieces in the morgue. For that, the first thing to do is to move the morgue directory back to its original fvwork.#### name (cat FVHOME/.FVWORK to find out the original FVWORK name).
