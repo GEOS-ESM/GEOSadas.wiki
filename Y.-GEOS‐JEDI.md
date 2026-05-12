@@ -260,6 +260,7 @@ ARCHIVE  | v5.29.5   | dir name | Location of where output is to reside "permane
 JEDI_ATMVAR_SCHEME | v5.43.1 | hyb3dcenvar, hyb4dcenvar, hyb4dcenv_seq| Allows for more exotic Var configurations, e.g., using BUMP for handling ensemble component of hybrid schemes (as opposed to GSIBEC)
 GEOSJEDI_QOS | v5,43.3 | word | Sets SLURM QOS (otherwise default to compute)
 GEOSJEDI_PARTITION | v5,43.3 | word | Sets SLURM partition (otherwise default to compute)
+SWELL_INSTALL | v5.43.4 | dir-path | Presently only needed when converting NCdiag files to IODA on the fly
 
 _Environment Variables at Runtime (JEDIanaConfig)_
 Env Var | Min Ver | Type | Brief Summary 
