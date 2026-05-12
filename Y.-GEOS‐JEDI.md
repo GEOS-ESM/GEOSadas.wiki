@@ -2,15 +2,16 @@ The intent of this Wiki is to provide users with a basic understanding of how JE
 
 In GEOS ADAS Workflow, a simple driver script now controls how JEDI is invoked and how its results can be used to replace GSI results and drive the underlying GEOS model integration. A depiction of the driver script controlling only the JEDI analysis within GEOS ADAS is shown in the figure below.
 
+<img width="493" height="570" alt="GEOSJEDI_WorkFlow" src="https://github.com/user-attachments/assets/73412333-bebc-4ff9-93cc-c5f1cf2dda0f" />
 
-<img width="1028" height="638" alt="phasedJEDIdev" src="https://github.com/user-attachments/assets/68cbf11f-c09a-4d40-b64b-9bf848342977" />
-
+The diagram above shows the implementation of Phase I in the transition to JEDI. This allows the present GEOS-ADAS Workflow to run with either GSI or JEDI or both. An option allows settings to have GCM integration pick either the GSI or JEDI analysis increment (IAU term).
 
 What follows provides a set of instructions for running JEDI within the GEOSadas. Users should be aware that the instructions here will be changing frequently, as minor inconveniences are expected to be uncovered the more people exercise the GEOS-JEDI capability. 
 
 It is also important to remark from the outset that the ultimate goal is to have [SWELL](https://github.com/GEOS-ESM/swell) drive the GEOS ADAS cycle. Although this is a future Phase in the path of transitioning from GSI to JEDI. Changes made to any JEDI-related configurations in GEOS-JEDI must be brought into SWELL. Users are expected to be responsible for carrying out integrations in SWELL or providing all needed information for that to take place.
 
-<img width="1028" height="638" alt="phasedJEDIdev" src="https://github.com/user-attachments/assets/3e159d54-7b63-47d4-8a3a-6cdefedaabf3" />
+<img width="1028" height="638" alt="phasedJEDIdev" src="https://github.com/user-attachments/assets/68cbf11f-c09a-4d40-b64b-9bf848342977" />
+
 
 ## General blurb on JEDI-enabled GEOS ADAS
 
