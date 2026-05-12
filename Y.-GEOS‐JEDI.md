@@ -260,7 +260,7 @@ ARCHIVE  | v5.29.5   | dir name | Location of where output is to reside "permane
 JEDI_ATMVAR_SCHEME | v5.43.1 | hyb3dcenvar, hyb4dcenvar, hyb4dcenv_seq| Allows for more exotic Var configurations, e.g., using BUMP for handling ensemble component of hybrid schemes (as opposed to GSIBEC)
 GEOSJEDI_QOS | v5,43.3 | word | Sets SLURM QOS (otherwise default to compute)
 GEOSJEDI_PARTITION | v5,43.3 | word | Sets SLURM partition (otherwise default to compute)
-SWELL_INSTALL | v5.43.4 | dir-path | Presently only needed when converting NCdiag files to IODA on the fly
+SWELL_INSTALL | v5.43.5 | dir-path | Presently only needed when converting NCdiag files to IODA on the fly
 
 _Environment Variables at Runtime (JEDIanaConfig)_
 Env Var | Min Ver | Type | Brief Summary 
@@ -281,3 +281,4 @@ I | [v5.42.4](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.42.4) | 02062
 I | [v5.42.11](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.42.11) | 06182025 | JEDI I/O var name handling; 3d-pressure now an analysis variable (fixes use of RO); dual-resolution hybrid B error.| 
 I | [v5.43.2](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.43.1) | 01152026 | Revised and updated knobs to JEDI, also introduced a number of optional Variational procedures (use with caution - not yet validated).| hybrid 4DEnVar using BUMP as opposed to GSIBEC still has some issues to be resolved when running in a parallel time windows; issues also specifying proper beta multiplicative factors. If you are running the default case, you will need to edit the geoval.yaml file in the run/jedi/Config and pull out the avhrr3_metop-c part of the yaml.
 I | [v5.43.4](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.43.4) | 01152026 | Flexible handling of observations for GEOS-JEDI| 
+I | [v5.43.5](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.43.5) | 01152026 | Allows for on-the-fly ncdiag to ioda convertion| 
