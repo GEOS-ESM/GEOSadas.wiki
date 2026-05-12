@@ -9,6 +9,8 @@ What follows provides a set of instructions for running JEDI within the GEOSadas
 
 It is also important to remark from the outset that the ultimate goal is to have [SWELL](https://github.com/GEOS-ESM/swell) drive the GEOS ADAS cycle. Although this is a future Phase in the path of transitioning from GSI to JEDI. Changes made to any JEDI-related configurations in GEOS-JEDI must be brought into SWELL. Users are expected to be responsible for carrying out integrations in SWELL or providing all needed information for that to take place.
 
+<img width="1028" height="638" alt="phasedJEDIdev" src="https://github.com/user-attachments/assets/3e159d54-7b63-47d4-8a3a-6cdefedaabf3" />
+
 ## General blurb on JEDI-enabled GEOS ADAS
 
 Users should be aware of the following nuances in this initial version of GEOS-JEDI.
