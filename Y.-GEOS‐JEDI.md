@@ -2,7 +2,8 @@ The intent of this Wiki is to provide users with a basic understanding of how JE
 
 In GEOS ADAS Workflow, a simple driver script now controls how JEDI is invoked and how its results can be used to replace GSI results and drive the underlying GEOS model integration. A depiction of the driver script controlling only the JEDI analysis within GEOS ADAS is shown in the figure below.
 
-<img width="604" alt="Untitled" src="https://github.com/user-attachments/assets/23eb9c79-9e2d-471c-a34a-d236e96d6470" />
+
+<img width="1028" height="638" alt="phasedJEDIdev" src="https://github.com/user-attachments/assets/68cbf11f-c09a-4d40-b64b-9bf848342977" />
 
 
 What follows provides a set of instructions for running JEDI within the GEOSadas. Users should be aware that the instructions here will be changing frequently, as minor inconveniences are expected to be uncovered the more people exercise the GEOS-JEDI capability. 
