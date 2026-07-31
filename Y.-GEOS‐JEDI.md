@@ -207,6 +207,10 @@ B. Although the yaml files are available for these various options, the setup co
 
 Description coming soon ...
 
+## Using stand-alone JEDI analysis to verify forecasts against observations
+
+Description coming soon ...
+
 ## Running GEOS-JEDI FSOI
 
 Description coming soon ...
