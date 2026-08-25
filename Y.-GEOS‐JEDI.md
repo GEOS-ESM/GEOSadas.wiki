@@ -205,11 +205,22 @@ B. Although the yaml files are available for these various options, the setup co
 
 ## Running stand-alone JEDI analysis within GEOS-JEDI Workflow
 
-Description coming soon ...
+From v5.44.5 onwards any experiment set with GEOS-JEDI places in the FVHOME/anasa directory a file `jedi_anasa.j` which is a script that allows users to run JEDI standalone analyses associated with their underlying experiment; This is similar to`g5anasa.j` that allows users to run standalone GSI analysis. 
+
+Just as with the present GEOS-GSI, all users need to do is `cd` FVHOME/anasa and touch a file of name:
+
+standalone.yyyymmdd_hh00z.
 
 ## Using stand-alone JEDI analysis to verify forecasts against observations
 
-Description coming soon ...
+The standalone analysis script can also be used to get forecasts verification results against observations. For that, simply touch a file named: 
+
+standalone.iyyyymmdd_hhz+vyyyymmdd_hh00z.
+
+as in standalone.20260102_21z+20260105_0000z; where the last time stamp corresponds to the verification time. 
+
+In the case of verifying against observations, what happens is that the original IODA files get be pulled into the work directory and get appended with the corresponding OMF, as forecast, omf24, omf48, etc. Every time case is run, the existing IODA files from a previous run get fetched and appended with the corresponding omf for that leadtime of the forecast. The hour in the residual name will correspond to the lead hour of the forecast - up to 3 digits; omfHHH. In the end, any given IODA file will have the ombg, oman (OMB, OMA), and various observation residuals for multiple forecast leadtimes.
+
 
 ## Running GEOS-JEDI FSOI
 
