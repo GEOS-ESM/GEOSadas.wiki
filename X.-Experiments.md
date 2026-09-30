@@ -349,4 +349,5 @@ See summary of changes [here](https://github.com/GEOS-ESM/GEOSadas/releases/tag/
 
 * Fall 2026
 * Add ABI-G19
+* Add VIIRS-M on NPP, Jason-1 and Jason-2
 * Using CRTM v3.1.4 (same coefficients as v2.1.4 for now; roundoff differences)
