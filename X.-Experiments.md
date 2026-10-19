@@ -339,6 +339,7 @@ See summary of changes [here](https://github.com/GEOS-ESM/GEOSadas/releases/tag/
 #### <a name="x0054"></a> x0054
 
 * Winter 2026
+* GEOSgcm v11.7.3 (with MAPL and GEOSmkiau updates)
 * Dec-Jan are aimed at testing new analysis features:
   - Revised Sat-Wind QC
   - Revised IR QC and use of CrIS-FSR-N21
