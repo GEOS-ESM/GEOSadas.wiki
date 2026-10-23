@@ -352,6 +352,6 @@ See summary of changes [here](https://github.com/GEOS-ESM/GEOSadas/releases/tag/
 * Add ABI-G19
 * Add VIIRS-M on NPP, Jason-1 and Jason-2, kx's 880, 881, 882, respectively.
 * Using CRTM v3.1.4 (same coefficients as v2.1.4 for now; roundoff differences)
-* Non-issues:
+* Known-issues:
    1) odd redefinition of kx's for some sources of ozone (revert back in upcoming patch)
    2) used incorrect version of OMI (should have been v4 but accidentally had ozdb point to older version)
